@@ -563,7 +563,7 @@ function submitAuth(reg) {
   var email = $('fEmail').value.trim(), pw = $('fPass').value, name = reg ? $('fName').value.trim() : '';
   var reset = function (msg) { e.textContent = msg; b.disabled = false; b.innerHTML = reg ? '✨ إنشاء الحساب' : '🔓 دخول'; };
   if (reg && name.length < 2) return reset('اكتب اسمك (حرفان على الأقل).');
-  var p = reg ? SB.auth.signUp({ email: email, password: pw, options: { data: { name: name }, emailRedirectTo: location.origin + location.pathname } })
+  var p = reg ? api('signUp', name, email, pw).then(function () { return SB.auth.signInWithPassword({ email: email, password: pw }); })
               : SB.auth.signInWithPassword({ email: email, password: pw });
   p.then(function (r) {
     if (r.error) throw r.error;

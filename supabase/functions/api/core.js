@@ -231,6 +231,19 @@ export function createApi(sb, opts) {
       levels: CURRICULUM.map((l) => ({ n: l.n, name: l.name, cefr: l.cefr, ar: l.ar, icon: l.icon, color: l.color, desc: l.desc, count: l.lessons.length })), aiReady: bool(s.aiEnabled) && !!(await aiKey()) };
   };
 
+  /** تسجيل حساب جديد مؤكَّد مباشرة (بدون انتظار رسالة تأكيد البريد) */
+  API.signUp = async (ctx, name, email, password) => {
+    const s = await getSettings(); email = norm(email); name = clean(name, 60);
+    const team = await one('team', { email });
+    if (!bool(s.allowRegistration) && !team && email !== norm(s.ownerEmail)) throw new Error('التسجيل متوقف حالياً من الإدارة.');
+    if (name.length < 2) throw new Error('اكتب اسمك (حرفان على الأقل).');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('البريد الإلكتروني غير صحيح.');
+    if (String(password || '').length < 6) throw new Error('كلمة المرور يجب ألا تقل عن 6 أحرف.');
+    const r = await sb.auth.admin.createUser({ email, password: String(password), email_confirm: true, user_metadata: { name } });
+    if (r.error) throw new Error(/already/i.test(r.error.message) ? 'هذا البريد مسجل بالفعل. سجّل الدخول.' : r.error.message);
+    return true;
+  };
+
   API.openVisit = async (ctx) => { const a = await auth(ctx, null); return { token: a.v.id, user: pub(a.u) }; };
 
   API.heartbeat = async (ctx, token) => {
