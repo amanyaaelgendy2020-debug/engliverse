@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script>window.__TOKEN_KEY = 'eva_token';</script>
+<style>
+:root{--p:#6c5ce7;--pink:#fd79a8;--bg:#f4f3fb;--card:#ffffff;--bg2:#f0eef9;--text:#191919;--muted:#666666;--border:#e6e3f3;--shadow:0 10px 28px -16px rgba(40,30,120,.25);
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--s8:#ec4647;--good:#0aac23;--warn:#fbb315;--crit:#d63031;--grid:#ececf3}
+[data-theme=dark]{--bg:#111018;--card:#191919;--bg2:#22212c;--text:#efefef;--muted:#9c9c9c;--border:#2c2b38;--shadow:0 10px 28px -16px rgba(0,0,0,.8);
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;--grid:#2a2a33}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--text);transition:background .3s}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+.en{font-family:'Poppins','Cairo';direction:ltr;unicode-bidi:isolate}
+.hidden{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:12px;border:0;font-weight:800;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--p),var(--pink));transition:transform .15s,opacity .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.5}
+.btn.ghost{background:var(--card);color:var(--text);border:1px solid var(--border)}
+.btn.red{background:#d63031}.btn.green{background:#00a86b}
+.btn.sm{padding:6px 11px;font-size:13px;border-radius:9px}
+.inp{width:100%;padding:10px 14px;border-radius:12px;border:1.5px solid var(--border);background:var(--card);outline:none}
+.inp:focus{border-color:var(--p)}
+label.lb{display:block;font-weight:700;font-size:13px;margin:10px 0 5px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}
+.muted{color:var(--muted)}.small{font-size:12.5px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--bg2);border:1px solid var(--border);white-space:nowrap}
+.chip.good{color:var(--good);background:rgba(10,172,35,.1);border-color:transparent}
+.chip.crit{color:var(--crit);background:rgba(214,48,49,.1);border-color:transparent}
+.chip.warn{color:#a86f00;background:rgba(251,179,21,.18);border-color:transparent}
+.chip.p{color:var(--p);background:rgba(108,92,231,.1);border-color:transparent}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(10,172,35,.5)}70%{box-shadow:0 0 0 10px rgba(10,172,35,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fade{animation:fadeUp .4s both}
+.spinner{width:30px;height:30px;border:4px solid var(--border);border-top-color:var(--p);border-radius:50%;animation:spin .8s linear infinite;margin:auto}
+/* login */
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 20% 20%,rgba(108,92,231,.25),transparent 50%),radial-gradient(circle at 80% 80%,rgba(253,121,168,.22),transparent 50%)}
+.logo{width:56px;height:56px;border-radius:18px;background:linear-gradient(135deg,var(--p),var(--pink));display:grid;place-items:center;color:#fff;font:900 26px Poppins;margin:0 auto 12px}
+/* shell */
+.shell{display:flex;min-height:100vh}
+.side{width:240px;flex-shrink:0;background:linear-gradient(180deg,#1e1646,#2d1f63);color:#fff;padding:18px 12px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:3px}
+.side .brand{display:flex;align-items:center;gap:10px;font:800 18px Poppins;padding:4px 8px 18px}
+.side .brand .logo{width:38px;height:38px;font-size:18px;margin:0;border-radius:12px}
+.nv{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:12px;cursor:pointer;font-weight:700;color:rgba(255,255,255,.72);border:0;background:none;width:100%;text-align:right;transition:all .2s}
+.nv:hover{background:rgba(255,255,255,.08);color:#fff}
+.nv.on{background:linear-gradient(135deg,var(--p),var(--pink));color:#fff}
+.side a.nv{text-decoration:none}
+.nv .badge{margin-right:auto;background:#fff;color:#2d1f63;border-radius:99px;padding:0 8px;font-size:12px}
+.side .grow{flex:1}
+.main{flex:1;min-width:0;padding:0 22px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);flex-wrap:wrap}
+.top h1{font-size:22px;font-weight:900}
+.live-dot{width:10px;height:10px;border-radius:50%;background:var(--good);display:inline-block;animation:pulse 1.8s infinite}
+/* kpi */
+.kpis{grid-template-columns:repeat(auto-fill,minmax(185px,1fr))}
+.kpi{padding:16px;display:flex;flex-direction:column;gap:4px;position:relative;overflow:hidden}
+.kpi .ki{position:absolute;left:14px;top:14px;font-size:22px;opacity:.9}
+.kpi .kv{font:800 28px Poppins;line-height:1.2}
+.kpi .kl{font-size:13px;color:var(--muted);font-weight:700}
+.kpi .ks{font-size:12px;color:var(--muted)}
+.kpi.hero{background:linear-gradient(135deg,#6c5ce7,#a55eea 60%,#fd79a8);color:#fff;border:0}
+.kpi.hero .kl,.kpi.hero .ks{color:rgba(255,255,255,.85)}
+.charts{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
+.chart-box{position:relative;height:280px}
+.ch-title{font-weight:800;margin-bottom:4px}
+.ch-sub{font-size:12px;color:var(--muted);margin-bottom:10px}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th{position:sticky;top:0;background:var(--card);color:var(--muted);font-weight:700;text-align:right;padding:10px 8px;border-bottom:2px solid var(--border);white-space:nowrap;cursor:pointer}
+.tbl td{padding:10px 8px;border-bottom:1px solid var(--border);vertical-align:middle}
+.tbl tr:hover td{background:var(--bg2)}
+.tbl-wrap{overflow:auto;max-height:640px;border-radius:12px}
+.av{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:800;background:linear-gradient(135deg,var(--p),var(--pink));flex-shrink:0}
+.funnel-row{display:flex;align-items:center;gap:10px;margin:8px 0}
+.funnel-row .fb{height:30px;border-radius:8px;background:var(--s1);display:flex;align-items:center;padding:0 10px;color:#fff;font-weight:800;font-size:13px;min-width:34px;transition:width 1s}
+.feed-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);align-items:flex-start}
+.feed-item .fi{width:34px;height:34px;border-radius:10px;background:var(--bg2);display:grid;place-items:center;flex-shrink:0}
+.modal-bg{position:fixed;inset:0;background:rgba(10,8,30,.55);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:14px;z-index:50}
+.modal{background:var(--card);border-radius:22px;padding:24px;width:100%;max-width:860px;max-height:92vh;overflow:auto;position:relative;animation:fadeUp .3s}
+.x{position:absolute;left:12px;top:12px;border:0;background:var(--bg2);width:34px;height:34px;border-radius:10px;cursor:pointer}
+#toasts{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:90;display:flex;flex-direction:column;gap:8px}
+.toast{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:10px 18px;font-weight:800;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);animation:fadeUp .3s}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{border:1px solid var(--border);background:var(--card);border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
+.tabs button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.heat{display:grid;grid-template-columns:repeat(24,1fr);gap:3px}
+.heat div{aspect-ratio:1;border-radius:4px}
+.switch{position:relative;width:46px;height:26px;border-radius:99px;background:var(--border);cursor:pointer;transition:background .2s;flex-shrink:0;border:0}
+.switch::after{content:'';position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:right .2s}
+.switch.on{background:var(--good)}.switch.on::after{right:23px}
+pre.help{background:var(--bg2);padding:12px;border-radius:12px;font-size:12.5px;white-space:pre-wrap;direction:ltr;text-align:left;font-family:Poppins}
+.bottom-nav{display:none}
+@media(max-width:900px){.side{display:none}.main{padding:0 12px 90px}.charts{grid-template-columns:1fr}
+.bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#1e1646;overflow-x:auto;z-index:30;padding:6px}
+.bottom-nav button{flex:0 0 auto;border:0;background:none;color:rgba(255,255,255,.75);padding:6px 12px;border-radius:10px;font-size:12px;font-weight:700}
+.bottom-nav button.on{background:var(--p);color:#fff}}
+</style>
+</head>
+<body>
+<div id="login" class="login-wrap hidden"></div>
+<div id="app" class="hidden"><div class="shell"><aside class="side" id="side"></aside><main class="main"><div class="top" id="top"></div><div id="view"></div></main></div><nav class="bottom-nav" id="bnav"></nav></div>
+<div id="modal"></div><div id="toasts"></div>
+<script>
+/* =====================================================================
+   EngliVerse — Admin Dashboard
+   ===================================================================== */
+var A = { token: null, d: null, view: 'overview', days: 30, auto: true, charts: {}, filters: {} };
+var R = []; function act(fn) { R.push(fn); return 'R[' + (R.length - 1) + '](event)'; }
+var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }, del: function (k) { try { localStorage.removeItem(k); } catch (e) {} } };
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s === undefined || s === null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function n(x) { return Number(x || 0).toLocaleString('en-US'); }
+function dt(ms) { if (!ms) return '—'; return new Date(ms).toLocaleString('ar-EG-u-nu-latn', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); }
+function ago(ms) { if (!ms) return '—'; var s = Math.round((Date.now() - ms) / 1000); if (s < 60) return 'الآن'; if (s < 3600) return 'منذ ' + Math.floor(s / 60) + ' د'; if (s < 86400) return 'منذ ' + Math.floor(s / 3600) + ' س'; return 'منذ ' + Math.floor(s / 86400) + ' يوم'; }
+function dur(sec) { sec = Math.round(sec || 0); if (sec < 60) return sec + ' ث'; var m = Math.floor(sec / 60); if (m < 60) return m + ' د'; return Math.floor(m / 60) + ' س ' + (m % 60) + ' د'; }
+function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.innerHTML = m; $('toasts').appendChild(t); setTimeout(function () { t.remove(); }, 3200); }
+/* ---------------- API (Supabase) ---------------- */
+var SB = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY);
+var TOKEN_KEY = window.__TOKEN_KEY || 'ev_token';
+function api(fn) {
+  var args = Array.prototype.slice.call(arguments, 1);
+  return SB.auth.getSession().then(function (r) {
+    var tok = (r.data && r.data.session && r.data.session.access_token) || CONFIG.SUPABASE_ANON_KEY;
+    return fetch(CONFIG.SUPABASE_URL + '/functions/v1/api', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + tok, 'apikey': CONFIG.SUPABASE_ANON_KEY }, body: JSON.stringify({ fn: fn, args: args, ua: navigator.userAgent }) });
+  }).then(function (res) { return res.json(); }, function () { throw new Error('تعذر الاتصال بالخادم. تحقق من الإنترنت.'); }).then(function (j) {
+    if (!j || !j.ok) {
+      var m = (j && (j.error || j.message || j.msg)) || 'حدث خطأ غير متوقع';
+      if (/AUTH/.test(m)) { logoutLocal(); }
+      throw new Error(m === 'FORBIDDEN' ? 'ليس لديك صلاحية لهذا الإجراء.' : m);
+    }
+    if (j.visit) { S_setToken(j.visit); }
+    return j.data;
+  });
+}
+function authErr(e) {
+  var m = (e && e.message) || String(e);
+  if (/Invalid login/i.test(m)) return 'البريد الإلكتروني أو كلمة المرور غير صحيحة.';
+  if (/already registered|already been registered/i.test(m)) return 'هذا البريد مسجل بالفعل. سجّل الدخول.';
+  if (/Email not confirmed/i.test(m)) return 'أكّد بريدك الإلكتروني أولاً من الرسالة التي وصلتك.';
+  if (/Password should be/i.test(m)) return 'كلمة المرور يجب ألا تقل عن 6 أحرف.';
+  if (/rate limit/i.test(m)) return 'محاولات كثيرة، انتظر قليلاً ثم حاول.';
+  return m;
+}
+var S = {}; function S_setToken(v) { A.token = v; store.set(TOKEN_KEY, v); }
+function modal(h) { $('modal').innerHTML = '<div class="modal-bg" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="x" onclick="closeModal()">✕</button>' + h + '</div></div>'; }
+function closeModal() { $('modal').innerHTML = ''; }
+function cssv(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+function series(i) { return cssv('--s' + (i + 1)); }
+function applyTheme() { document.documentElement.setAttribute('data-theme', store.get('eva_theme') || 'light'); }
+function toggleTheme() { store.set('eva_theme', (store.get('eva_theme') || 'light') === 'light' ? 'dark' : 'light'); applyTheme(); render(); }
+
+var TYPE_AR = { register: ['🆕', 'تسجيل حساب'], login: ['🔓', 'دخول'], logout: ['🚪', 'خروج'], lesson_pass: ['✅', 'نجاح في درس'], lesson_fail: ['❌', 'رسوب في درس'], lesson_open: ['📖', 'فتح درس'], level_complete: ['🏅', 'إكمال مستوى'], level_test: ['🏁', 'اختبار مستوى'], placement: ['🧭', 'تحديد مستوى'], reading: ['📖', 'قراءة'], practice: ['🏋️', 'تمارين'], vocab: ['🧩', 'كلمات'], speaking: ['🎤', 'تحدث'], ielts_vocab: ['📗', 'كلمات IELTS'], ielts_listening: ['🎧', 'IELTS استماع'], ielts_reading: ['📰', 'IELTS قراءة'], ielts_writing: ['✍️', 'IELTS كتابة'], ielts_open: ['🎓', 'فتح IELTS'], activity: ['🎯', 'نشاط معلم'], ai_chat: ['🤖', 'محادثة AI'], chat_open: ['🤖', 'فتح المحادثة'], view: ['👁️', 'تصفح'], listen: ['🔊', 'استماع'], password: ['🔐', 'كلمة مرور'], admin_action: ['🛡️', 'إجراء إداري'] };
+function tl(t) { return TYPE_AR[t] || ['•', t]; }
+var ST = { online: ['good', '🟢 متصل'], idle: ['warn', '🟡 خامل'], ended: ['', '⚪ خرج'], timeout: ['', '⏱ انتهت بالخمول'], kicked: ['crit', '⛔ أُنهيت'], expired: ['', '⌛ منتهية'] };
+
+/* ---------------- Boot ---------------- */
+function init() {
+  applyTheme();
+  SB.auth.getSession().then(function (r) {
+    if (!(r.data && r.data.session)) return showLogin();
+    A.token = store.get('eva_token');
+    var start = A.token ? Promise.resolve() : api('openVisit').then(function (v) { S_setToken(v.token); });
+    start.then(function () { return load(true); }).catch(function (e) { showLogin(/صلاحية/.test(e.message) ? 'هذا الحساب ليس لديه صلاحية لوحة التحكم.' : ''); });
+  });
+}
+function showLogin(msg) {
+  $('app').classList.add('hidden'); $('login').classList.remove('hidden');
+  $('login').innerHTML = '<div class="card fade" style="width:100%;max-width:400px;padding:30px"><div class="logo">E</div><h2 style="text-align:center">لوحة تحكم الإدارة</h2><p class="muted small" style="text-align:center;margin-bottom:12px">سجّل الدخول بحساب المسؤول</p>' +
+    '<label class="lb">البريد الإلكتروني</label><input class="inp en" id="le" type="email"><label class="lb">كلمة المرور</label><input class="inp en" id="lp" type="password" onkeydown="if(event.key===\'Enter\')doLogin()"><div id="lerr" style="color:var(--crit);font-weight:700;min-height:22px;margin:8px 0">' + esc(msg || '') + '</div><button class="btn" style="width:100%;justify-content:center" id="lbtn" onclick="doLogin()">دخول 🔐</button></div>';
+}
+function doLogin() {
+  var b = $('lbtn'); b.disabled = true;
+  SB.auth.signInWithPassword({ email: $('le').value.trim(), password: $('lp').value }).then(function (r) {
+    if (r.error) throw r.error; store.del('eva_token'); A.token = null;
+    return api('openVisit');
+  }).then(function (v) { S_setToken(v.token); return load(true); })
+    .catch(function (e) { $('lerr').textContent = /صلاحية/.test(e.message) ? 'هذا الحساب ليس لديه صلاحية لوحة التحكم.' : authErr(e); b.disabled = false; });
+}
+function logoutLocal() { A.token = null; store.del('eva_token'); if (A.timer) clearInterval(A.timer); showLogin(); }
+function doLogout() { api('logout', A.token).catch(function () {}).then(function () { return SB.auth.signOut(); }).then(logoutLocal, logoutLocal); }
+function load(first) {
+  return api('adminDashboard', A.token, A.days).then(function (d) {
+    A.d = d; $('login').classList.add('hidden'); $('app').classList.remove('hidden');
+    if (first) { renderSide(); startAuto(); }
+    render(!first);
+  });
+}
+function startAuto() {
+  if (A.timer) clearInterval(A.timer);
+  A.timer = setInterval(function () { if (A.auto && document.visibilityState === 'visible' && !$('modal').innerHTML && !(document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))) load(false).catch(function () {}); }, 30000);
+}
+
+var NAV_ALL = [['overview', '📊', 'نظرة عامة'], ['live', '🟢', 'المتصلون الآن'], ['users', '👥', 'المستخدمون'], ['sessions', '🔐', 'الدخول والخروج'], ['activity', '⚡', 'سجل النشاط'], ['learning', '📚', 'التعلم والاختبارات'], ['ielts', '✍️', 'IELTS والتصحيح'], ['content', '🎧', 'أنشطة الاستماع والقراءة'], ['team', '🛡️', 'فريق العمل والصلاحيات', 1], ['settings', '⚙️', 'الإعدادات والذكاء الاصطناعي', 1]];
+var NAV = NAV_ALL;
+function isAdm() { return A.d && A.d.me.role === 'admin'; }
+function renderSide() {
+  NAV = NAV_ALL.filter(function (x) { return !x[3] || isAdm(); }); if (!NAV.some(function (x) { return x[0] === A.view; })) A.view = 'overview';
+  var k = A.d.kpi;
+  var badge = { live: k.online, ielts: k.pendingReviews };
+  $('side').innerHTML = '<div class="brand"><div class="logo">E</div><div>' + esc(A.d.settings.platformName) + '<div style="font:600 11px Cairo;opacity:.7">لوحة التحكم · ' + (isAdm() ? '👑 مدير' : '🛡️ مساعد') + '</div></div></div>' +
+    NAV.map(function (x) { return '<button class="nv ' + (A.view === x[0] ? 'on' : '') + '" onclick="nav(\'' + x[0] + '\')"><span>' + x[1] + '</span>' + x[2] + (badge[x[0]] ? '<span class="badge">' + badge[x[0]] + '</span>' : '') + '</button>'; }).join('') +
+    '<div class="grow"></div><a class="nv" href="index.html">🌐 العودة للمنصة</a>' + (isAdm() && A.d.dbUrl ? '<a class="nv" href="' + esc(A.d.dbUrl) + '" target="_blank">🗄️ قاعدة البيانات</a>' : '') + '<button class="nv" onclick="doLogout()">🚪 خروج</button>';
+  $('bnav').innerHTML = NAV.map(function (x) { return '<button class="' + (A.view === x[0] ? 'on' : '') + '" onclick="nav(\'' + x[0] + '\')">' + x[1] + ' ' + x[2] + '</button>'; }).join('');
+}
+function nav(v) { A.view = v; renderSide(); render(); window.scrollTo(0, 0); }
+function render(soft) {
+  R = []; var y = window.scrollY;
+  Object.keys(A.charts).forEach(function (k) { try { A.charts[k].destroy(); } catch (e) {} }); A.charts = {};
+  var title = NAV.filter(function (x) { return x[0] === A.view; })[0];
+  $('top').innerHTML = '<div><h1>' + title[1] + ' ' + title[2] + '</h1><div class="muted small"><span class="live-dot"></span> آخر تحديث ' + new Date(A.d.generatedAt).toLocaleTimeString('ar-EG-u-nu-latn') + ' · ' + esc(A.d.me.name) + '</div></div>' +
+    '<div class="row"><select class="inp" style="width:auto" onchange="A.days=+this.value;load(false)">' + [[1, 'اليوم'], [7, 'آخر 7 أيام'], [30, 'آخر 30 يوماً'], [90, 'آخر 90 يوماً'], [365, 'آخر سنة']].map(function (o) { return '<option value="' + o[0] + '" ' + (A.days === o[0] ? 'selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select>' +
+    '<button class="btn ghost sm" onclick="A.auto=!A.auto;render()">' + (A.auto ? '⏸ إيقاف التحديث التلقائي' : '▶ تحديث تلقائي') + '</button><button class="btn sm" onclick="load(false).then(function(){toast(\'✅ تم التحديث\')})">🔄 تحديث</button><button class="btn ghost sm" onclick="toggleTheme()">' + ((store.get('eva_theme') || 'light') === 'dark' ? '☀️' : '🌙') + '</button></div>';
+  $('view').innerHTML = '<div class="' + (soft ? '' : 'fade') + '">' + (V[A.view] || V.overview)() + '</div>';
+  if (AF[A.view]) AF[A.view]();
+  if (soft) window.scrollTo(0, y);
+  renderSide();
+}
+var V = {}, AF = {};
+
+/* ---------------- Charts helpers (Chart.js) ---------------- */
+function baseOpts(extra) {
+  var tc = cssv('--muted'), gc = cssv('--grid');
+  var o = { maintainAspectRatio: false, animation: { duration: 700 }, interaction: { mode: 'index', intersect: false },
+    plugins: { legend: { position: 'bottom', labels: { color: cssv('--text'), usePointStyle: true, boxWidth: 8, font: { family: 'Cairo', weight: '700' } } }, tooltip: { rtl: true, titleFont: { family: 'Cairo' }, bodyFont: { family: 'Cairo' }, padding: 10, cornerRadius: 10 } },
+    scales: { x: { grid: { display: false }, ticks: { color: tc, font: { family: 'Poppins', size: 11 } }, border: { color: gc } }, y: { beginAtZero: true, grid: { color: gc }, ticks: { color: tc, precision: 0, font: { family: 'Poppins', size: 11 } }, border: { display: false } } } };
+  return Object.assign(o, extra || {});
+}
+function mkChart(id, cfg) { if (window.Chart) { Chart.defaults.font.family = 'Cairo, Poppins, sans-serif'; Chart.defaults.color = cssv('--muted'); } var el = $(id); if (!el || !window.Chart) { if (el) el.parentNode.innerHTML = '<div class="muted small" style="padding:30px;text-align:center">تعذر تحميل مكتبة الرسوم</div>'; return; } A.charts[id] = new Chart(el, cfg); }
+function chartCard(id, title, sub, h) { return '<div class="card"><div class="ch-title">' + title + '</div><div class="ch-sub">' + (sub || '') + '</div><div class="chart-box" style="height:' + (h || 280) + 'px"><canvas id="' + id + '"></canvas></div></div>'; }
+function dayLabels() { return A.d.daily.keys.map(function (k) { k = String(k); return Number(k.slice(6, 8)) + '/' + Number(k.slice(4, 6)); }); }
+function lineDs(label, data, i) { var c = series(i); return { label: label, data: data, borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: data.length > 40 ? 0 : 3, pointHoverRadius: 6, tension: .3 }; }
+function kpi(icon, value, label, sub, hero) { return '<div class="card kpi ' + (hero ? 'hero' : '') + '"><span class="ki">' + icon + '</span><span class="kl">' + label + '</span><span class="kv">' + value + '</span><span class="ks">' + (sub || '') + '</span></div>'; }
+
+/* =====================================================================
+   OVERVIEW
+   ===================================================================== */
+V.overview = function () {
+  var k = A.d.kpi, d = A.d;
+  var f = d.funnel, max = f[0][1] || 1;
+  return '<div class="grid kpis">' +
+    kpi('👥', n(k.totalUsers), 'إجمالي الطلاب', '+' + k.newToday + ' اليوم · +' + k.new7 + ' هذا الأسبوع', true) +
+    kpi('🟢', n(k.online), 'متصل الآن', 'خلال آخر دقيقتين ونصف') +
+    kpi('📅', n(k.dau) + ' / ' + n(k.wau) + ' / ' + n(k.mau), 'نشطون: يوم / أسبوع / شهر', 'مستخدمون مميزون') +
+    kpi('🔐', n(k.sessions), 'عدد الزيارات (دخول)', 'خلال الفترة المحددة') +
+    kpi('⏱️', k.avgSessionMin + ' د', 'متوسط مدة الجلسة', 'إجمالي ' + k.totalHours + ' ساعة') +
+    kpi('🔁', k.returningPct + '%', 'معدل العودة', 'زاروا في يومين مختلفين أو أكثر') +
+    kpi('✅', n(k.lessonsPassed), 'دروس اجتيزت', 'متوسط الدرجات ' + k.avgScore + '%') +
+    kpi('🎓', n(k.ieltsAttempts), 'محاولات IELTS', 'متوسط Band ' + (k.avgBand || '—')) +
+    kpi('🤖', n(k.aiUsers), 'استخدموا المدرّس الذكي', d.aiKeySet ? 'الذكاء الاصطناعي مفعّل' : '⚠️ لم يُضبط المفتاح') +
+    kpi('✍️', n(k.pendingReviews), 'مقالات بانتظار التصحيح', '<a href="#" onclick="nav(\'ielts\');return false">صحّح الآن ←</a>') +
+    '</div><div class="grid charts" style="margin-top:14px">' +
+    chartCard('cDaily', '📈 الحركة اليومية', 'التسجيلات والزيارات والمستخدمون النشطون يومياً') +
+    chartCard('cHourly', '🕐 أوقات الذروة', 'عدد الأنشطة حسب ساعة اليوم (توقيت القاهرة)') +
+    chartCard('cLevels', '🪜 توزيع الطلاب على المستويات', 'المستوى الحالي لكل طالب') +
+    chartCard('cDevices', '📱 الأجهزة المستخدمة', 'نسبة الزيارات حسب نوع الجهاز') +
+    '</div><div class="grid charts" style="margin-top:14px"><div class="card"><div class="ch-title">🔻 قمع التعلم</div><div class="ch-sub">كم طالباً وصل لكل مرحلة</div>' +
+    f.map(function (s) { var p = Math.round(s[1] / max * 100); return '<div class="funnel-row"><span style="width:190px" class="small">' + s[0] + '</span><div style="flex:1"><div class="fb" style="width:' + Math.max(p, 4) + '%">' + s[1] + '</div></div><b class="small en" style="width:44px">' + p + '%</b></div>'; }).join('') + '</div>' +
+    '<div class="card"><div class="row between"><div class="ch-title">⚡ أحدث النشاط</div><button class="btn ghost sm" onclick="nav(\'activity\')">الكل</button></div><div style="max-height:330px;overflow:auto">' + feed(d.activity.filter(function (a) { return !a.isAdmin; }).slice(0, 15)) + '</div></div></div>';
+};
+AF.overview = function () {
+  var d = A.d;
+  mkChart('cDaily', { type: 'line', data: { labels: dayLabels(), datasets: [lineDs('نشطون', d.daily.active, 0), lineDs('زيارات', d.daily.logins, 1), lineDs('تسجيلات جديدة', d.daily.signups, 2)] }, options: baseOpts() });
+  mkChart('cHourly', { type: 'bar', data: { labels: d.hourly.map(function (_, i) { return i + ':00'; }), datasets: [{ label: 'أنشطة', data: d.hourly, backgroundColor: series(0), borderRadius: 4, borderSkipped: false, maxBarThickness: 22 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+  var lv = d.levelDist; mkChart('cLevels', { type: 'bar', data: { labels: lv.map(function (_, i) { return 'L' + i; }), datasets: [{ label: 'طلاب', data: lv, backgroundColor: series(6), borderRadius: 4, borderSkipped: false, maxBarThickness: 30 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+  var dv = Object.keys(d.devices); mkChart('cDevices', { type: 'doughnut', data: { labels: dv.length ? dv : ['لا بيانات'], datasets: [{ data: dv.length ? dv.map(function (x) { return d.devices[x]; }) : [1], backgroundColor: dv.length ? dv.map(function (_, i) { return series(i); }) : [cssv('--border')], borderColor: cssv('--card'), borderWidth: 2 }] }, options: { maintainAspectRatio: false, cutout: '62%', plugins: { legend: { position: 'bottom', labels: { color: cssv('--text'), font: { family: 'Cairo', weight: '700' } } } } } });
+};
+function feed(list) {
+  if (!list.length) return '<div class="muted" style="padding:20px;text-align:center">لا يوجد نشاط بعد</div>';
+  return list.map(function (a) { var t = tl(a.type); return '<div class="feed-item"><div class="fi">' + t[0] + '</div><div style="flex:1;min-width:0"><b>' + esc(a.name) + '</b> <span class="muted small">' + t[1] + '</span><div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" dir="auto">' + esc(a.detail) + (a.value !== '' && a.value !== undefined ? ' · <b>' + esc(a.value) + '</b>' : '') + '</div></div><span class="small muted" title="' + dt(a.ts) + '">' + ago(a.ts) + '</span></div>'; }).join('');
+}
+
+/* =====================================================================
+   LIVE
+   ===================================================================== */
+V.live = function () {
+  var on = A.d.online, today = A.d.sessions.filter(function (s) { return Date.now() - s.loginAt < 864e5; });
+  return '<div class="grid kpis">' + kpi('🟢', on.filter(function (o) { return !o.isAdmin; }).length, 'طالب متصل الآن', 'يتحدث تلقائياً كل 30 ثانية', true) + kpi('🔐', today.length, 'زيارات آخر 24 ساعة', '') + kpi('⏱️', dur(today.reduce(function (s, x) { return s + x.duration; }, 0)), 'إجمالي الوقت آخر 24 ساعة', '') + '</div>' +
+    '<div class="card" style="margin-top:14px"><div class="ch-title">🟢 المتصلون الآن</div><div class="tbl-wrap"><table class="tbl"><tr><th>المستخدم</th><th>الجهاز</th><th>دخل</th><th>آخر نشاط</th><th>مدة الجلسة</th><th></th></tr>' +
+    (on.length ? on.map(function (s) { return '<tr><td><div class="row"><div class="av">' + esc(s.name.charAt(0)) + '</div><div><b>' + esc(s.name) + '</b>' + (s.isAdmin ? ' <span class="chip p">أدمن</span>' : '') + '<div class="muted small en">' + esc(s.email) + '</div></div></div></td><td class="small">' + esc(s.device) + '</td><td class="small">' + dt(s.loginAt) + '</td><td><span class="chip good">' + ago(s.lastSeen) + '</span></td><td>' + dur((s.lastSeen - s.loginAt) / 1000) + '</td><td>' + (s.isAdmin || !isAdm() ? '' : '<button class="btn red sm" onclick="' + act(function () { kick(s.token, s.name); }) + '">⛔ إنهاء</button>') + '</td></tr>'; }).join('') : '<tr><td colspan="6" class="muted" style="text-align:center;padding:30px">لا يوجد أحد متصل الآن</td></tr>') + '</table></div></div>' +
+    '<div class="card" style="margin-top:14px"><div class="ch-title">🕘 آخر عمليات الدخول</div>' + sessTable(A.d.sessions.slice(0, 25)) + '</div>';
+};
+function kick(tok, name) { if (!confirm('إنهاء جلسة ' + name + '؟')) return; api('adminForceLogout', A.token, tok).then(function () { toast('⛔ تم إنهاء الجلسة'); load(false); }).catch(function (e) { toast(e.message); }); }
+
+/* =====================================================================
+   SESSIONS
+   ===================================================================== */
+function sessTable(list) {
+  return '<div class="tbl-wrap"><table class="tbl"><tr><th>المستخدم</th><th>🔓 الدخول</th><th>🚪 الخروج / آخر ظهور</th><th>المدة</th><th>الجهاز</th><th>الحالة</th><th></th></tr>' +
+    (list.length ? list.map(function (s) { var st = ST[s.status] || ['', s.status]; return '<tr><td><b>' + esc(s.name) + '</b>' + (s.isAdmin ? ' <span class="chip p">أدمن</span>' : '') + '<div class="muted small en">' + esc(s.email) + '</div></td><td class="small">' + dt(s.loginAt) + '</td><td class="small">' + (s.logoutAt ? dt(s.logoutAt) : dt(s.lastSeen)) + '</td><td><b>' + dur(s.duration) + '</b></td><td class="small">' + esc(s.device) + '</td><td><span class="chip ' + st[0] + '">' + st[1] + '</span></td><td>' + ((s.status === 'online' || s.status === 'idle') && !s.isAdmin && isAdm() ? '<button class="btn ghost sm" onclick="' + act(function () { kick(s.token, s.name); }) + '">⛔</button>' : '') + '</td></tr>'; }).join('') : '<tr><td colspan="7" class="muted" style="text-align:center;padding:30px">لا توجد جلسات</td></tr>') + '</table></div>';
+}
+V.sessions = function () {
+  var f = A.filters.sess || { q: '', st: '' };
+  var list = A.d.sessions.filter(function (s) { return (!f.q || (s.name + s.email).toLowerCase().indexOf(f.q.toLowerCase()) > -1) && (!f.st || s.status === f.st); });
+  var byStatus = {}; A.d.sessions.forEach(function (s) { byStatus[s.status] = (byStatus[s.status] || 0) + 1; });
+  return '<div class="grid kpis">' + kpi('🔐', A.d.sessions.length, 'جلسات في الفترة', '', true) + Object.keys(ST).filter(function (k) { return byStatus[k]; }).map(function (k) { return kpi(ST[k][1].split(' ')[0], byStatus[k], ST[k][1].split(' ').slice(1).join(' '), ''); }).join('') + '</div>' +
+    '<div class="grid charts" style="margin-top:14px">' + chartCard('cLogins', '🔐 الزيارات اليومية ومدة الاستخدام', 'عدد مرات الدخول يومياً') + chartCard('cMinutes', '⏱️ دقائق الاستخدام يومياً', 'مجموع مدة الجلسات بالدقائق') + '</div>' +
+    '<div class="card" style="margin-top:14px"><div class="row between" style="margin-bottom:10px"><div class="ch-title">📋 سجل الدخول والخروج</div><div class="row"><input class="inp" style="width:220px" placeholder="🔎 بحث بالاسم أو البريد" value="' + esc(f.q) + '" oninput="A.filters.sess={q:this.value,st:(A.filters.sess||{}).st||\'\'};rerenderTable()"><select class="inp" style="width:auto" onchange="A.filters.sess={q:(A.filters.sess||{}).q||\'\',st:this.value};render()"><option value="">كل الحالات</option>' + Object.keys(ST).map(function (k) { return '<option value="' + k + '" ' + (f.st === k ? 'selected' : '') + '>' + ST[k][1] + '</option>'; }).join('') + '</select><button class="btn ghost sm" onclick="exportCsv(\'Sessions\')">⬇️ CSV</button></div></div><div id="sessTbl">' + sessTable(list) + '</div></div>';
+};
+function rerenderTable() { clearTimeout(A.rt); A.rt = setTimeout(function () { var f = A.filters.sess; var list = A.d.sessions.filter(function (s) { return (!f.q || (s.name + s.email).toLowerCase().indexOf(f.q.toLowerCase()) > -1) && (!f.st || s.status === f.st); }); $('sessTbl').innerHTML = sessTable(list); }, 200); }
+AF.sessions = function () {
+  mkChart('cLogins', { type: 'bar', data: { labels: dayLabels(), datasets: [{ label: 'زيارات', data: A.d.daily.logins, backgroundColor: series(0), borderRadius: 4, borderSkipped: false, maxBarThickness: 24 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+  mkChart('cMinutes', { type: 'line', data: { labels: dayLabels(), datasets: [Object.assign(lineDs('دقائق', A.d.daily.minutes, 1), { fill: true, backgroundColor: series(1) + '26' })] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+};
+
+/* =====================================================================
+   USERS
+   ===================================================================== */
+V.users = function () {
+  var f = A.filters.users || { q: '', role: '', st: '', sort: 'lastSeen' };
+  var list = A.d.users.filter(function (u) { return (!f.q || (u.name + u.email).toLowerCase().indexOf(f.q.toLowerCase()) > -1) && (!f.role || u.role === f.role) && (!f.st || u.status === f.st); })
+    .sort(function (a, b) { return (b[f.sort] || 0) - (a[f.sort] || 0); });
+  var sortBtn = function (k, l) { return '<th onclick="A.filters.users=Object.assign(A.filters.users||{},{sort:\'' + k + '\'});render()">' + l + (f.sort === k ? ' ▼' : '') + '</th>'; };
+  return '<div class="card"><div class="row between" style="margin-bottom:12px"><div class="row"><input class="inp" style="width:240px" placeholder="🔎 بحث بالاسم أو البريد" id="uq" value="' + esc(f.q) + '" onchange="A.filters.users=Object.assign(A.filters.users||{},{q:this.value});render()">' +
+    '<select class="inp" style="width:auto" onchange="A.filters.users=Object.assign(A.filters.users||{},{role:this.value});render()"><option value="">كل الأدوار</option><option value="student" ' + (f.role === 'student' ? 'selected' : '') + '>طالب</option><option value="staff" ' + (f.role === 'staff' ? 'selected' : '') + '>مساعد</option><option value="admin" ' + (f.role === 'admin' ? 'selected' : '') + '>أدمن</option></select>' +
+    '<select class="inp" style="width:auto" onchange="A.filters.users=Object.assign(A.filters.users||{},{st:this.value});render()"><option value="">كل الحالات</option><option value="active" ' + (f.st === 'active' ? 'selected' : '') + '>نشط</option><option value="blocked" ' + (f.st === 'blocked' ? 'selected' : '') + '>موقوف</option></select></div>' +
+    '<div class="row"><span class="chip">' + list.length + ' مستخدم</span>' + (isAdm() ? '<button class="btn sm" onclick="addUser()">➕ إضافة مستخدم</button>' : '') + '<button class="btn ghost sm" onclick="exportCsv(\'Users\')">⬇️ CSV</button></div></div>' +
+    '<div class="tbl-wrap"><table class="tbl"><tr><th>المستخدم</th><th>الحالة</th>' + sortBtn('level', 'المستوى') + sortBtn('xp', 'XP') + sortBtn('lessonsPassed', 'دروس') + sortBtn('streak', '🔥') + sortBtn('timeMin', 'الوقت') + sortBtn('sessions', 'زيارات') + sortBtn('lastSeen', 'آخر ظهور') + sortBtn('createdAt', 'التسجيل') + '<th>إجراءات</th></tr>' +
+    list.map(function (u) {
+      return '<tr><td><div class="row" style="cursor:pointer" onclick="userDetail(\'' + u.id + '\')"><div class="av">' + esc(u.name.charAt(0)) + '</div><div><b>' + esc(u.name) + '</b>' + (u.role === 'admin' ? ' <span class="chip p">👑 أدمن</span>' : u.role === 'staff' ? ' <span class="chip warn">🛡️ مساعد</span>' : '') + '<div class="muted small en">' + esc(u.email) + '</div></div></div></td>' +
+        '<td><span class="chip ' + (u.status === 'blocked' ? 'crit' : 'good') + '">' + (u.status === 'blocked' ? '⛔ موقوف' : '✓ نشط') + '</span></td><td><b class="en">L' + u.level + '</b>' + (u.placementLevel !== null ? ' <span class="muted small" title="تحديد المستوى">🧭' + u.placementLevel + '</span>' : '') + '</td><td class="en">' + n(u.xp) + '</td><td class="en">' + u.lessonsPassed + '</td><td class="en">' + u.streak + '</td><td>' + dur(u.timeMin * 60) + '</td><td class="en">' + u.sessions + '</td><td class="small">' + ago(u.lastSeen) + '</td><td class="small">' + dt(u.createdAt) + '</td>' +
+        '<td><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn ghost sm" title="التفاصيل" onclick="userDetail(\'' + u.id + '\')">👁️</button>' + (!isAdm() ? '' : '<button class="btn ghost sm" title="تعديل" onclick="editUser(\'' + u.id + '\')">✏️</button><button class="btn ghost sm" title="' + (u.status === 'blocked' ? 'تفعيل' : 'إيقاف') + '" onclick="' + act(function () { updUser(u.id, { status: u.status === 'blocked' ? 'active' : 'blocked' }, u.status === 'blocked' ? 'تفعيل ' + u.name + '؟' : 'إيقاف ' + u.name + '؟ سيتم إخراجه فوراً.'); }) + '">' + (u.status === 'blocked' ? '✅' : '⛔') + '</button>') + '</div></td></tr>';
+    }).join('') + '</table></div></div>';
+};
+function updUser(id, patch, q) { if (q && !confirm(q)) return; api('adminUpdateUser', A.token, id, patch).then(function () { toast('✅ تم الحفظ'); closeModal(); load(false); }).catch(function (e) { toast('⚠️ ' + e.message); }); }
+function editUser(id) {
+  var u = A.d.users.filter(function (x) { return x.id === id; })[0];
+  modal('<h2>✏️ تعديل: ' + esc(u.name) + '</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px;margin-top:10px"><div><label class="lb">الاسم</label><input class="inp" id="eN" value="' + esc(u.name) + '"></div><div><label class="lb">الدور</label><select class="inp" id="eR"><option value="student">طالب</option><option value="staff" ' + (u.role === 'staff' ? 'selected' : '') + '>مساعد (لوحة التحكم)</option><option value="admin" ' + (u.role === 'admin' ? 'selected' : '') + '>أدمن (صلاحيات كاملة)</option></select></div>' +
+    '<div><label class="lb">المستوى (0–12)</label><input class="inp en" type="number" min="0" max="12" id="eL" value="' + u.level + '"></div><div><label class="lb">XP</label><input class="inp en" type="number" id="eX" value="' + u.xp + '"></div><div style="grid-column:1/-1"><label class="lb">كلمة مرور جديدة (اتركها فارغة لعدم التغيير)</label><input class="inp en" id="eP" type="text"></div></div>' +
+    '<div class="row between" style="margin-top:18px"><div class="row"><button class="btn ghost sm" onclick="' + act(function () { if (confirm('إعادة تعيين كل تقدم ' + u.name + '؟ لا يمكن التراجع.')) api('adminResetProgress', A.token, id).then(function () { toast('♻️ تمت إعادة التعيين'); closeModal(); load(false); }).catch(function (e) { toast(e.message); }); }) + '">♻️ إعادة تعيين التقدم</button><button class="btn red sm" onclick="' + act(function () { if (confirm('حذف ' + u.name + ' نهائياً؟')) api('adminDeleteUser', A.token, id).then(function () { toast('🗑 تم الحذف'); closeModal(); load(false); }).catch(function (e) { toast(e.message); }); }) + '">🗑 حذف</button></div>' +
+    '<button class="btn" onclick="' + act(function () { var p = { name: $('eN').value, role: $('eR').value, level: $('eL').value, xp: $('eX').value }; if ($('eP').value) p.password = $('eP').value; updUser(id, p); }) + '">💾 حفظ</button></div>');
+}
+function addUser() {
+  modal('<h2>➕ إضافة مستخدم</h2><label class="lb">الاسم</label><input class="inp" id="nN"><label class="lb">البريد</label><input class="inp en" id="nE"><label class="lb">كلمة المرور</label><input class="inp en" id="nP"><label class="lb">الدور</label><select class="inp" id="nR"><option value="student">طالب</option><option value="staff">مساعد</option><option value="admin">أدمن</option></select><button class="btn" style="margin-top:16px" onclick="' + act(function () { api('adminCreateUser', A.token, $('nN').value, $('nE').value, $('nP').value, $('nR').value).then(function () { toast('✅ تمت الإضافة'); closeModal(); load(false); }).catch(function (e) { toast('⚠️ ' + e.message); }); }) + '">إضافة</button>');
+}
+function userDetail(id) {
+  modal('<div class="spinner" style="margin:40px auto"></div>');
+  api('adminUserDetail', A.token, id).then(function (d) {
+    var u = d.user, lessons = d.progress.filter(function (p) { return /^L\d/.test(p.id); });
+    var totalT = d.sessions.reduce(function (s, x) { return s + x.duration; }, 0);
+    modal('<div class="row" style="gap:14px"><div class="av" style="width:60px;height:60px;font-size:26px">' + esc(u.name.charAt(0)) + '</div><div><h2>' + esc(u.name) + '</h2><div class="muted en">' + esc(u.email) + '</div><div class="small muted">سجّل ' + dt(u.createdAt) + ' · ' + esc(u.device) + '</div></div></div>' +
+      '<div class="grid kpis" style="margin:16px 0">' + kpi('🪜', 'L' + u.level, 'المستوى', u.placementLevel !== null ? 'تحديد المستوى: ' + u.placementLevel : 'لم يؤدِ اختبار التحديد') + kpi('⭐', n(u.xp), 'XP', '🔥 ' + u.streak + ' يوم') + kpi('✅', lessons.filter(function (p) { return p.passed; }).length, 'دروس ناجحة', 'من ' + lessons.length + ' محاولة') + kpi('⏱️', dur(totalT), 'إجمالي الوقت', d.sessions.length + ' زيارة') + '</div>' +
+      '<div class="tabs">' + ['الجلسات', 'النشاط', 'الاختبارات'].map(function (t, i) { return '<button class="' + (i === 0 ? 'on' : '') + '" onclick="document.querySelectorAll(\'.ud\').forEach(function(e,k){e.classList.toggle(\'hidden\',k!==' + i + ')});this.parentNode.querySelectorAll(\'button\').forEach(function(b){b.classList.remove(\'on\')});this.classList.add(\'on\')">' + t + '</button>'; }).join('') + '</div>' +
+      '<div class="ud tbl-wrap" style="max-height:360px"><table class="tbl"><tr><th>الدخول</th><th>الخروج</th><th>المدة</th><th>الجهاز</th><th>الحالة</th></tr>' + d.sessions.map(function (s) { var st = ST[s.status] || ['', s.status]; return '<tr><td class="small">' + dt(s.loginAt) + '</td><td class="small">' + (s.logoutAt ? dt(s.logoutAt) : dt(s.lastSeen)) + '</td><td>' + dur(s.duration) + '</td><td class="small">' + esc(s.device) + '</td><td><span class="chip ' + st[0] + '">' + st[1] + '</span></td></tr>'; }).join('') + '</table></div>' +
+      '<div class="ud hidden" style="max-height:360px;overflow:auto">' + feed(d.activity.map(function (a) { a.name = ''; return a; })) + '</div>' +
+      '<div class="ud hidden tbl-wrap" style="max-height:360px"><table class="tbl"><tr><th>النوع</th><th>المرجع</th><th>النتيجة</th><th>التاريخ</th></tr>' + d.quizzes.map(function (q) { return '<tr><td>' + esc(q.kind) + '</td><td class="en">' + esc(q.refId) + '</td><td><span class="chip ' + (q.percent >= 70 ? 'good' : 'crit') + '">' + q.score + '/' + q.total + ' · ' + q.percent + '%</span></td><td class="small">' + dt(q.ts) + '</td></tr>'; }).join('') + '</table></div>' +
+      '<div class="row" style="margin-top:14px"><button class="btn sm" onclick="editUser(\'' + id + '\')">✏️ تعديل</button></div>');
+  }).catch(function (e) { closeModal(); toast(e.message); });
+}
+
+/* =====================================================================
+   ACTIVITY
+   ===================================================================== */
+V.activity = function () {
+  var f = A.filters.act || '', types = A.d.activityTypes, list = A.d.activity.filter(function (a) { return !f || a.type === f; });
+  var keys = Object.keys(types).sort(function (a, b) { return types[b] - types[a]; });
+  return '<div class="grid charts">' + chartCard('cTypes', '⚡ أنواع النشاط', 'عدد مرات كل نوع خلال الفترة', 320) + chartCard('cWeek', '📅 النشاط حسب أيام الأسبوع', 'مجموع الأنشطة لكل يوم', 320) + '</div>' +
+    '<div class="card" style="margin-top:14px"><div class="row between"><div class="ch-title">📜 سجل النشاط (آخر 300)</div><div class="row"><select class="inp" style="width:auto" onchange="A.filters.act=this.value;render()"><option value="">كل الأنواع</option>' + Object.keys(TYPE_AR).map(function (k) { return '<option value="' + k + '" ' + (f === k ? 'selected' : '') + '>' + TYPE_AR[k][1] + '</option>'; }).join('') + '</select><button class="btn ghost sm" onclick="exportCsv(\'Activity\')">⬇️ CSV</button></div></div><div style="max-height:600px;overflow:auto">' + feed(list) + '</div></div>';
+};
+AF.activity = function () {
+  var t = A.d.activityTypes, keys = Object.keys(t).sort(function (a, b) { return t[b] - t[a]; }).slice(0, 12);
+  mkChart('cTypes', { type: 'bar', data: { labels: keys.map(function (k) { return tl(k)[1]; }), datasets: [{ label: 'العدد', data: keys.map(function (k) { return t[k]; }), backgroundColor: series(0), borderRadius: 4, borderSkipped: false, maxBarThickness: 20 }] }, options: baseOpts({ indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, grid: { color: cssv('--grid') }, ticks: { color: cssv('--muted'), precision: 0 } }, y: { grid: { display: false }, ticks: { color: cssv('--text'), font: { family: 'Cairo', weight: '700' } } } } }) });
+  var wd = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+  mkChart('cWeek', { type: 'bar', data: { labels: wd, datasets: [{ label: 'أنشطة', data: A.d.weekday, backgroundColor: series(6), borderRadius: 4, borderSkipped: false, maxBarThickness: 36 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+};
+
+/* =====================================================================
+   LEARNING
+   ===================================================================== */
+V.learning = function () {
+  var d = A.d;
+  var lt = function (rows, empty) { return '<div class="tbl-wrap"><table class="tbl"><tr><th>الدرس</th><th>المحاولات</th><th>متوسط الدرجة</th><th>نسبة النجاح</th></tr>' + (rows.length ? rows.map(function (l) { return '<tr><td><b class="en">' + esc(l.id) + '</b> <span class="small">' + esc(l.title) + '</span></td><td class="en">' + l.attempts + '</td><td><span class="chip ' + (l.avg >= 70 ? 'good' : l.avg >= 50 ? 'warn' : 'crit') + '">' + l.avg + '%</span></td><td class="en">' + l.passRate + '%</td></tr>'; }).join('') : '<tr><td colspan="4" class="muted" style="text-align:center;padding:24px">' + empty + '</td></tr>') + '</table></div>'; };
+  return '<div class="grid kpis">' + kpi('✅', n(d.kpi.lessonsPassed), 'دروس اجتيزت', '', true) + kpi('📊', d.kpi.avgScore + '%', 'متوسط درجات الدروس', '') + Object.keys(d.quizKinds).map(function (k) { return kpi('🎯', d.quizKinds[k], esc(k), 'محاولة'); }).join('') + '</div>' +
+    '<div class="grid charts" style="margin-top:14px">' + chartCard('cLessons', '📚 الدروس المجتازة يومياً', 'عدد مرات النجاح في الدروس') + chartCard('cScores', '🎯 توزيع درجات الاختبارات', 'عدد المحاولات في كل نطاق درجات') + '</div>' +
+    '<div class="grid charts" style="margin-top:14px"><div class="card"><div class="ch-title">🔥 الدروس الأكثر محاولة</div>' + lt(d.topLessons, 'لا بيانات بعد') + '</div><div class="card"><div class="ch-title">⚠️ أصعب الدروس (أقل متوسط)</div><div class="ch-sub">راجع شرح هذه الدروس أو أضف أنشطة دعم لها</div>' + lt(d.hardLessons, 'لا توجد بيانات كافية') + '</div></div>';
+};
+AF.learning = function () {
+  mkChart('cLessons', { type: 'bar', data: { labels: dayLabels(), datasets: [{ label: 'دروس', data: A.d.daily.lessons, backgroundColor: series(2), borderRadius: 4, borderSkipped: false, maxBarThickness: 24 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+  mkChart('cScores', { type: 'bar', data: { labels: ['أقل من 50%', '50–69%', '70–89%', '90–100%'], datasets: [{ label: 'محاولات', data: A.d.scoreBuckets, backgroundColor: [cssv('--crit'), cssv('--warn'), series(0), cssv('--good')], borderRadius: 4, borderSkipped: false, maxBarThickness: 60 }] }, options: baseOpts({ plugins: { legend: { display: false } } }) });
+};
+
+/* =====================================================================
+   IELTS & WRITING REVIEW
+   ===================================================================== */
+V.ielts = function () {
+  var d = A.d, w = d.writings, f = A.filters.wr || 'pending';
+  var list = w.filter(function (x) { return f === 'all' || (f === 'pending' ? x.reviewBand === null : x.reviewBand !== null); });
+  return '<div class="grid kpis">' + kpi('🎓', n(d.kpi.ieltsAttempts), 'محاولات IELTS', 'متوسط Band ' + (d.kpi.avgBand || '—'), true) + d.ielts.map(function (s) { return kpi({ listening: '🎧', reading: '📖', writing: '✍️' }[s.skill] || '🎯', s.n, s.skill, 'متوسط Band ' + s.avg); }).join('') + kpi('⏳', d.kpi.pendingReviews, 'بانتظار التصحيح', '') + '</div>' +
+    '<div class="card" style="margin-top:14px"><div class="row between"><div class="ch-title">✍️ مقالات الطلاب</div><div class="tabs" style="margin:0">' + [['pending', '⏳ بانتظار التصحيح'], ['done', '✅ مصححة'], ['all', 'الكل']].map(function (t) { return '<button class="' + (f === t[0] ? 'on' : '') + '" onclick="A.filters.wr=\'' + t[0] + '\';render()">' + t[1] + '</button>'; }).join('') + '</div></div>' +
+    (list.length ? list.map(function (x) {
+      var ai = null; try { ai = x.aiFeedback ? JSON.parse(x.aiFeedback) : null; } catch (e) {}
+      return '<div class="card" style="margin-top:12px;box-shadow:none"><div class="row between"><div><b>' + esc(x.name) + '</b> <span class="chip en">' + esc(x.taskId) + '</span> <span class="muted small">' + dt(x.ts) + ' · ' + x.words + ' كلمة</span></div><div class="row"><span class="chip p">🤖 ' + x.band + '</span>' + (x.reviewBand !== null ? '<span class="chip good">👩‍🏫 ' + x.reviewBand + '</span>' : '') + '</div></div>' +
+        '<details style="margin-top:8px" ' + (f === 'pending' ? 'open' : '') + '><summary style="cursor:pointer;font-weight:700">عرض المقال</summary><div class="en" style="white-space:pre-wrap;line-height:1.8;background:var(--bg2);padding:12px;border-radius:12px;margin-top:8px;text-align:left">' + esc(x.text) + '</div>' +
+        (ai ? '<div class="small" style="margin-top:8px">🤖 TA ' + ai.ta + ' · CC ' + ai.cc + ' · LR ' + ai.lr + ' · GRA ' + ai.gra + (ai.improvements ? '<br>' + ai.improvements.map(esc).join(' · ') : '') + '</div>' : '') + '</details>' +
+        '<div class="row" style="margin-top:10px;align-items:flex-start"><div style="width:110px"><label class="lb">Band</label><input class="inp en" type="number" min="0" max="9" step="0.5" id="gb' + x.row + '" value="' + (x.reviewBand !== null ? x.reviewBand : x.band) + '"></div><div style="flex:1;min-width:220px"><label class="lb">ملاحظات المعلم للطالب</label><textarea class="inp" id="gf' + x.row + '" rows="2">' + esc(x.feedback) + '</textarea></div><button class="btn green" style="margin-top:28px" onclick="' + act(function () { api('adminGradeWriting', A.token, x.row, $('gb' + x.row).value, $('gf' + x.row).value).then(function () { toast('✅ تم حفظ التصحيح'); load(false); }).catch(function (e) { toast(e.message); }); }) + '">💾 حفظ التصحيح</button></div></div>';
+    }).join('') : '<div class="muted" style="text-align:center;padding:30px">لا توجد مقالات هنا 🎉</div>') + '</div>';
+};
+
+/* =====================================================================
+   CONTENT: teacher activities (listening links, reading texts…)
+   ===================================================================== */
+var SKILLS = [['listening', '🎧 استماع'], ['reading', '📖 قراءة'], ['video', '🎬 فيديو'], ['speaking', '🎤 تحدث'], ['writing', '✍️ كتابة']];
+V.content = function () {
+  var acts = A.d.activities;
+  return '<div class="card" style="background:linear-gradient(135deg,rgba(108,92,231,.1),rgba(253,121,168,.08))"><div class="row between"><div><div class="ch-title">🎧 أنشطة المعلم</div><p class="muted small">أضف روابط استماع (MP3 / Google Drive / YouTube / SoundCloud) أو نصوص قراءة لأي مستوى أو درس، مع أسئلة تُصحح تلقائياً. تظهر للطلاب فوراً في صفحة المستوى أو الدرس وفي قسم المهارات.</p></div><button class="btn" onclick="editAct()">➕ نشاط جديد</button></div></div>' +
+    '<div class="card" style="margin-top:14px"><div class="tbl-wrap"><table class="tbl"><tr><th>النشاط</th><th>المهارة</th><th>المكان</th><th>الأسئلة</th><th>الحالة</th><th></th></tr>' +
+    (acts.length ? acts.map(function (a) { var qn = a.questions.split(/\n/).filter(function (l) { return l.trim(); }).length; return '<tr><td><b>' + esc(a.title) + '</b><div class="muted small en" style="max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(a.url || (a.content ? a.content.slice(0, 60) + '…' : '')) + '</div></td><td>' + (SKILLS.filter(function (s) { return s[0] === a.skill; })[0] || ['', a.skill])[1] + '</td><td>' + (a.lessonId ? '<span class="chip p en">' + esc(a.lessonId) + '</span>' : a.level !== '' ? '<span class="chip">المستوى ' + a.level + '</span>' : '<span class="chip">عام</span>') + '</td><td class="en">' + qn + '</td><td><span class="chip ' + (a.active ? 'good' : '') + '">' + (a.active ? 'منشور' : 'مخفي') + '</span></td><td><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn ghost sm" onclick="editAct(\'' + a.id + '\')">✏️</button><button class="btn ghost sm" onclick="' + act(function () { if (confirm('حذف النشاط؟')) api('adminDeleteActivity', A.token, a.id).then(function () { toast('🗑 تم الحذف'); load(false); }); }) + '">🗑</button></div></td></tr>'; }).join('') : '<tr><td colspan="6" class="muted" style="text-align:center;padding:30px">لا توجد أنشطة بعد — أضف أول نشاط استماع!</td></tr>') + '</table></div></div>';
+};
+function editAct(id) {
+  var a = id ? A.d.activities.filter(function (x) { return x.id === id; })[0] : { title: '', skill: 'listening', level: '', lessonId: '', url: '', content: '', instructions: '', questions: '', active: true };
+  var lessonOpts = '<option value="">— بدون درس محدد (على مستوى المستوى) —</option>' + A.d.lessonIndex.map(function (l) { return '<optgroup label="المستوى ' + l.n + ' — ' + esc(l.name) + '">' + l.lessons.map(function (x) { return '<option value="' + x.id + '" ' + (a.lessonId === x.id ? 'selected' : '') + '>' + x.id + ' · ' + esc(x.title) + '</option>'; }).join('') + '</optgroup>'; }).join('');
+  modal('<h2>' + (id ? '✏️ تعديل نشاط' : '➕ نشاط جديد') + '</h2><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px;margin-top:8px">' +
+    '<div style="grid-column:1/-1"><label class="lb">العنوان</label><input class="inp" id="aT" value="' + esc(a.title) + '" placeholder="مثال: Listening — At the Airport"></div>' +
+    '<div><label class="lb">المهارة</label><select class="inp" id="aS">' + SKILLS.map(function (s) { return '<option value="' + s[0] + '" ' + (a.skill === s[0] ? 'selected' : '') + '>' + s[1] + '</option>'; }).join('') + '</select></div>' +
+    '<div><label class="lb">المستوى</label><select class="inp" id="aL"><option value="">عام (كل المستويات)</option>' + A.d.lessonIndex.map(function (l) { return '<option value="' + l.n + '" ' + (String(a.level) === String(l.n) ? 'selected' : '') + '>المستوى ' + l.n + ' — ' + esc(l.name) + '</option>'; }).join('') + '</select></div>' +
+    '<div style="grid-column:1/-1"><label class="lb">ربط بدرس محدد (اختياري — سيظهر داخل صفحة الدرس)</label><select class="inp" id="aD">' + lessonOpts + '</select></div>' +
+    '<div style="grid-column:1/-1"><label class="lb">🔗 رابط الصوت / الفيديو</label><input class="inp en" id="aU" value="' + esc(a.url) + '" placeholder="https://drive.google.com/file/d/…  أو  https://youtu.be/…  أو  ملف .mp3"><div class="muted small" style="margin-top:4px">💡 Google Drive: اجعل الملف "أي شخص لديه الرابط" ثم الصق الرابط كما هو.</div></div>' +
+    '<div style="grid-column:1/-1"><label class="lb">📝 النص (نص القراءة، أو نص التسجيل Transcript يظهر بعد الإجابة في الاستماع)</label><textarea class="inp en" id="aC" rows="5" style="text-align:left">' + esc(a.content) + '</textarea><div class="muted small">إذا لم تضع رابطاً لنشاط استماع، سيُقرأ هذا النص بصوت آلي للطالب.</div></div>' +
+    '<div style="grid-column:1/-1"><label class="lb">📌 تعليمات للطالب</label><input class="inp" id="aI" value="' + esc(a.instructions) + '" placeholder="استمع مرتين ثم أجب عن الأسئلة"></div>' +
+    '<div style="grid-column:1/-1"><label class="lb">❓ الأسئلة — سطر لكل سؤال</label><textarea class="inp en" id="aQ" rows="7" style="text-align:left" placeholder="Where is the man going? | London | *Paris | Rome">' + esc(a.questions) + '</textarea>' +
+    '<pre class="help">Multiple choice (* = correct):\nWhere is the man going? | London | *Paris | Rome\n\nFill the gap (= accepted answers separated by /):\nThe flight leaves at ______ | =7:30 / 7.30 / half past seven</pre></div>' +
+    '<div class="row"><button class="switch ' + (a.active ? 'on' : '') + '" id="aA" onclick="this.classList.toggle(\'on\')"></button> منشور للطلاب</div></div>' +
+    '<div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" id="aBtn" onclick="' + act(function () {
+      var b = $('aBtn'); b.disabled = true;
+      api('adminSaveActivity', A.token, { id: id || '', title: $('aT').value, skill: $('aS').value, level: $('aL').value, lessonId: $('aD').value, url: $('aU').value, content: $('aC').value, instructions: $('aI').value, questions: $('aQ').value, active: $('aA').classList.contains('on') })
+        .then(function (r) { toast('✅ تم الحفظ' + (r.invalidLines ? ' — ⚠️ ' + r.invalidLines + ' سطر بصيغة غير صحيحة تم تجاهله' : '')); closeModal(); load(false); })
+        .catch(function (e) { b.disabled = false; toast('⚠️ ' + e.message); });
+    }) + '">💾 حفظ النشاط</button></div>');
+  $('aD').onchange = function () { var v = this.value; if (v) { var m = v.match(/^L(\d+)/); if (m) $('aL').value = m[1]; } };
+}
+
+/* =====================================================================
+   TEAM & ACCESS
+   ===================================================================== */
+V.team = function () {
+  return '<div class="card" style="background:linear-gradient(135deg,rgba(108,92,231,.12),rgba(253,121,168,.1))"><div class="ch-title">🛡️ منح صلاحية الدخول للوحة التحكم</div><p class="muted small" style="margin:4px 0 12px">اكتب أي بريد إلكتروني واختر الصلاحية. إذا كان الحساب موجوداً تُطبق فوراً، وإن لم يكن مسجلاً ستُطبق تلقائياً عند تسجيله في المنصة. أصحاب الصلاحية يظهر لهم زر <b>لوحة التحكم</b> داخل المنصة ويتصفحون كل المستويات بدون قفل.</p>' +
+    '<div class="row"><input class="inp en" id="gE" placeholder="name@example.com" style="flex:1;min-width:220px"><select class="inp" id="gR" style="width:auto"><option value="staff">🛡️ مساعد — متابعة وتصحيح وأنشطة</option><option value="admin">👑 أدمن — صلاحيات كاملة</option></select><button class="btn" onclick="' + act(function () {
+      api('adminGrantAccess', A.token, $('gE').value, $('gR').value).then(function (r) { toast(r.registered ? '✅ تم منح الصلاحية' : '✅ تم الحفظ — ستُطبق عند تسجيله'); $('gE').value = ''; loadTeam(); }).catch(function (e) { toast('⚠️ ' + esc(e.message)); });
+    }) + '">➕ منح الصلاحية</button></div></div>' +
+    '<div class="grid charts" style="margin-top:14px"><div class="card"><div class="ch-title">👥 فريق العمل</div><div id="teamList"><div class="spinner" style="margin:30px auto"></div></div></div>' +
+    '<div class="card"><div class="ch-title">📋 الفرق بين الصلاحيات</div><table class="tbl"><tr><th>الإمكانية</th><th>🛡️ مساعد</th><th>👑 أدمن</th></tr>' +
+    [['زر لوحة التحكم داخل المنصة', 1, 1], ['فتح كل المستويات بدون قفل', 1, 1], ['مشاهدة الإحصائيات والجلسات والنشاط', 1, 1], ['تصحيح مقالات IELTS', 1, 1], ['إضافة أنشطة الاستماع والقراءة', 1, 1], ['تصدير البيانات', 1, 1], ['تعديل/إيقاف/حذف المستخدمين', 0, 1], ['إنهاء جلسات الآخرين', 0, 1], ['منح وإزالة الصلاحيات', 0, 1], ['الإعدادات ومفتاح الذكاء الاصطناعي', 0, 1]]
+      .map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + (r[1] ? '✅' : '—') + '</td><td>' + (r[2] ? '✅' : '—') + '</td></tr>'; }).join('') + '</table></div></div>';
+};
+AF.team = function () { loadTeam(); };
+function loadTeam() {
+  api('adminTeam', A.token).then(function (list) {
+    var el = $('teamList'); if (!el) return;
+    el.innerHTML = '<div class="tbl-wrap"><table class="tbl"><tr><th>العضو</th><th>الصلاحية</th><th>الحالة</th><th>منحها</th><th></th></tr>' + list.map(function (t) {
+      return '<tr><td><b>' + esc(t.name || '—') + '</b><div class="en small muted">' + esc(t.email) + '</div></td><td>' + (t.role === 'admin' ? '<span class="chip p">👑 أدمن</span>' : '<span class="chip warn">🛡️ مساعد</span>') + (t.owner ? ' <span class="chip good">المالك</span>' : '') + '</td><td>' + (t.registered ? '<span class="chip good">مسجّل</span><div class="small muted">' + ago(t.lastLogin) + '</div>' : '<span class="chip">⏳ لم يسجل بعد</span>') + '</td><td class="small en">' + esc(t.grantedBy || '') + '</td><td>' + (t.owner ? '' : '<button class="btn ghost sm" onclick="' + act(function () { if (confirm('إزالة صلاحية ' + t.email + '؟')) api('adminRevokeAccess', A.token, t.email).then(function () { toast('تمت الإزالة'); loadTeam(); }).catch(function (e) { toast('⚠️ ' + esc(e.message)); }); }) + '">🗑 إزالة</button>') + '</td></tr>';
+    }).join('') + '</table></div>';
+  }).catch(function (e) { toast(esc(e.message)); });
+}
+
+/* =====================================================================
+   SETTINGS
+   ===================================================================== */
+V.settings = function () {
+  var s = A.d.settings;
+  var sw = function (id, on, label, sub) { return '<div class="row between" style="padding:12px 0;border-bottom:1px solid var(--border)"><div><b>' + label + '</b><div class="muted small">' + sub + '</div></div><button class="switch ' + (on ? 'on' : '') + '" id="' + id + '" onclick="this.classList.toggle(\'on\')"></button></div>'; };
+  return '<div class="grid charts"><div class="card"><div class="ch-title">🏫 إعدادات المنصة</div><label class="lb">اسم المنصة</label><input class="inp" id="sName" value="' + esc(s.platformName) + '"><label class="lb">📢 إعلان يظهر لكل الطلاب (اتركه فارغاً للإخفاء)</label><textarea class="inp" id="sAnn" rows="2">' + esc(s.announcement) + '</textarea>' +
+    '<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><div><label class="lb">درجة النجاح في الدرس %</label><input class="inp en" type="number" id="sPass" value="' + esc(s.passMark) + '"></div><div><label class="lb">الهدف اليومي (دروس)</label><input class="inp en" type="number" id="sGoal" value="' + esc(s.dailyGoal) + '"></div></div>' +
+    sw('sLock', s.lockLevels === 'true', '🔒 قفل المستويات', 'لا يفتح المستوى إلا بعد إكمال السابق أو اختبار التحديد') + sw('sReg', s.allowRegistration === 'true', '🆕 السماح بالتسجيل', 'إيقافه يمنع إنشاء حسابات جديدة') +
+    '<button class="btn" style="margin-top:16px" onclick="saveSettings()">💾 حفظ الإعدادات</button></div>' +
+    '<div class="card"><div class="ch-title">🤖 المدرّس الذكي (AI)</div><p class="muted small" style="margin-bottom:6px">احصل على مفتاح Gemini مجاني من <a href="https://aistudio.google.com/apikey" target="_blank">Google AI Studio</a> والصقه هنا. يُحفظ المفتاح بأمان في قاعدة البيانات (جدول مقفول) ولا يصل للمتصفح أبداً.</p>' +
+    '<div class="row" style="margin:8px 0"><span class="chip ' + (A.d.aiKeySet ? 'good' : 'crit') + '">' + (A.d.aiKeySet ? '✅ المفتاح مضبوط' : '⚠️ لا يوجد مفتاح') + '</span></div>' +
+    sw('sAi', s.aiEnabled === 'true', 'تفعيل المدرّس الذكي', 'محادثة + ممتحن Speaking + تصحيح الكتابة') +
+    '<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><div><label class="lb">المزوّد</label><select class="inp" id="sProv"><option value="gemini" ' + (s.aiProvider === 'gemini' ? 'selected' : '') + '>Google Gemini</option><option value="openai" ' + (s.aiProvider === 'openai' ? 'selected' : '') + '>OpenAI</option></select></div><div><label class="lb">النموذج</label><input class="inp en" id="sModel" value="' + esc(s.aiModel) + '"></div></div>' +
+    '<label class="lb">مفتاح API (اتركه فارغاً للإبقاء على الحالي)</label><input class="inp en" id="sKey" type="password" placeholder="AIza…"><label class="lb">الحد اليومي للرسائل لكل طالب</label><input class="inp en" type="number" id="sLim" value="' + esc(s.aiDailyLimit) + '">' +
+    '<div class="row" style="margin-top:16px"><button class="btn" onclick="saveSettings()">💾 حفظ</button><button class="btn ghost" onclick="' + act(function () { toast('⏳ جاري الاختبار…'); api('adminTestAI', A.token).then(function (r) { toast('🤖 ' + esc(r)); }).catch(function (e) { toast('⚠️ ' + esc(e.message)); }); }) + '">🧪 اختبار الاتصال</button>' + (A.d.aiKeySet ? '<button class="btn ghost" onclick="' + act(function () { if (confirm('حذف المفتاح؟')) api('adminSaveSettings', A.token, { clearAiKey: true }).then(function () { toast('🗑 حُذف المفتاح'); load(false); }); }) + '">🗑 حذف المفتاح</button>' : '') + '</div></div>' +
+    '<div class="card"><div class="ch-title">🔐 تغيير كلمة مرور الأدمن</div><label class="lb">الحالية</label><input class="inp en" type="password" id="pO"><label class="lb">الجديدة</label><input class="inp en" type="password" id="pN"><button class="btn" style="margin-top:14px" onclick="' + act(function () { SB.auth.signInWithPassword({ email: A.d.me.email, password: $('pO').value }).then(function (r) { if (r.error) throw new Error('كلمة المرور الحالية غير صحيحة.'); if ($('pN').value.length < 6) throw new Error('كلمة المرور الجديدة قصيرة.'); return SB.auth.updateUser({ password: $('pN').value }); }).then(function (r) { if (r && r.error) throw r.error; toast('✅ تم التغيير'); $('pO').value = $('pN').value = ''; }).catch(function (e) { toast('⚠️ ' + e.message); }); }) + '">تغيير</button></div>' +
+    '<div class="card"><div class="ch-title">⬇️ تصدير البيانات (CSV / Excel)</div><div class="row" style="margin-top:10px">' + ['Users', 'Sessions', 'Activity', 'Progress', 'Quiz', 'Ielts', 'Activities'].map(function (t) { return '<button class="btn ghost sm" onclick="exportCsv(\'' + t + '\')">' + t + '</button>'; }).join('') + '</div><p class="muted small" style="margin-top:12px">كل البيانات محفوظة في <a href="' + esc(A.d.dbUrl) + '" target="_blank">قاعدة بيانات Supabase</a>.</p><p class="muted small">رابط المنصة للطلاب: <a class="en" href="index.html" target="_blank">' + esc(location.href.replace(/admin\.html.*$/, '')) + '</a></p></div></div>';
+};
+function saveSettings() {
+  var o = { platformName: $('sName').value, announcement: $('sAnn').value, passMark: $('sPass').value, dailyGoal: $('sGoal').value, lockLevels: $('sLock').classList.contains('on') ? 'true' : 'false', allowRegistration: $('sReg').classList.contains('on') ? 'true' : 'false', aiEnabled: $('sAi').classList.contains('on') ? 'true' : 'false', aiProvider: $('sProv').value, aiModel: $('sModel').value, aiDailyLimit: $('sLim').value };
+  if ($('sKey').value.trim()) o.aiKey = $('sKey').value.trim();
+  api('adminSaveSettings', A.token, o).then(function () { toast('✅ تم حفظ الإعدادات'); load(false); }).catch(function (e) { toast('⚠️ ' + e.message); });
+}
+function exportCsv(name) {
+  api('adminExport', A.token, name).then(function (csv) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = name + '-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.appendChild(a); a.click(); a.remove(); toast('⬇️ تم تنزيل ' + name); }).catch(function (e) { toast(e.message); });
+}
+
+window.addEventListener('load', init);
+</script>
+</body>
+</html>
