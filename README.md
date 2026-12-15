@@ -46,3 +46,12 @@ supabase/
 
 ## القفل
 المستوى بيتفتح لما الطالب يخلّص دروس المستوى اللي قبله، أو يجيب 80٪ في اختبار التخطي، أو عن طريق اختبار تحديد المستوى. وتقدر تقفل القفل خالص من الإعدادات.
+
+## الدخول بحساب Google
+1. افتح Google Cloud Console على https://console.cloud.google.com/apis/credentials ← **Create credentials** ← **OAuth client ID** ← النوع **Web application**.
+   - لو طلب منك **OAuth consent screen**: اختار External، واكتب اسم المنصة وإيميلك، وبعدين اعمل له **Publish**.
+   - **Authorized JavaScript origins:** `https://amanyaaelgendy2020-debug.github.io`
+   - **Authorized redirect URIs:** `https://qnbqolipiygjhtuswmze.supabase.co/auth/v1/callback`
+2. انسخ **Client ID** و **Client Secret**.
+3. افتح Supabase ← Authentication ← Sign In / Providers ← **Google** ← فعّله ← الصق الاتنين ← Save.
+4. افتح لوحة التحكم في المنصة ← الإعدادات ← شغّل **زر الدخول بحساب Google** ← حفظ.

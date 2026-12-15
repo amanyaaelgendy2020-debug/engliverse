@@ -8,7 +8,7 @@ import { CURRICULUM, LEVEL_READING, PLACEMENT, IELTS, rawToBand_ } from './conte
 const TZ = 'Africa/Cairo';
 const ONLINE_WINDOW_SEC = 150;
 const IDLE_GAP_MIN = 30;
-const DEFAULT_SETTINGS = { platformName: 'EngliVerse', announcement: '', lockLevels: 'true', allowRegistration: 'true', passMark: '70', dailyGoal: '2', aiEnabled: 'true', aiProvider: 'gemini', aiModel: 'gemini-2.5-flash', aiDailyLimit: '40', ownerEmail: '' };
+const DEFAULT_SETTINGS = { platformName: 'EngliVerse', announcement: '', lockLevels: 'true', allowRegistration: 'true', passMark: '70', dailyGoal: '2', aiEnabled: 'true', aiProvider: 'gemini', aiModel: 'gemini-2.5-flash', aiDailyLimit: '40', ownerEmail: '', googleLogin: 'false' };
 const EXPORT_TABLES = { Users: 'profiles', Sessions: 'visits', Activity: 'activity', Progress: 'progress', Quiz: 'quiz', Ielts: 'ielts', Activities: 'activities', Team: 'team' };
 
 export function createApi(sb, opts) {
@@ -227,7 +227,7 @@ export function createApi(sb, opts) {
     const s = await getSettings();
     const { count } = await sb.from('profiles').select('id', { count: 'exact', head: true }).eq('role', 'student');
     let lessons = 0, qs = 0; CURRICULUM.forEach((l) => { lessons += l.lessons.length; l.lessons.forEach((x) => { qs += x.quiz.length; }); });
-    return { platformName: s.platformName, announcement: s.announcement, allowRegistration: bool(s.allowRegistration), stats: { students: count || 0, lessons, questions: qs + PLACEMENT.length, levels: CURRICULUM.length },
+    return { platformName: s.platformName, announcement: s.announcement, allowRegistration: bool(s.allowRegistration), googleLogin: bool(s.googleLogin), stats: { students: count || 0, lessons, questions: qs + PLACEMENT.length, levels: CURRICULUM.length },
       levels: CURRICULUM.map((l) => ({ n: l.n, name: l.name, cefr: l.cefr, ar: l.ar, icon: l.icon, color: l.color, desc: l.desc, count: l.lessons.length })), aiReady: bool(s.aiEnabled) && !!(await aiKey()) };
   };
 
