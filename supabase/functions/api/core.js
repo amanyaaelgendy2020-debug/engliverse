@@ -373,7 +373,7 @@ export function createApi(sb, opts) {
 
   API.completePractice = async (ctx, token, kind, ref, percent) => {
     const a = await auth(ctx, token), u = a.u;
-    const allowed = { practice: 25, vocab: 30, speaking: 20, ielts_vocab: 20, ielts_strategy: 15, ielts_drill: 25 };
+    const allowed = { practice: 25, vocab: 30, speaking: 20, ielts_vocab: 20, ielts_strategy: 15, ielts_drill: 25, vtopic: 15, story: 25, connectors: 20, bank: 15 };
     if (!allowed[kind]) throw new Error('نوع غير معروف');
     ref = clean(ref, 40); const lvl = (ref.match(/^L?(\d+)/) || [])[1];
     const pr = await upsertProgress(u, kind.toUpperCase() + '-' + ref, lvl === undefined ? null : num(lvl), num(percent, 100), true);
