@@ -1,0 +1,379 @@
+# tenses-map | The 12 Tenses — Overview | خريطة الأزمنة الاثني عشر | 🗺️ | A2 | tenses
+> كل زمن = وقت (ماضي/حاضر/مستقبل) × شكل (بسيط/مستمر/تام/تام مستمر). لو فهمت الجدول ده، فهمت الأزمنة كلها.
+## الجدول الكامل (بالفعل work)
+| | Simple بسيط | Continuous مستمر | Perfect تام | Perfect Continuous تام مستمر
+| Present | I work | I am working | I have worked | I have been working
+| Past | I worked | I was working | I had worked | I had been working
+| Future | I will work | I will be working | I will have worked | I will have been working
+## معنى كل شكل
+| الشكل | الفكرة | التركيب
+| Simple | حقيقة، عادة، حدث كامل | الفعل نفسه
+| Continuous | حدث مستمر في لحظة معينة | be + V-ing
+| Perfect | حدث قبل نقطة زمنية وله علاقة بها | have + V3
+| Perfect Continuous | مدة حدث مستمر حتى نقطة زمنية | have been + V-ing
+## كلمات دالة
+| الزمن | كلمات
+| Present Simple | always, usually, every day, never
+| Present Continuous | now, at the moment, look!, these days
+| Present Perfect | already, yet, just, ever, never, since, for, so far
+| Past Simple | yesterday, last week, ago, in 2010
+| Past Continuous | while, at 5 pm yesterday, when
+| Past Perfect | before, after, already, by the time
+| Future | tomorrow, next year, soon, in 2030
+? "She ___ in a bank. It's her job." | is working | *works | worked :: حقيقة دائمة.
+? "Look! It ___." | rains | *is raining | rained :: الآن.
+? "I ___ him yesterday." | have seen | *saw | see :: yesterday = ماضي بسيط.
+? "I ___ to Paris three times." | went | *have been | was going :: خبرة بدون وقت محدد.
+? "When you called, I ___ dinner." | cooked | *was cooking | have cooked :: حدث مستمر قطعه حدث.
+? "By the time we arrived, the film ___." | started | *had started | has started :: قبل حدث ماضي.
+? "This time tomorrow, I ___ on the beach." | will lie | *will be lying | lie :: مستمر في المستقبل.
+? "I ___ English for five years." (ولسه بذاكر) | study | studied | *have been studying :: مدة مستمرة حتى الآن.
+? "By 2030, they ___ the new bridge." | will build | *will have built | build :: قبل نقطة مستقبلية.
+? "She was tired because she ___ all day." | worked | *had been working | has worked :: مدة قبل الماضي.
+? Which tense: "They have been waiting for an hour." | Present Perfect | *Present Perfect Continuous | Past Continuous :: have been + ing.
+? Which tense: "He had finished." | Past Simple | Present Perfect | *Past Perfect :: had + V3.
+?= Right now, I ___ (read) a book. | am reading :: now.
+?= She ___ (live) here since 2015. | has lived / has been living :: since.
+
+# present-simple | Present Simple — Complete Guide | المضارع البسيط (شامل) | 🔁 | A1 | tenses
+> للعادات والحقائق والجداول. مع he/she/it نضيف s للفعل.
+## التركيب
+| | I / you / we / they | he / she / it
+| + | I work. | She works.
+| − | I don't work. | She doesn't work.
+| ? | Do you work? | Does she work?
+## إملاء s
+| الحالة | مثال
+| أغلب الأفعال + s | play → plays
+| s, sh, ch, x, o + es | watch → watches, go → goes, do → does
+| ساكن + y → ies | study → studies (لكن play → plays)
+| شاذ | have → has
+## الاستخدامات
+- Water boils at 100°C. = (حقيقة علمية)
+- I get up at 7 every day. = (عادة)
+- The train leaves at 9:15. = (جدول مواعيد)
+- I live in Cairo. = (وضع دائم)
+- First you mix the flour, then you add eggs. = (تعليمات)
+## أفعال الحالة (Stative)
+بعض الأفعال لا تأتي غالباً في المستمر: know, like, love, hate, want, need, believe, understand, own, belong, seem.
+- I know the answer. = (ليس I am knowing)
+! She don't like coffee. => She doesn't like coffee. :: مع she ← doesn't.
+! Does he works here? => Does he work here? :: بعد does مصدر.
+! He go to school. => He goes to school. :: s مع he.
+! I am understanding. => I understand. :: understand فعل حالة.
+? My father ___ coffee every morning. | drink | *drinks | drinking :: he + s.
+? ___ your sister speak French? | Do | *Does | Is :: she ← does.
+? They ___ live in Alexandria. | doesn't | *don't | isn't :: they ← don't.
+? The film ___ at 8 pm tonight. | start | *starts | is start :: جدول.
+? She ___ English at university. | studys | *studies | studyes :: ساكن + y.
+? He ___ a new car. | haves | *has | have :: شاذ.
+? I ___ what you mean. | am understanding | *understand | understands :: فعل حالة.
+? Where ___ he work? | do | *does | is :: سؤال مع he.
+? Water ___ at 0°C. | is freezing | *freezes | freeze :: حقيقة.
+? My mum ___ TV in the morning. | watchs | *watches | watch :: ch → es.
+?= She ___ (not / eat) meat. | doesn't eat / does not eat :: نفي مع she.
+?= ___ they play football on Fridays? | Do :: سؤال مع they.
+?= The shop ___ (close) at 10 pm. | closes :: جدول + s.
+
+# present-continuous | Present Continuous — Complete Guide | المضارع المستمر (شامل) | ▶️ | A1 | tenses
+> am/is/are + V-ing: لحدث يحصل الآن، أو مؤقت هذه الأيام، أو خطة مستقبلية مؤكدة.
+## التركيب
+| + | − | ?
+| I am working. | I'm not working. | Am I working?
+| She is working. | She isn't working. | Is she working?
+| They are working. | They aren't working. | Are they working?
+## إملاء ing
+| القاعدة | مثال
+| أغلب الأفعال + ing | play → playing
+| e الصامتة تُحذف | make → making, write → writing
+| ساكن-متحرك-ساكن (مقطع منبور) → نضاعف | run → running, sit → sitting, begin → beginning
+| ie → ying | lie → lying, die → dying
+## الاستخدامات
+- I'm watching TV now. = (الآن)
+- She's working in Dubai this month. = (مؤقت)
+- Prices are rising. = (تغير مستمر)
+- We're meeting Ali tomorrow at 6. = (ترتيب مستقبلي)
+- He's always losing his keys! = (عادة مزعجة مع always)
+! I am go to school now. => I am going to school now. :: يلزم ing.
+! She is wanting a coffee. => She wants a coffee. :: want فعل حالة.
+! They is playing. => They are playing. :: they ← are.
+? Listen! Someone ___ at the door. | knocks | *is knocking | knock :: الآن.
+? Be quiet! The baby ___. | sleeps | *is sleeping | sleep :: الآن.
+? I ___ a lot these days because of exams. | study | *am studying | studied :: مؤقت.
+? We ___ to Aswan next Monday. We've booked tickets. | travel | *are travelling | travelled :: ترتيب مستقبلي.
+? The spelling of "swim + ing" is… | swiming | *swimming | swimeing :: مضاعفة.
+? The spelling of "come + ing" is… | comeing | *coming | comming :: حذف e.
+? She ___ to music right now. | listen | is listen | *is listening :: be + ing.
+? ___ you working today? | Is | *Are | Do :: you ← are.
+? He ___ the answer. | is knowing | *knows | know :: فعل حالة.
+? My brother ___ always ___ my clothes! (مزعج) | is / take | *is / taking | does / take :: always + مستمر للتذمر.
+?= They ___ (not / watch) TV at the moment. | aren't watching / are not watching :: نفي.
+?= The world's climate ___ (change). | is changing :: تغير مستمر.
+?= Why ___ (you / cry)? | are you crying :: سؤال: are + فاعل + ing.
+
+# simple-vs-continuous | Present Simple vs Continuous | الفرق بين المضارع البسيط والمستمر | ⚖️ | A2 | tenses
+> البسيط = دائم/عادة. المستمر = الآن/مؤقت.
+## المقارنة
+| Present Simple | Present Continuous
+| I work in a bank. (دائم) | I'm working from home this week. (مؤقت)
+| He plays football on Fridays. (عادة) | He's playing football now. (الآن)
+| Water boils at 100°C. (حقيقة) | The water is boiling. (يحدث الآن)
+## أفعال تتغير معانيها
+| بسيط (حالة) | مستمر (فعل)
+| I think it's good. (رأي) | I'm thinking about it. (أفكر)
+| She has a car. (تملك) | She's having lunch. (تأكل)
+| This soup tastes good. (طعمه) | He's tasting the soup. (يتذوق)
+| I see what you mean. (أفهم) | I'm seeing the doctor. (موعد)
+? I usually ___ to work, but today I ___ the bus. | walk / take | *walk / am taking | am walking / take :: عادة / مؤقت.
+? She ___ three languages. | is speaking | *speaks | speak :: قدرة دائمة.
+? What ___ you ___ about? You look worried. | do / think | *are / thinking | does / think :: يفكر الآن.
+? I ___ (رأيي) you're right. | am thinking | *think | thinks :: رأي.
+? We ___ dinner at the moment. Can I call you back? | have | *are having | has :: يأكل الآن.
+? He ___ a big house in Zamalek. | is having | *has | have :: يملك.
+? The kids ___ in the garden now. | play | *are playing | plays :: الآن.
+? My sister ___ in London these days. | lives | *is living | live :: مؤقت.
+? This cake ___ delicious! | is tasting | *tastes | taste :: طعمه.
+? I ___ the doctor at 4 tomorrow. | see | *am seeing | sees :: موعد.
+?= Every summer we ___ (go) to Marsa Matruh. | go :: عادة.
+?= Shh! Dad ___ (sleep). | is sleeping :: الآن.
+
+# past-simple | Past Simple — Complete Guide | الماضي البسيط (شامل) | ⏪ | A2 | tenses
+> لحدث بدأ وانتهى في وقت محدد في الماضي.
+## التركيب
+| + | − | ?
+| I worked. / I went. | I didn't work. / I didn't go. | Did you work? / Did you go?
+## إملاء ed
+| القاعدة | مثال
+| + ed | work → worked
+| e → d | live → lived
+| ساكن + y → ied | study → studied (play → played)
+| مضاعفة | stop → stopped, plan → planned
+## نطق ed
+| النطق | بعد | أمثلة
+| /t/ | p, k, s, sh, ch, f | stopped, worked, washed
+| /d/ | باقي الأصوات | played, lived, opened
+| /ɪd/ | t, d | wanted, needed
+## الاستخدامات
+- I visited Luxor last year. = (حدث منتهٍ)
+- He woke up, had a shower and left. = (أحداث متتالية)
+- I lived in Alex for 5 years. = (فترة منتهية — لم أعد هناك)
+! I didn't went. => I didn't go. :: بعد didn't مصدر.
+! Did you saw him? => Did you see him? :: بعد did مصدر.
+! I have seen him yesterday. => I saw him yesterday. :: yesterday ← ماضي بسيط.
+? We ___ the museum last Friday. | visit | *visited | have visited :: last Friday.
+? She ___ to the party yesterday. | didn't came | *didn't come | not came :: didn't + مصدر.
+? ___ you finish your homework? | Do | *Did | Were :: سؤال ماضي.
+? The past of "study" is… | studyed | *studied | studed :: y → ied.
+? The past of "stop" is… | stoped | *stopped | stopt :: مضاعفة.
+? "wanted" — ed is pronounced… | /t/ | /d/ | */ɪd/ :: بعد t.
+? "washed" — ed is pronounced… | */t/ | /d/ | /ɪd/ :: بعد sh.
+? I ___ him two years ago. | have met | *met | meet :: ago.
+? He ___ his keys and ___ home. | find / go | *found / went | founded / goed :: شاذ.
+? Where ___ you go on holiday? | do | *did | have :: سؤال ماضي.
+?= They ___ (not / enjoy) the film. | didn't enjoy / did not enjoy :: نفي.
+?= She ___ (buy) a new dress last week. | bought :: شاذ.
+?= When ___ you arrive? | did :: سؤال ماضي.
+
+# past-continuous | Past Continuous & Narrative Tenses | الماضي المستمر وأزمنة السرد | 🎞️ | B1 | tenses
+> was/were + V-ing: حدث كان مستمراً في لحظة في الماضي، وغالباً بيقطعه حدث قصير (ماضي بسيط).
+## التركيب
+- I/he/she/it was working. / You/we/they were working.
+- He wasn't sleeping. / Were they waiting?
+## الاستخدامات
+- At 8 pm yesterday, I was watching TV. = (لحظة محددة)
+- I was cooking when the phone rang. = (مستمر + حدث قاطع)
+- While I was walking, it started to rain.
+- She was reading while he was cooking. = (حدثين مستمرين معاً)
+- It was raining and people were running. = (وصف الخلفية في قصة)
+## when و while
+- when + حدث قصير (ماضي بسيط) غالباً: …when the phone rang.
+- while + حدث طويل (ماضي مستمر): While I was sleeping, …
+## أزمنة السرد في القصص
+الخلفية ← ماضي مستمر. الأحداث الرئيسية ← ماضي بسيط. ما حدث قبلها ← ماضي تام.
+- The sun was shining. I was walking home when I saw a man. He had lost his wallet.
+! When I arrived, she cooked dinner. (والمقصود كانت بتطبخ) => When I arrived, she was cooking dinner. :: الحدث كان مستمراً.
+! While I watched TV, the lights went out. => While I was watching TV, the lights went out. :: while + مستمر.
+? I ___ a shower when the doorbell rang. | had | *was having | have :: مستمر مقطوع.
+? What ___ you doing at 10 last night? | did | *were | was :: you ← were.
+? While she ___ , she cut her finger. | cooked | *was cooking | cooks :: while + مستمر.
+? The children ___ when their mother came in. | played | *were playing | was playing :: جمع + مستمر.
+? He ___ his leg while he was skiing. | was breaking | *broke | breaks :: حدث قصير.
+? It ___ heavily, so we stayed in. | was rain | *was raining | were raining :: خلفية.
+? When the teacher came in, the students ___ and sat down. | were standing up | *stood up | stand up :: رد فعل = أحداث متتالية.
+? I ___ TV when I heard a strange noise. | watched | *was watching | am watching :: خلفية.
+? They ___ dinner while we were talking. | ate | was eating | *were eating :: حدثين مستمرين.
+?= At 7 this morning, I ___ (drive) to work. | was driving :: لحظة محددة.
+?= We ___ (not / listen) when he explained it. | weren't listening / were not listening :: نفي.
+
+# present-perfect | Present Perfect — Complete Guide | المضارع التام (شامل) | ✅ | B1 | tenses
+> have/has + V3: حدث في الماضي بدون وقت محدد، أو له نتيجة الآن، أو مستمر حتى الآن.
+## التركيب
+| + | − | ?
+| I have finished. / She has finished. | I haven't finished. | Have you finished?
+## الاستخدامات
+- I have been to Japan. = (خبرة — متى؟ غير مهم)
+- I've lost my keys. = (نتيجة الآن: مش لاقيها)
+- She has lived here since 2010. = (مستمر حتى الآن)
+- I've just eaten. / I've already finished. / I haven't finished yet.
+- This is the best film I have ever seen.
+## been و gone
+- He has gone to Paris. = (لسه هناك)
+- He has been to Paris. = (راح ورجع)
+## Present Perfect vs Past Simple
+| Present Perfect | Past Simple
+| وقت غير محدد / مستمر | وقت محدد منتهٍ
+| I've seen that film. | I saw that film last week.
+| I've worked here for 3 years. (لسه بشتغل) | I worked there for 3 years. (سبتها)
+| this week / today (لم ينتهِ) | yesterday / last week / in 2010 / ago
+! I have seen him yesterday. => I saw him yesterday. :: وقت محدد ← ماضي بسيط.
+! I live here since 2010. => I have lived here since 2010. :: since ← تام.
+! Did you ever go to Paris? => Have you ever been to Paris? :: خبرة ← تام.
+? I ___ never ___ sushi. | did / eat | *have / eaten | have / ate :: خبرة.
+? She ___ her leg, so she can't walk. | broke | *has broken | breaks :: نتيجة الآن.
+? We ___ in this flat since 2018. | live | lived | *have lived :: since.
+? ___ you ever ___ a camel? | Did / ride | *Have / ridden | Have / rode :: خبرة.
+? They ___ married in 2015. | have got | *got | get :: وقت محدد.
+? "Where's Ali?" "He ___ to the shop. He'll be back soon." | has been | *has gone | went :: لسه هناك.
+? I haven't seen her ___ last summer. | for | *since | ago :: نقطة بداية.
+? Have you finished ___? | already | *yet | just :: سؤال ← yet.
+? I ___ my homework. Can I go out now? | *have just finished | just finished yesterday | finish :: نتيجة الآن.
+? He ___ in Dubai for 3 years, then he came back. | has worked | *worked | works :: فترة منتهية.
+?= I ___ (not / see) him this week. | haven't seen / have not seen :: this week لم ينته.
+?= She ___ (be) to London twice. | has been :: خبرة.
+?= ___ (you / finish) your homework yet? | Have you finished :: سؤال: Have + فاعل + V3.
+
+# present-perfect-cont | Present Perfect Continuous | المضارع التام المستمر | ⏱️ | B1 | tenses
+> have/has been + V-ing: للتركيز على المدة والاستمرار، أو لنشاط حديث له أثر واضح.
+## التركيب
+- I have been waiting for an hour. / She has been studying since 8.
+- How long have you been learning English?
+## الاستخدامات
+- I've been living here for ten years. = (مدة مستمرة)
+- You look tired. Have you been running? = (نشاط حديث له أثر)
+- It's been raining all day.
+## مع التام البسيط
+| تام بسيط (نتيجة/عدد) | تام مستمر (مدة/نشاط)
+| I've written three emails. | I've been writing emails all morning.
+| She's painted the room. (خلصت) | She's been painting the room. (يمكن لسه)
+* أفعال الحالة (know, like, own) لا تأتي في المستمر: I've known him for years.
+! I have been knowing her for years. => I have known her for years. :: know فعل حالة.
+! I am waiting for two hours. => I have been waiting for two hours. :: مدة حتى الآن.
+? How long ___ you ___ for me? | did / wait | *have / been waiting | are / waiting :: مدة حتى الآن.
+? Your eyes are red. ___ you ___? | Did / cry | *Have / been crying | Are / cried :: أثر.
+? I ___ five chapters so far. | have been reading | *have read | read :: عدد ← بسيط.
+? She ___ English since she was ten. | learns | *has been learning | learned :: مدة مستمرة.
+? I ___ him since we were children. | have been knowing | *have known | know :: فعل حالة.
+? It ___ all morning. The streets are wet. | rains | *has been raining | rained :: نشاط حديث.
+? They ___ for this company for 20 years. | work | *have been working | are working :: مدة.
+? I ___ my keys. Can you help me find them? | have been losing | *have lost | lost :: نتيجة.
+?= We ___ (wait) here for 30 minutes. | have been waiting :: مدة.
+?= What ___ (you / do)? You're covered in paint! | have you been doing :: أثر نشاط حديث.
+
+# past-perfect | Past Perfect (Simple & Continuous) | الماضي التام والتام المستمر | ⏮️ | B2 | tenses
+> had + V3: "الماضي قبل الماضي" — حدث حصل قبل حدث تاني في الماضي.
+## التركيب
+- She had left when I arrived. = (مشيت قبل ما أوصل)
+- I hadn't eaten all day. / Had you met him before?
+- Past Perfect Continuous: I had been waiting for an hour when he came.
+## المقارنة
+- When I arrived, she left. = (مشيت بعد ما وصلت)
+- When I arrived, she had left. = (مشيت قبل ما أوصل)
+## الاستخدامات
+- By the time we got there, the film had started.
+- I was nervous because I had never flown before.
+- He was tired because he had been working all night. = (مدة قبل الماضي)
+- After she had finished, she went home. = (مع after يجوز الماضي البسيط أيضاً)
+! When I got home, my mum already cooked. => When I got home, my mum had already cooked. :: حدث أسبق.
+? When we arrived at the station, the train ___. | left | *had left | has left :: قبل وصولنا.
+? I ___ him before the party, so I didn't recognise him. | didn't meet | *hadn't met | haven't met :: قبل الماضي.
+? She was exhausted because she ___ for hours. | ran | *had been running | has run :: مدة قبل الماضي.
+? By the time the police came, the thief ___. | escaped | *had escaped | has escaped :: by the time.
+? It was the first time I ___ snow. | saw | *had seen | have seen :: أول مرة في الماضي.
+? After he ___ dinner, he watched TV. | had / ate | *had had | has had :: had + had.
+? They ___ for two hours when the bus finally came. | waited | *had been waiting | have waited :: مدة.
+? I realised I ___ my wallet at home. | left | *had left | have left :: قبل الإدراك.
+?= He ___ (never / travel) abroad before 2020. | had never travelled / had never traveled :: قبل نقطة ماضية.
+?= When I phoned, she ___ (already / go) to bed. | had already gone :: حدث أسبق.
+
+# future-forms | Future Forms: will, going to, present tenses | صيغ المستقبل والفرق بينها | 🔮 | A2 | tenses
+> في الإنجليزي أكتر من طريقة للمستقبل، وكل واحدة لها معنى.
+## المقارنة الشاملة
+| الصيغة | الاستخدام | مثال
+| will | قرار لحظي، وعد، عرض، توقع (رأي) | I'll help you. I think it will rain.
+| be going to | نية/خطة سابقة، توقع بدليل واضح | I'm going to study medicine. Look at those clouds! It's going to rain.
+| Present Continuous | ترتيب مؤكد مع شخص/وقت | I'm meeting Sara at 6.
+| Present Simple | جداول ومواعيد رسمية | The train leaves at 9.
+| Future Continuous | حدث مستمر في وقت مستقبلي | This time tomorrow I'll be flying.
+| Future Perfect | حدث ينتهي قبل وقت مستقبلي | I'll have finished by 5.
+## will vs going to
+- "The phone's ringing." "I'll get it." = (قرار الآن)
+- I'm going to buy a car next year. I've saved money. = (خطة سابقة)
+## بعد when / as soon as / before / after / until
+نستخدم المضارع وليس will.
+- I'll call you when I arrive. = (ليس when I will arrive)
+! I will call you when I will arrive. => I'll call you when I arrive. :: بعد when مضارع.
+! Look at the sky! It will rain. => It's going to rain. :: دليل واضح ← going to.
+? "I'm thirsty." "I ___ get you some water." | am going to | *will | am :: قرار لحظي.
+? We ___ visit Grandma this weekend. We planned it last week. | will | *are going to | visit :: خطة سابقة.
+? The match ___ at 7:30 tonight. (الجدول) | will start | *starts | is starting :: جدول رسمي.
+? Watch out! You ___ fall! | will | *are going to | fall :: دليل واضح.
+? I ___ my dentist at 10 tomorrow. It's booked. | will see | *am seeing | see :: ترتيب مؤكد.
+? I promise I ___ tell anyone. | am not going to | *won't | don't :: وعد.
+? Call me as soon as you ___. | will arrive | *arrive | are going to arrive :: بعد as soon as.
+? This time next week, we ___ on the beach. | will lie | *will be lying | lie :: مستمر في المستقبل.
+? By June, I ___ my degree. | will finish | *will have finished | finish :: قبل وقت مستقبلي.
+? I think Egypt ___ the match. | is winning | *will win | wins :: توقع/رأي.
+?= I ___ (help) you with those bags. | will help / 'll help :: عرض لحظي.
+?= She ___ (be) a doctor when she grows up. She's decided. | is going to be :: نية.
+
+# future-perf-cont | Future Continuous & Future Perfect | المستقبل المستمر والتام | 🔭 | B2 | tenses
+> will be + V-ing لحدث مستمر في نقطة مستقبلية، و will have + V3 لحدث ينتهي قبلها.
+## Future Continuous
+- At 9 tomorrow, I'll be taking my exam.
+- Will you be using the car tonight? = (سؤال مهذب عن الخطط)
+- Don't call at 8 — we'll be having dinner.
+## Future Perfect
+- By 2030, I will have graduated.
+- She'll have finished the report by Friday.
+- By next month, I'll have been working here for ten years. = (تام مستمر)
+* by = في موعد أقصاه / قبل.
+? This time next year, I ___ in Canada. | will live | *will be living | live :: مستمر في نقطة.
+? By the time you get home, I ___ dinner. | will cook | *will have cooked | cook :: قبل نقطة.
+? ___ you ___ the car tonight? I need it. | Will / use | *Will / be using | Are / using :: سؤال مهذب.
+? By 2050, scientists ___ a cure. | will find | *will have found | find :: by.
+? Don't phone at 3. I ___ a meeting. | will have | *will be having | have had :: مستمر.
+? In two years, they ___ married for 25 years. | will be | *will have been | are :: مدة حتى نقطة.
+? Next Friday at noon, we ___ to Paris. | will fly | *will be flying | fly :: لحظة مستقبلية.
+? She ___ all her money by the end of the trip. | will spend | *will have spent | spends :: قبل نهاية الرحلة.
+?= By 6 pm, I ___ (finish) all my work. | will have finished :: قبل نقطة.
+?= At midnight, I ___ (sleep). | will be sleeping :: مستمر.
+
+# used-to-would | Past Habits: used to & would | العادات الماضية | 🕰️ | B1 | tenses
+> used to و would للعادات اللي كانت في الماضي وانتهت.
+## used to
+- I used to play football every day. = (كنت ألعب — دلوقتي لا)
+- She used to have long hair. = (حالة ماضية)
+- I didn't use to like coffee. / Did you use to live here?
+## would
+للأفعال المتكررة فقط، مش للحالات.
+- When I was a child, we would visit Grandma every Friday.
+! I would have long hair. => I used to have long hair. :: الحالة ← used to فقط.
+## لا تخلط
+| التعبير | المعنى
+| used to + مصدر | عادة ماضية انتهت
+| be used to + V-ing / اسم | متعود على
+| get used to + V-ing / اسم | بتعود على
+- I'm used to waking up early. = (متعود)
+- I'm getting used to the hot weather. = (بتعود)
+! I'm used to wake up early. => I'm used to waking up early. :: be used to + ing.
+! I didn't used to smoke. => I didn't use to smoke. :: بعد did مصدر.
+? I ___ in Alex when I was a child. | use to live | *used to live | was used to live :: عادة/حالة ماضية.
+? She ___ a car, but she sold it. | would have | *used to have | is used to having :: حالة ← used to.
+? I ___ driving on the right now. | used to | *am used to | use to :: متعود.
+? He can't ___ the cold weather in Canada. | used to | *get used to | use to :: يتعود.
+? ___ you use to play with dolls? | Were | *Did | Do :: سؤال.
+? Every summer, my dad ___ take us to the beach. | *would | was used to | is used to :: فعل متكرر.
+? I didn't ___ like vegetables. | used to | *use to | using :: بعد didn't.
+? Nurses are used to ___ at night. | work | *working | worked :: be used to + ing.
+?= There ___ be a cinema here. (كان يوجد) | used to :: حالة ماضية.
+?= I'm slowly getting used to ___ (live) alone. | living :: get used to + ing.

@@ -373,13 +373,28 @@ export function createApi(sb, opts) {
 
   API.completePractice = async (ctx, token, kind, ref, percent) => {
     const a = await auth(ctx, token), u = a.u;
-    const allowed = { practice: 25, vocab: 30, speaking: 20, ielts_vocab: 20, ielts_strategy: 15, ielts_drill: 25, vtopic: 15, story: 25, connectors: 20, bank: 15 };
+    const allowed = { practice: 25, vocab: 30, speaking: 20, ielts_vocab: 20, ielts_strategy: 15, ielts_drill: 25, vtopic: 15, story: 25, connectors: 20, bank: 15, grammar: 20, review: 10 };
     if (!allowed[kind]) throw new Error('نوع غير معروف');
     ref = clean(ref, 40); const lvl = (ref.match(/^L?(\d+)/) || [])[1];
     const pr = await upsertProgress(u, kind.toUpperCase() + '-' + ref, lvl === undefined ? null : num(lvl), num(percent, 100), true);
     const xp = pr.firstPass ? allowed[kind] : 3;
     await logAct(u, kind, ref, num(percent, 100)); await addXp(u, xp);
     return { xpGained: xp, user: pub(u) };
+  };
+
+  const UD_KEYS = { mem: 300000, prefs: 5000 };
+  API.getUserData = async (ctx, token) => {
+    const a = await auth(ctx, token);
+    const rows = await q(sb.from('user_data').select('k,v,updated_at').eq('user_id', a.u.id));
+    const out = {}; rows.forEach((r) => { out[r.k] = r.v; }); return out;
+  };
+  API.setUserData = async (ctx, token, k, v) => {
+    const a = await auth(ctx, token);
+    if (!UD_KEYS[k]) throw new Error('مفتاح غير مسموح');
+    if (v === null || typeof v !== 'object' || Array.isArray(v)) throw new Error('بيانات غير صالحة');
+    if (JSON.stringify(v).length > UD_KEYS[k]) throw new Error('البيانات كبيرة جداً');
+    await ups('user_data', { user_id: a.u.id, k, v, updated_at: Date.now() }, 'user_id,k');
+    return true;
   };
 
   API.logEvent = async (ctx, token, type, detail) => {
@@ -554,7 +569,7 @@ export function createApi(sb, opts) {
 
   API.adminResetProgress = async (ctx, token, userId) => {
     const me = (await auth(ctx, token, true)).u, u = await one('profiles', { id: userId }); if (!u) throw new Error('غير موجود');
-    await del('progress', { user_id: userId });
+    await del('progress', { user_id: userId }); await del('user_data', { user_id: userId });
     await upd('profiles', { id: userId }, { xp: 0, level: 0, streak: 0, placement_level: null });
     await logAct(me, 'admin_action', 'إعادة تعيين تقدم ' + u.email, '');
     return true;

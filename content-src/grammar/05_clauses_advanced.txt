@@ -1,0 +1,361 @@
+# sentence-types | Simple, Compound & Complex Sentences | أنواع الجمل | 🏗️ | B1 | clauses
+> الكتابة القوية بتنوّع بين الجمل البسيطة والمركبة والمعقدة.
+## الأنواع
+| النوع | التركيب | مثال
+| Simple بسيطة | جملة مستقلة واحدة | I like tea.
+| Compound مركبة | جملتين مستقلتين + FANBOYS | I like tea, but my sister prefers coffee.
+| Complex معقدة | جملة مستقلة + جملة تابعة | Although I was tired, I finished my work.
+| Compound-complex | خليط | When it rained, we stayed in, and we watched a film.
+## أدوات الربط المتساوية FANBOYS
+for, and, nor, but, or, yet, so — فاصلة قبلها لما تربط جملتين كاملتين.
+## أدوات التبعية
+because, although, when, while, if, unless, since, after, before, until, as soon as, whereas
+- لو الجملة التابعة في الأول ← فاصلة: Because it rained, we stayed in.
+- لو في الآخر ← غالباً بدون فاصلة: We stayed in because it rained.
+## أخطاء شائعة
+- Run-on: I like tea I don't like coffee. ✗
+- Comma splice: I like tea, I don't like coffee. ✗
+- Fragment: Because I was tired. ✗ (جملة ناقصة)
+! It was late, we went home. => It was late, so we went home. :: لا تربط جملتين بفاصلة فقط.
+! Because I was hungry. => Because I was hungry, I ate a sandwich. :: الجملة التابعة وحدها ناقصة.
+? Which is a compound sentence? | I went home. | *I was tired, so I went home. | Because I was tired. :: جملتين + so.
+? Which is a complex sentence? | She sings and dances. | *When she sings, everyone listens. | She sings. :: تابعة + مستقلة.
+? Which sentence is correct? | I love Cairo, it is busy. | *I love Cairo, although it is busy. | I love Cairo it is busy. :: رابط صحيح.
+? Which is a fragment (ناقصة)? | He left early. | *Although he left early. | He left early, but he missed the bus. :: تابعة فقط.
+? Choose the correct punctuation: | If you want I can help. | *If you want, I can help. | If, you want I can help. :: فاصلة بعد التابعة.
+? Which FANBOYS word means "لذلك"? | but | *so | or :: نتيجة.
+? Choose: | I wanted to go, I was too tired. | *I wanted to go, but I was too tired. | I wanted to go I was too tired. :: رابط.
+? Which is NOT a subordinating conjunction? | although | unless | *and :: and متساوية.
+?= She studied hard, ___ she passed. (لذلك) | so :: نتيجة.
+?= ___ it was raining, we went out. (رغم أن) | Although / Though / Even though :: تابعة للتضاد.
+
+# time-clauses | Time Clauses: when, until, as soon as… | جمل الزمن | ⏲️ | B1 | clauses
+> بعد أدوات الزمن في المستقبل نستخدم المضارع، مش will.
+## الأدوات
+| الأداة | المعنى | مثال
+| when | عندما | When I get home, I'll call you.
+| as soon as | بمجرد | I'll tell you as soon as I know.
+| until / till | حتى | Wait until I come back.
+| before | قبل | Finish this before you leave.
+| after | بعد | After I graduate, I'll travel.
+| while | بينما | Don't talk while I'm working.
+| once | بمجرد/حالما | Once you finish, you can go.
+| by the time | بحلول الوقت | By the time we arrive, they'll have eaten.
+## المضارع التام بعد أدوات الزمن
+لإكمال حدث قبل الآخر: I'll call you when I have finished.
+! I'll call you when I will arrive. => I'll call you when I arrive. :: لا will بعد when.
+! Wait until I will come. => Wait until I come. :: مضارع.
+? I'll phone you as soon as I ___ home. | will get | *get | got :: مضارع.
+? Don't leave until I ___ back. | will come | *come | came :: مضارع.
+? We'll start the meeting when everyone ___. | will arrive | *arrives | arrived :: مضارع.
+? After she ___ university, she'll look for a job. | will finish | *finishes | finished :: مضارع.
+? You can watch TV once you ___ your homework. | will finish | *have finished | had finished :: تام بعد once.
+? By the time you ___, the shop will be closed. | will arrive | *arrive | arrived :: مضارع.
+? Before you ___ the house, turn off the lights. | will leave | *leave | left :: مضارع.
+? ___ I was walking home, I saw an old friend. | Until | *While | By the time :: أثناء.
+?= I'll lend you the book when I ___ (finish) it. | finish / have finished :: مضارع/تام.
+?= Let's wait here until the rain ___ (stop). | stops :: مضارع.
+
+# participle-clauses | Participle Clauses | جمل اسم الفاعل والمفعول | 🧵 | C1 | advanced
+> نختصر الجمل باستخدام V-ing أو V3 أو having + V3 — شائعة في الكتابة الرسمية.
+## الأنواع
+| التركيب | المعنى | مثال
+| V-ing | حدث في نفس الوقت / سبب (فاعل) | Feeling tired, I went to bed. (لأني تعبان)
+| Having + V3 | حدث قبل حدث | Having finished work, she went home.
+| V3 | معنى مجهول | Built in 1890, the house is very old.
+## اختصار جمل الصلة
+- The man sitting next to me was rude. = (who was sitting)
+- The products made in Egypt are cheap. = (which are made)
+## تحذير: الفاعل لازم يكون واحد
+- Walking to school, I saw an accident. ✓ (أنا اللي ماشي)
+- Walking to school, an accident happened. ✗ (الحادثة مش ماشية!)
+! Walking in the park, the rain started. => Walking in the park, I got caught in the rain. :: الفاعل لازم يكون هو نفسه.
+! Finished my work, I went home. => Having finished my work, I went home. :: having + V3.
+? ___ the news, she started crying. | Heard | *Hearing | Hear :: نفس الوقت/سبب.
+? ___ his homework, he went out to play. | Finishing all | *Having finished | Finished :: قبل.
+? ___ in 1902, the bridge is a national monument. | Building | *Built | Having building :: مجهول.
+? The girl ___ by the window is my sister. | stood | *standing | stands :: who is standing.
+? ___ no money, he couldn't buy food. | Had | *Having | Has :: سبب.
+? Cars ___ in Germany are reliable. | making | *made | make :: مجهول.
+? Which sentence is correct? | Driving home, a cat ran into the road. | *Driving home, I saw a cat run into the road. | Drove home, I saw a cat. :: الفاعل.
+? ___ by his parents, he felt sad. | Ignoring | *Ignored | Having ignore :: مجهول.
+?= ___ (not know) what to do, she called her mother. | Not knowing :: نفي = Not + ing.
+?= ___ (eat) lunch, we continued our trip. (بعد ما أكلنا) | Having eaten :: having + V3.
+
+# inversion | Inversion for Emphasis | القلب للتأكيد | 🔃 | C1 | advanced
+> بعد بعض الكلمات السلبية في أول الجملة، نقلب الترتيب زي السؤال (مساعد + فاعل).
+## الكلمات اللي تسبب قلب
+| الكلمة | مثال
+| Never (before) | Never have I seen such a beautiful place.
+| Rarely / Seldom | Rarely do we eat out.
+| Hardly … when / No sooner … than | Hardly had I arrived when it started to rain.
+| Not only … but also | Not only did he lie, but he also stole.
+| Only then / Only when / Only after | Only then did I understand.
+| Under no circumstances | Under no circumstances should you open this.
+| Little | Little did she know about the surprise.
+| Not until | Not until midnight did they arrive.
+| At no time | At no time did I agree.
+## قلب الشرط (بدون if)
+- Had I known, I would have come. = (If I had known)
+- Were I you, I'd accept. = (If I were you)
+- Should you need help, call me. = (If you should need)
+! Never I have seen this. => Never have I seen this. :: القلب.
+! Not only he is clever but… => Not only is he clever, but he is also kind. :: القلب.
+? Never ___ such a mess! | I have seen | *have I seen | I saw :: قلب.
+? Rarely ___ late. | he is | *is he | he was :: قلب.
+? No sooner ___ home than the phone rang. | I had got | *had I got | I got :: no sooner + had.
+? Not only ___ the exam, but she also got the top mark. | she passed | *did she pass | passed she :: قلب ماضي ← did.
+? ___ I known, I would have helped. | If | *Had | Were :: قلب الشرط الثالث.
+? Under no circumstances ___ the door. | you should open | *should you open | open you :: قلب.
+? Little ___ that he was being watched. | he knew | *did he know | knew he :: قلب.
+? ___ you need anything, just ask. | Had | *Should | Were :: قلب الشرط الأول.
+? Only when I got home ___ I had lost my keys. | I realised | *did I realise | realised I :: قلب.
+? Hardly ___ when the bus left. | I had arrived | *had I arrived | I arrived :: hardly + had.
+?= Seldom ___ (we / see) him these days. | do we see :: قلب مضارع.
+?= ___ I you, I would accept the offer. | Were :: قلب الشرط الثاني.
+
+# cleft-emphasis | Cleft Sentences & Emphasis | الجمل المشطورة والتأكيد | 💥 | C1 | advanced
+> لتسليط الضوء على جزء من الجملة: It is/was … that/who … أو What … is …
+## It-cleft
+- Ali broke the window. → It was Ali who broke the window. = (علي بالذات)
+- It was the window that Ali broke. = (الشباك بالذات)
+- It's not the money that matters, it's the time.
+## What-cleft
+- I need a holiday. → What I need is a holiday.
+- What happened was (that) we got lost.
+- All I want is some peace. = (كل اللي عايزه)
+## do/does/did للتأكيد
+- I do like your dress! = (فعلاً عاجبني)
+- She did call you. = (اتصلت فعلاً)
+- Do sit down. = (أمر مهذب بإلحاح)
+## تقديم الكلمات (Fronting)
+- Strange as it may seem, I enjoyed it. = (رغم غرابة الأمر)
+- Much as I like him, I can't trust him.
+! What I need it is sleep. => What I need is sleep. :: بدون it.
+! I did called her. => I did call her. :: did + مصدر.
+? ___ my brother who told me the news. | That was | *It was | What was :: it-cleft.
+? ___ I want is a cup of tea. | That | *What | Which :: what-cleft.
+? I ___ understand, but I disagree. | am | *do | does :: تأكيد.
+? It was in 2015 ___ we first met. | when | *that | what :: it-cleft.
+? She ___ finish the report — I saw it! | does finished | *did finish | did finished :: did + مصدر.
+? All I need ___ a good night's sleep. | are | *is | was being :: all = مفرد.
+? What surprised me ___ his attitude. | were | *was | it was :: what-cleft.
+? ___ as it may seem, it's true. | Strangely | *Strange | Stranger :: fronting.
+?= ___ was the teacher who helped me most. | It :: it-cleft.
+?= ___ I don't understand is why he left. | What :: what-cleft.
+
+# prepositions-gram | Prepositions: Time, Place & Dependent | حروف الجر (شامل) | 📍 | A2 | basics
+> in / on / at أشهر حروف الجر، وكتير من الأفعال والصفات ليها حرف جر ثابت لازم تحفظه.
+## الزمن: من الأعم للأخص
+| in | on | at
+| شهور، سنين، فصول، قرون، أجزاء اليوم | أيام، تواريخ، مناسبات بيوم | ساعات، night، weekend، مناسبات
+| in May, in 2020, in winter, in the morning | on Monday, on 5 May, on my birthday | at 6:00, at night, at the weekend, at Christmas
+## المكان
+| in | on | at
+| داخل مساحة/مدينة/بلد | على سطح/شارع | نقطة/عنوان
+| in the box, in Cairo | on the table, on the wall, on Tahrir Street | at the door, at school, at 15 Nile St
+## أفعال + حرف جر
+listen to, wait for, look at, look for, depend on, believe in, agree with, apologise for, belong to, complain about, dream of/about, laugh at, pay for, succeed in, think about/of, worry about, consist of, rely on, insist on, arrive in (مدينة) / at (مكان)
+## صفات + حرف جر
+good at, bad at, interested in, afraid of, proud of, famous for, responsible for, married to, similar to, different from, tired of, keen on, aware of, capable of
+## أسماء + حرف جر
+reason for, increase in, solution to, advantage of, cause of, effect on, demand for, relationship with
+## بدون حرف جر
+- I went home. / We discussed the problem. (ليس discussed about) / She married him. (ليس married with) / Enter the room. / I'll call you. / Answer the question.
+! We discussed about the plan. => We discussed the plan. :: discuss بدون about.
+! I arrived to Cairo. => I arrived in Cairo. :: arrive in/at.
+! It depends of you. => It depends on you. :: depend on.
+? I was born ___ 1999. | on | *in | at :: سنة.
+? The meeting is ___ Monday morning. | in | *on | at :: يوم.
+? I'll see you ___ 8 o'clock. | in | on | *at :: ساعة.
+? She is very good ___ maths. | in | *at | on :: good at.
+? I'm waiting ___ the bus. | to | *for | on :: wait for.
+? He apologised ___ being late. | about | *for | of :: apologise for.
+? We arrived ___ the airport at noon. | to | in | *at :: مكان محدد.
+? This bag belongs ___ my sister. | with | *to | for :: belong to.
+? Egypt is famous ___ its pyramids. | of | *for | with :: famous for.
+? The solution ___ this problem is simple. | of | *to | for :: solution to.
+? Let's discuss ___ the new project. | about | on | *— :: discuss بدون حرف جر.
+? She's married ___ an engineer. | with | *to | by :: married to.
+? There has been an increase ___ prices. | of | *in | on :: increase in.
+?= I'm not interested ___ politics. | in :: interested in.
+?= Don't laugh ___ me! | at :: laugh at.
+?= Can you pay ___ the tickets? | for :: pay for.
+
+# phrasal-grammar | Phrasal Verbs: Grammar Rules | قواعد الأفعال المركبة | 🔗 | B1 | verbs
+> الفعل المركب = فعل + حرف (up, off, out…) والمعنى غالباً مختلف. المهم: هل يتفصل ولا لا؟
+## الأنواع
+| النوع | القاعدة | مثال
+| لازم (بدون مفعول) | لا مفعول | The plane took off. / Grow up!
+| يتفصل separable | المفعول قبل أو بعد الحرف | Turn off the TV. / Turn the TV off.
+| يتفصل + ضمير | الضمير لازم في النص | Turn it off. (ليس Turn off it)
+| لا يتفصل | المفعول بعد الحرف دايماً | Look after the baby. / Look after her.
+| ثلاثي | لا يتفصل | I look forward to it. / Put up with them.
+## أمثلة قابلة للفصل
+turn on/off, put on, take off (clothes), pick up, give back, fill in, throw away, wake up, try on, write down, look up (word)
+## أمثلة غير قابلة
+look after, look for, get on (bus), come across, run into, deal with, get over, take after
+! Turn off it. => Turn it off. :: الضمير في النص.
+! I picked up her at 6. => I picked her up at 6. :: الضمير في النص.
+! I'm looking my keys for. => I'm looking for my keys. :: لا يتفصل.
+? Your music is loud. Please turn ___. | down it | *it down | it :: ضمير في النص.
+? Can you look ___ my cat while I'm away? | it after | *after | after it of :: look after.
+? I need to fill ___ this form. | it in | *in | on :: in + اسم مقبول.
+? These shoes are old. Throw ___! | away them | *them away | them :: ضمير في النص.
+? She takes ___ her mother. They look the same. | her after | *after | it after :: take after.
+? I came ___ an old photo yesterday. | it across | *across | through :: لا يتفصل.
+? He finally got ___ his illness. | it over | *over | up :: get over.
+? I can't put ___ this noise any more! | up | *up with | with up :: ثلاثي.
+? Wake ___! It's 8 o'clock. | it up | *up | on :: لازم.
+? Write ___ in your notebook. | down it | *it down | it :: ضمير في النص.
+?= Put your coat on. = Put ___ your coat. | on :: separable.
+?= Pick ___ up at the station, please. (أنا) | me :: ضمير في النص.
+
+# punctuation | Punctuation & Capital Letters | علامات الترقيم والحروف الكبيرة | ✒️ | A2 | writing
+> علامات الترقيم بتفرق في المعنى ودرجة الكتابة — خصوصاً في IELTS.
+## الحروف الكبيرة Capital letters
+| الحالة | مثال
+| أول الجملة | The sun is hot.
+| الضمير I | Ali and I went out.
+| الأسماء والأماكن | Omar, Cairo, the Nile
+| الأيام والشهور | Monday, March (لكن الفصول لا: summer)
+| اللغات والجنسيات | English, Egyptian
+| العناوين | The Old Man and the Sea
+## الفاصلة Comma
+- القوائم: I bought eggs, milk and bread.
+- بعد الجملة التابعة في البداية: When I arrived, he left.
+- قبل FANBOYS بين جملتين: I was tired, but I worked.
+- بعد أدوات الربط في البداية: However, it was late.
+- مع جمل الصلة غير المحددة: My father, who is 60, still works.
+## علامات أخرى
+| العلامة | الاستخدام | مثال
+| . | نهاية جملة خبرية | I live in Egypt.
+| ? | سؤال مباشر | Where are you?
+| ! | تعجب/انفعال (قلل منها في الرسمي) | What a day!
+| ' | الملكية والاختصار | Ali's car, don't, it's
+| : | قبل قائمة أو شرح | You need three things: time, money and patience.
+| ; | يربط جملتين قويتين الصلة | It was late; we went home.
+| " " | الاقتباس | He said, "I'm tired."
+## ' الملكية
+- the boy's bag = (ولد واحد) / the boys' bags = (أولاد) / the children's toys = (جمع شاذ)
+! i live in cairo. => I live in Cairo. :: حروف كبيرة.
+! I visited them on monday in May. => I visited them on Monday in May. :: الأيام كبيرة.
+! The dog wagged it's tail. => The dog wagged its tail. :: its ملكية.
+? Choose the correct sentence: | my friend lives in alexandria. | *My friend lives in Alexandria. | My Friend Lives In Alexandria. :: كبيرة لأول الجملة والمدن.
+? Choose: | I study english on fridays. | *I study English on Fridays. | I Study English On Fridays. :: اللغات والأيام.
+? Which is correct? | the teachers' (one teacher) book | *the teacher's book (one teacher) | the teachers book :: مفرد + 's.
+? Choose: | Although it was cold we swam. | *Although it was cold, we swam. | Although, it was cold we swam. :: فاصلة بعد التابعة.
+? Choose: | However it was too late. | *However, it was too late. | However it, was too late. :: فاصلة بعد however.
+? Which needs a capital letter? | spring | *spanish | water :: اللغات.
+? The plural possessive of "child" is… | childs' | *children's | childrens' :: جمع شاذ + 's.
+? Choose: | He said "I'm tired". | *He said, "I'm tired." | He said I'm tired". :: الاقتباس.
+?= ___ and my brother are twins. (أنا) | I :: I كبيرة دائماً.
+?= That is my parents___ house. (البيت بتاع أبويا وأمي) | ' :: parents' للجمع.
+
+# spelling | Spelling Rules | قواعد الإملاء | 🔤 | A2 | writing
+> قواعد بسيطة بتحل أغلب مشاكل الإملاء عند إضافة -ing و -ed و -s و -er.
+## مضاعفة الحرف الأخير
+ساكن-متحرك-ساكن في مقطع منبور ← نضاعف: stop → stopped, big → bigger, begin → beginning, prefer → preferred
+* لكن: visit → visited (النبر ليس على الأخير), open → opening, fix → fixing (x لا تتضاعف)
+* الإنجليزي البريطاني يضاعف l: travel → travelled (الأمريكي: traveled)
+## حذف e الصامتة
+make → making, hope → hoped, nice → nicer — لكن: see → seeing, agree → agreeing
+## y
+- ساكن + y → i: study → studies/studied, happy → happier/happiness
+- متحرك + y → تبقى: play → played, enjoy → enjoys
+- y تبقى قبل -ing: study → studying
+## ie / ei
+"i before e except after c": believe, friend, receive, ceiling (فيه استثناءات: weird, science)
+## كلمات شائعة الخطأ
+| خطأ | صحيح
+| recieve | receive
+| beleive | believe
+| untill | until
+| tommorow | tomorrow
+| begining | beginning
+| goverment | government
+| enviroment | environment
+| neccessary | necessary
+| accomodation | accommodation
+| definately | definitely
+! He stoped the car. => He stopped the car. :: مضاعفة.
+! She is comming. => She is coming. :: حذف e بدون مضاعفة.
+! I studyed. => I studied. :: y → ied.
+? Choose the correct spelling: | runing | *running | runeing :: مضاعفة.
+? Choose: | writting | *writing | writeing :: حذف e.
+? Choose: | *beginning | begining | beggining :: مضاعفة n.
+? Choose: | recieve | *receive | receeve :: بعد c ← ei.
+? Choose: | *necessary | neccessary | necesary :: c واحدة و s اتنين.
+? Choose: | enviroment | *environment | envirement :: n قبل m.
+? The past of "plan" is… | planed | *planned | planing :: مضاعفة.
+? The -ing of "lie" is… | lieing | *lying | liying :: ie → ying.
+? The comparative of "happy" is… | happyer | *happier | more happier :: y → ier.
+? The past of "enjoy" is… | enjoied | *enjoyed | enjoyd :: متحرك + y.
+? Choose: | tommorrow | *tomorrow | tommorow :: m واحدة و r اتنين.
+?= The plural of "story" is ___. | stories :: y → ies.
+?= He is ___ (swim) in the pool. | swimming :: مضاعفة.
+
+# nominalisation | Formal Style: Nominalisation & Register | الأسلوب الرسمي والتحويل لأسماء | 🎩 | C1 | writing
+> الكتابة الأكاديمية بتحوّل الأفعال لأسماء وبتستخدم كلمات رسمية — ده بيرفع درجة IELTS.
+## تحويل الفعل لاسم
+| عادي (فعل) | رسمي (اسم)
+| Prices increased sharply. | There was a sharp increase in prices.
+| The government decided to… | The government's decision to…
+| People are worried that… | There is growing concern that…
+| If we reduce pollution… | The reduction of pollution…
+| Scientists discovered… | The discovery of…
+## رسمي مقابل غير رسمي
+| غير رسمي | رسمي
+| get | obtain / receive
+| a lot of | a significant number of / a great deal of
+| buy | purchase
+| help | assist
+| find out | discover / ascertain
+| think about | consider
+| kids | children
+| don't / can't | do not / cannot
+| so | therefore / consequently
+| but | however / nevertheless
+## نصائح للكتابة الأكاديمية
+- تجنب الاختصارات (don't) والأسئلة البلاغية والتعجب.
+- تجنب I think كتير؛ استخدم It can be argued that…
+- استخدم المجهول: It is widely believed that…
+! Kids can't get a good education. (رسمي) => Children cannot obtain a good education. :: كلمات رسمية بدون اختصار.
+? Formal version of "Prices went up a lot": | Prices went up loads. | *There was a significant rise in prices. | Prices got really high. :: nominalisation.
+? Formal equivalent of "buy": | get | *purchase | grab :: رسمي.
+? Formal equivalent of "find out": | look up | *ascertain | figure :: رسمي.
+? Which is most formal? | A lot of people think… | *It is widely believed that… | Loads of people reckon… :: مجهول رسمي.
+? Noun form of "decide": | decisive | *decision | decidedly :: اسم.
+? Noun form of "fail": | failing | *failure | failness :: اسم.
+? Which should be avoided in academic writing? | however | *can't | therefore :: الاختصارات.
+? Formal equivalent of "so": | anyway | *consequently | like :: رسمي.
+? Choose the formal sentence: | We need to think about the problem. | *The problem requires careful consideration. | Let's think about it. :: nominalisation.
+?= Noun of "develop": ___ | development :: اسم.
+?= Noun of "analyse": ___ | analysis :: اسم.
+
+# possessive-s | Possession: 's, of & Double Possessive | الملكية | 🏷️ | A1 | nouns
+> 's للأشخاص والحيوانات غالباً، و of للأشياء.
+## القواعد
+| الحالة | الشكل | مثال
+| اسم مفرد | 's | my sister's car
+| جمع ينتهي بـ s | ' | my parents' house
+| جمع شاذ | 's | the children's room, women's rights
+| اسمين | 's على الأخير | Ali and Sara's flat (شقة مشتركة)
+| أشياء | of | the end of the film, the top of the page
+| الزمن | 's | today's news, a week's holiday
+| مكان معروف | 's بدون اسم | at the doctor's, at my aunt's
+## Double possessive
+- a friend of mine / a friend of my brother's = (صديق من أصدقائي)
+! the car of my father => my father's car :: للأشخاص 's.
+! the roof's house => the roof of the house :: الأشياء ← of.
+! a friend of me => a friend of mine :: ضمير ملكية.
+? This is ___ bike. (my brother) | brother's my | *my brother's | my brothers :: مفرد + 's.
+? The ___ toys are everywhere. (children) | childrens' | *children's | childs' :: جمع شاذ.
+? My ___ house is big. (parents) | parent's | *parents' | parents's :: جمع + '.
+? I can't find the ___. | page's top | *top of the page | page top's :: أشياء ← of.
+? She's a friend of ___. | me | *mine | my :: double possessive.
+? I'm going to the ___ at 5. | dentist | *dentist's | dentists :: المكان.
+? Did you read ___ newspaper? | today | *today's | todays' :: الزمن.
+? This is ___ wedding photo. (مشتركة) | Ali's and Mona's | *Ali and Mona's | Ali and Mona :: 's على الأخير.
+?= That is ___ (James) car. | James's / James' :: اسم ينتهي بـ s.
+?= We had a ___ (week) holiday. | week's :: الزمن.

@@ -1,0 +1,349 @@
+# parts-of-speech | Parts of Speech | أقسام الكلام | 🧱 | A1 | basics
+> كل كلمة في الإنجليزي ليها وظيفة: اسم، فعل، صفة، ظرف… فهمها هو مفتاح القواعد كلها.
+## الأقسام الثمانية
+| القسم | الوظيفة | أمثلة
+| Noun اسم | شخص أو مكان أو شيء أو فكرة | teacher, Cairo, book, love
+| Pronoun ضمير | يحل محل الاسم | he, she, it, them, mine
+| Verb فعل | حدث أو حالة | run, eat, be, seem
+| Adjective صفة | يصف الاسم | big, happy, Egyptian
+| Adverb ظرف | يصف الفعل أو الصفة أو ظرف آخر | quickly, very, often
+| Preposition حرف جر | يوضح المكان أو الزمن أو العلاقة | in, on, at, with
+| Conjunction أداة ربط | تربط كلمات أو جمل | and, but, because
+| Interjection تعجب | تعبير عن شعور | Wow! Oh! Oops!
+## كلمة واحدة ممكن تبقى أكتر من قسم
+نفس الكلمة بتتغير وظيفتها حسب مكانها في الجملة.
+- I drink water every day. = (water اسم)
+- Water the plants, please. = (water فعل: اسقِ)
+- He works hard. = (hard ظرف: بجد)
+- This is a hard question. = (hard صفة: صعب)
+## إزاي تعرف القسم من آخر الكلمة؟
+| النهاية | غالباً | مثال
+| -tion / -ment / -ness / -ity | اسم | education, development, happiness, ability
+| -ful / -less / -ous / -ive / -able / -al | صفة | careful, useless, famous, active, comfortable, natural
+| -ly | ظرف (غالباً) | quickly, carefully
+| -ise / -ize / -ify / -en | فعل | organise, simplify, widen
+* انتبه: friendly و lovely و lonely صفات رغم إنها بتنتهي بـ -ly.
+! She sings beautiful. => She sings beautifully. :: الفعل يوصفه ظرف وليس صفة.
+! He is a friendly. => He is friendly. / He is a friendly man. :: الصفة لا تأخذ a إلا لو بعدها اسم.
+? In "She is very kind", "kind" is a(n)… | noun | verb | *adjective | adverb :: تصف الاسم/الضمير she.
+? In "He drives carefully", "carefully" is a(n)… | adjective | *adverb | noun | verb :: يصف الفعل drives.
+? Which word is a noun? | happy | *happiness | happily | happen :: -ness نهاية اسم.
+? Which word is a verb? | wide | width | *widen | widely :: -en تحول الصفة لفعل.
+? "Wow! That's amazing!" — "Wow" is a(n)… | adverb | *interjection | conjunction | pronoun :: كلمة تعجب.
+? Which word is a conjunction? | under | *because | quickly | they :: تربط جملتين.
+? In "I water the garden", "water" is a… | noun | *verb | adjective | preposition :: هنا بمعنى يسقي.
+? Choose the adjective: | slowly | *dangerous | danger | endanger :: -ous نهاية صفة.
+? Which is NOT an adverb? | often | very | *friendly | well :: friendly صفة.
+?= She is a very ___ (care) driver. | careful :: نحتاج صفة قبل الاسم driver.
+?= He answered the question ___ (correct). | correctly :: الفعل يحتاج ظرف.
+?= Education is the key to ___ (succeed). | success :: بعد to هنا حرف جر نحتاج اسم.
+
+# word-order | Sentence Structure & Word Order | ترتيب الكلمات في الجملة | 🧩 | A1 | basics
+> الإنجليزي ترتيبه ثابت: فاعل + فعل + مفعول + مكان + زمان. وده عكس العربي اللي ممكن يبدأ بالفعل.
+## الترتيب الأساسي S-V-O
+| Subject فاعل | Verb فعل | Object مفعول | Place مكان | Time زمان
+| I | play | football | in the park | every Friday.
+| She | bought | a new phone | from the mall | yesterday.
+- My brother eats breakfast at home every morning.
+* القاعدة الذهبية: المكان قبل الزمان (Place before Time).
+## الفاعل لازم يكون موجود
+في العربي بنقول "ذهبَ" والفاعل مفهوم، لكن في الإنجليزي لازم تكتب الفاعل.
+- It is raining. = (بتمطر — لازم it)
+- It is hot today. = (الجو حار — لازم it)
+! Is raining. => It is raining. :: لازم فاعل، وهنا نستخدم it.
+! Is very important to study. => It is very important to study. :: لازم it في البداية.
+## مكان الصفة
+الصفة تيجي قبل الاسم، مش بعده زي العربي.
+- a red car = (عربية حمراء)
+- an interesting book
+! a car red => a red car :: الصفة قبل الاسم.
+## مكان الظرف
+ظروف التكرار (always, usually, never…) تيجي قبل الفعل الأساسي وبعد verb to be.
+- She always drinks tea.
+- She is always late.
+! I go always to school by bus. => I always go to school by bus. :: always قبل الفعل الأساسي.
+## مفعولين: مباشر وغير مباشر
+- He gave me a book. = (شخص ثم شيء)
+- He gave a book to me. = (شيء ثم to + شخص)
+? Choose the correct order: | I every day study English. | *I study English every day. | Study I English every day. :: فاعل + فعل + مفعول + زمان.
+? Choose the correct sentence: | Is cold today. | *It is cold today. | Cold is today. :: لازم الفاعل it.
+? Choose the correct sentence: | She bought a dress beautiful. | *She bought a beautiful dress. | She beautiful bought a dress. :: الصفة قبل الاسم.
+? Choose: | We play at the club football on Friday. | *We play football at the club on Friday. | We play football on Friday at the club. :: مفعول ثم مكان ثم زمان.
+? Choose: | He never is late. | *He is never late. | Never he is late. :: الظرف بعد be.
+? Choose: | They go usually to the beach in summer. | *They usually go to the beach in summer. | Usually go they to the beach in summer. :: usually قبل الفعل go.
+? Choose: | *She sent her mother a message. | She sent to her mother a message. | She sent a message her mother. :: شخص ثم شيء بدون to.
+? Choose: | I met yesterday my friend. | *I met my friend yesterday. | Yesterday met I my friend. :: المفعول بعد الفعل مباشرة.
+?= ___ is important to sleep well. | It :: الفاعل الشكلي it.
+?= I ___ (often / visit) my grandmother. (اكتب الكلمتين بالترتيب) | often visit :: الظرف قبل الفعل.
+?= She ___ (always / is) happy. (اكتب الكلمتين بالترتيب) | is always :: الظرف بعد be.
+
+# agreement | Subject–Verb Agreement | توافق الفاعل مع الفعل | ⚖️ | A2 | basics
+> الفعل لازم يوافق الفاعل في العدد: فاعل مفرد ← فعل مفرد، وفاعل جمع ← فعل جمع.
+## القاعدة الأساسية
+- She works in a bank. = (مفرد ← works)
+- They work in a bank. = (جمع ← work)
+- The book is on the table. / The books are on the table.
+## حالات بتلخبط
+| الفاعل | الفعل | مثال
+| everyone / everybody / nobody / someone | مفرد | Everyone is here.
+| each / every + اسم | مفرد | Each student has a book.
+| news / maths / physics | مفرد | The news is good.
+| people / police / children | جمع | The police are coming.
+| A and B | جمع | Ali and Sara are friends.
+| either A or B / neither A nor B | حسب الأقرب للفعل | Neither the teacher nor the students were there.
+| one of + جمع | مفرد | One of my friends lives in Dubai.
+| a number of | جمع | A number of students are absent.
+| the number of | مفرد | The number of students is 30.
+| مدة / مبلغ / مسافة | مفرد | Ten pounds is enough.
+## الكلمات اللي بين الفاعل والفعل لا تغيّر شيء
+- The box of chocolates is on the table. = (الفاعل box مفرد)
+- The students in my class are clever.
+! Everybody are happy. => Everybody is happy. :: everybody مفرد.
+! The people is kind. => The people are kind. :: people جمع.
+! One of my friends live here. => One of my friends lives here. :: الفاعل one مفرد.
+? Every student ___ a uniform. | wear | *wears | wearing :: every + مفرد.
+? The news ___ shocking. | are | *is | were :: news مفرد.
+? My brother and my sister ___ doctors. | is | *are | was :: A and B = جمع.
+? One of the windows ___ broken. | are | *is | were :: الفاعل one.
+? The police ___ looking for the thief. | is | *are | has :: police جمع.
+? A number of people ___ waiting outside. | is | *are | has been :: a number of = جمع.
+? The number of cars ___ increasing. | are | *is | were :: the number = مفرد.
+? Neither the manager nor the employees ___ happy. | was | *were | is :: الأقرب employees جمع.
+? Maths ___ my favourite subject. | are | *is | were :: maths مفرد.
+? Five kilometres ___ a long way to walk. | are | *is | were :: مسافة كوحدة = مفرد.
+?= Nobody ___ (know) the answer. | knows :: nobody مفرد.
+?= The children ___ (play) in the garden now. | are playing :: children جمع.
+?= The bag with all my books ___ (be) heavy. | is :: الفاعل bag.
+
+# pronouns | Pronouns (All Types) | الضمائر بأنواعها | 👤 | A1 | basics
+> الضمائر خمس أنواع: فاعل، مفعول، صفة ملكية، ضمير ملكية، وضمير انعكاسي.
+## جدول الضمائر الكامل
+| فاعل | مفعول | صفة ملكية | ضمير ملكية | انعكاسي
+| I | me | my | mine | myself
+| you | you | your | yours | yourself / yourselves
+| he | him | his | his | himself
+| she | her | her | hers | herself
+| it | it | its | — | itself
+| we | us | our | ours | ourselves
+| they | them | their | theirs | themselves
+## الاستخدام
+ضمير الفاعل قبل الفعل، والمفعول بعد الفعل أو حرف الجر.
+- She loves him. He loves her.
+- Come with me.
+صفة الملكية قبل اسم، وضمير الملكية بدون اسم.
+- This is my book. This book is mine.
+الضمير الانعكاسي لما الفاعل والمفعول نفس الشخص، أو للتأكيد.
+- I hurt myself. = (أذيت نفسي)
+- She made the cake herself. = (بنفسها)
+- I live by myself. = (لوحدي)
+## its و it's
+- its = ـه (ملكية لغير العاقل): The dog wagged its tail.
+- it's = it is: It's cold.
+! Me and Ali went home. => Ali and I went home. :: في موقع الفاعل نستخدم I.
+! This is mine book. => This is my book. / This book is mine. :: mine بدون اسم بعدها.
+! The cat is eating it's food. => The cat is eating its food. :: its للملكية.
+! He hurt hisself. => He hurt himself. :: الصيغة الصحيحة himself.
+? Can you help ___? | I | *me | my :: بعد الفعل ضمير مفعول.
+? This car is ___. | our | *ours | us :: بدون اسم بعده ← ours.
+? ___ name is Omar. | He | *His | Him :: قبل الاسم صفة ملكية.
+? The company changed ___ logo. | it's | *its | it :: ملكية.
+? She taught ___ to play the guitar. | her | *herself | hers :: نفس الشخص.
+? Between you and ___, I don't like him. | I | *me | my :: بعد حرف الجر مفعول.
+? Are these keys ___? | your | *yours | you :: بدون اسم.
+? We enjoyed ___ at the party. | us | ours | *ourselves :: enjoy oneself.
+? ___ and my sister are twins. | Me | *I | Mine :: فاعل.
+? Is that bag ___ or ___? | her / my | *hers / mine | she / me :: ضمائر ملكية بدون اسم.
+?= They did it by ___. (بأنفسهم) | themselves :: انعكاسي جمع.
+?= The tree lost all ___ leaves. | its :: ملكية لغير العاقل.
+?= Tell ___ the truth. (نا) | us :: مفعول.
+
+# articles-full | Articles: a / an / the / no article | أدوات التعريف والتنكير | 🅰️ | A2 | basics
+> a/an لشيء غير محدد لأول مرة، the لشيء محدد ومعروف، وأحياناً لا نستخدم أي أداة.
+## a و an
+a قبل صوت ساكن، an قبل صوت متحرك — العبرة بالنطق مش بالحرف.
+- a book, a university (/ju:/), a one-way street
+- an apple, an hour (h صامتة), an MBA (/em/)
+## استخدامات a/an
+- I saw a cat. = (أول مرة نذكره)
+- She is a doctor. = (الوظائف)
+- twice a week, 50 km an hour = (التكرار والسرعة)
+## استخدامات the
+- I saw a cat. The cat was black. = (ذكرناه قبل كده)
+- the sun, the moon, the world = (شيء وحيد)
+- the Nile, the Red Sea, the Alps = (أنهار وبحار وسلاسل جبال)
+- the best, the first = (التفضيل والترتيب)
+- the UK, the USA, the Netherlands = (دول بها جمع أو مملكة/ولايات)
+- play the piano = (الآلات الموسيقية)
+## بدون أداة (Zero article)
+| الحالة | مثال
+| الجمع والمعنويات بشكل عام | Cats are cute. Love is important.
+| أغلب الدول والمدن | Egypt, Cairo, France
+| الوجبات | I have breakfast at 7.
+| اللغات والمواد | I study English and maths.
+| الرياضات | I play football.
+| go to school/work/bed/church (للغرض الأصلي) | He goes to school.
+| home | I went home.
+- Life is short. / The life of a soldier is hard. = (عام / محدد)
+! She is engineer. => She is an engineer. :: الوظائف تحتاج a/an.
+! I play the football. => I play football. :: لا أداة مع الرياضات.
+! The life is beautiful. => Life is beautiful. :: المعنى العام بدون the.
+! I visited the Egypt. => I visited Egypt. :: أغلب الدول بدون the.
+? He is ___ honest man. | a | *an | the :: h صامتة.
+? She studies at ___ university in Cairo. | an | *a | — :: u تُنطق /ju/.
+? ___ sun rises in the east. | A | *The | — :: شيء وحيد.
+? I love ___ music. | the | a | *— :: معنى عام.
+? We had ___ lunch at a nice restaurant. | a | the | *— :: الوجبات.
+? ___ Nile is the longest river in Africa. | *The | A | — :: الأنهار.
+? My father plays ___ guitar. | a | *the | — :: آلة موسيقية.
+? I go to the gym three times ___ week. | the | *a | — :: التكرار.
+? She lives in ___ United States. | — | *the | a :: الولايات المتحدة.
+? He went to ___ bed at midnight. | the | a | *— :: للغرض الأصلي.
+? There's ___ cat in the garden. ___ cat is white. | a / A | *a / The | the / A :: أول مرة ثم معروف.
+?= It takes about ___ hour. | an :: h صامتة.
+?= She is ___ best student in the class. | the :: التفضيل.
+?= I bought ___ umbrella. | an :: صوت متحرك.
+
+# nouns-plural | Nouns: Plurals & Countability | الأسماء: الجمع والعدّ | 📦 | A1 | nouns
+> أغلب الأسماء جمعها بـ s، لكن فيه قواعد للإملاء، وجموع شاذة، وأسماء لا تُعد أصلاً.
+## قواعد الإملاء
+| النهاية | القاعدة | مثال
+| أغلب الأسماء | + s | book → books
+| s, ss, sh, ch, x, z | + es | bus → buses, box → boxes, watch → watches
+| ساكن + y | y → ies | city → cities, baby → babies
+| متحرك + y | + s | boy → boys, day → days
+| f / fe | → ves | knife → knives, leaf → leaves (لكن roofs, chiefs)
+| ساكن + o | + es (غالباً) | potato → potatoes, hero → heroes (لكن photos, pianos)
+## جموع شاذة
+| مفرد | جمع
+| man / woman | men / women
+| child | children
+| person | people
+| foot / tooth | feet / teeth
+| mouse | mice
+| sheep / fish / deer | sheep / fish / deer (نفس الشكل)
+## المعدود وغير المعدود
+المعدود له جمع ويأخذ a/an. غير المعدود ليس له جمع ولا يأخذ a/an.
+- Uncountable: water, money, information, advice, furniture, luggage, news, homework, bread, rice, traffic, weather, equipment
+- I need some advice. / a piece of advice = (نصيحة واحدة)
+- a loaf of bread, a bottle of water, a piece of furniture
+! I need an information. => I need some information. :: information غير معدودة.
+! She gave me good advices. => She gave me good advice. :: advice لا تُجمع.
+! Many childs => Many children :: جمع شاذ.
+? The plural of "baby" is… | babys | *babies | babyes :: ساكن + y.
+? The plural of "knife" is… | knifes | *knives | knifs :: f/fe → ves.
+? The plural of "tooth" is… | tooths | *teeth | teeths :: شاذ.
+? The plural of "box" is… | boxs | *boxes | boxies :: x → es.
+? The plural of "day" is… | daies | *days | dayes :: متحرك + y.
+? We need some new ___. | furnitures | *furniture | furniture pieces :: غير معدودة.
+? How ___ luggage do you have? | many | *much | lot :: غير معدودة ← much.
+? I saw three ___ in the field. | sheeps | *sheep | sheepes :: نفس الشكل.
+? She bought ___ bread. | a | *a loaf of | an :: للعد نستخدم loaf.
+? The ___ is terrible today. | traffics | *traffic | a traffic :: غير معدودة.
+?= Two ___ (woman) are waiting. | women :: جمع شاذ.
+?= I bought five ___ (tomato). | tomatoes :: ساكن + o.
+?= Can I give you a piece of ___? (نصيحة) | advice :: a piece of advice.
+
+# quantifiers | Quantifiers: some, any, much, many, a lot… | أدوات الكمية | ⚖️ | A2 | nouns
+> كل أداة كمية لها نوع اسم تمشي معاه: معدود جمع، غير معدود، أو الاتنين.
+## الجدول الشامل
+| الأداة | مع | المعنى | مثال
+| many | معدود جمع | كثير | many books
+| much | غير معدود | كثير | much time
+| a lot of / lots of | الاتنين | كثير | a lot of friends / a lot of water
+| a few | معدود | قليل (كافٍ) | a few days
+| few | معدود | قليل جداً (سلبي) | few people came
+| a little | غير معدود | قليل (كافٍ) | a little sugar
+| little | غير معدود | قليل جداً (سلبي) | little hope
+| some | الاتنين (إثبات + عروض) | بعض | some apples / some milk
+| any | الاتنين (نفي + سؤال) | أي | any questions?
+| no | الاتنين | لا يوجد | no money
+| several | معدود | عدة | several times
+| enough | الاتنين | كافٍ | enough chairs / enough time
+## some في الأسئلة
+نستخدم some في الأسئلة لما بنعرض أو بنطلب.
+- Would you like some tea? = (عرض)
+- Can I have some water? = (طلب)
+## much و many في الإثبات
+في الكلام العادي، much و many أكثر في النفي والسؤال. في الإثبات نستخدم a lot of.
+- I don't have much time. / I have a lot of time.
+! I have much friends. => I have a lot of friends / many friends. :: friends معدود.
+! There isn't some milk. => There isn't any milk. :: النفي ← any.
+! I have a few money. => I have a little money. :: money غير معدود.
+? How ___ students are in your class? | much | *many | little :: معدود.
+? There isn't ___ sugar left. | some | *any | many :: نفي.
+? Would you like ___ coffee? | any | *some | many :: عرض.
+? I have ___ friends here, so I'm not lonely. | few | *a few | a little :: معنى إيجابي معدود.
+? Hurry! We have very ___ time. | few | *little | many :: غير معدود + سلبي.
+? He drinks ___ water every day. | many | *a lot of | a few :: غير معدود إثبات.
+? Have you got ___ brothers? | some | *any | much :: سؤال.
+? There are ___ cars on the road today. Very quiet. | *few | a few | little :: سلبي معدود.
+? I don't have ___ money to buy it. | enough of | *enough | many :: enough + اسم.
+? She speaks ___ Spanish, so she can order food. | little | *a little | a few :: إيجابي غير معدود.
+?= There's ___ milk in the fridge. (لا يوجد) | no :: no + اسم.
+?= How ___ does it cost? | much :: السعر/المال.
+?= I've been to London ___ times. (عدة) | several :: several + جمع.
+
+# determiners | Each, Every, All, Both, Either, Neither | المحددات | 🎯 | B1 | nouns
+> هذه الكلمات تحدد "كام واحد" من المجموعة بالضبط.
+## each و every
+each = كل واحد على حدة (اثنين فأكثر). every = كل (ثلاثة فأكثر، كمجموعة). الاتنين + مفرد.
+- Each student has a desk. / Every student has a desk.
+- I go there every day. = (لا نقول each day في الروتين عادةً)
+- She had a ring on each hand. = (اثنين ← each فقط)
+## all
+- All students must attend. / All the students in my class…
+- all day = (اليوم كله) / every day = (كل يوم)
+## both, either, neither (لاثنين)
+| الكلمة | المعنى | الفعل
+| both | الاثنين | جمع: Both answers are correct.
+| either | أي منهما | مفرد: Either day is fine.
+| neither | ولا واحد منهما | مفرد: Neither answer is correct.
+- both A and B / either A or B / neither A nor B
+- Neither of them is (are) here. = (in informal English are مقبولة)
+## none و no
+- None of my friends came. / No friends came.
+! Every students => Every student :: every + مفرد.
+! Both of them is here. => Both of them are here. :: both جمع.
+! I didn't like neither. => I didn't like either. / I liked neither. :: لا نفي مزدوج.
+? ___ of my parents are teachers. | Either | Neither | *Both :: الاثنين + are.
+? You can take ___ bus; they both go to the centre. | both | *either | all :: أي منهما.
+? ___ of the two answers is correct; both are wrong. | Either | *Neither | Both :: ولا واحدة.
+? I visit my grandma ___ Friday. | each of | *every | all :: الروتين.
+? She had a bag in ___ hand. | every | *each | all :: يدين فقط ← each.
+? I was ill and stayed in bed ___ day. | every | *all | each :: اليوم كله.
+? ___ of the students passed — 100%! | *All | Each | Every :: + of + جمع.
+? "Tea or coffee?" "___, thanks. I'm not thirsty." | Either | *Neither | Both :: لا هذا ولا ذاك.
+? ___ child gets a gift. | All | *Every | Both :: مفرد.
+? ___ of my friends came to the party. I was sad. | All | *None | Both :: ولا واحد.
+?= I like ___ tea and coffee. | both :: both A and B.
+?= You can pay ___ by cash or by card. | either :: either A or B.
+?= ___ Ali nor Omar was at school. | Neither :: neither A nor B.
+
+# there-it | There is / It is & Dummy Subjects | there is و it is | 📍 | A1 | basics
+> there is/are = يوجد. it is = لوصف شيء معروف أو للطقس والوقت والمسافة.
+## there is / there are
+- There is a park near my house. = (يوجد حديقة)
+- There are three bedrooms in the flat.
+- There was a problem. / There were many people.
+- Is there any milk? Yes, there is. / No, there isn't.
+- There has been an accident. / There will be a meeting.
+## it is
+- It is 5 o'clock. / It is Monday. = (الوقت والأيام)
+- It is hot. It's raining. = (الطقس)
+- It is 10 km to the city. = (المسافة)
+- It is important to sleep. = (فاعل شكلي قبل to + فعل)
+- There's a new café. It's very nice. = (أول مرة there، بعدها it)
+! It has a park near here. => There is a park near here. :: "يوجد" = there is وليس it has.
+! There is hot today. => It is hot today. :: الطقس ← it.
+! There are a lot of traffic. => There is a lot of traffic. :: traffic غير معدود.
+? ___ a lot of people at the concert. | It was | *There were | There was :: جمع.
+? ___ cold outside. Take a coat. | There's | *It's | Its :: الطقس.
+? ___ any questions? | Is there | *Are there | Have there :: جمع.
+? ___ an accident on the motorway this morning. | *There was | It was | There were :: وجود حدث.
+? ___ a long way to the airport. | There's | *It's | Has :: المسافة.
+? ___ a new restaurant in our street. ___ really good. | It's / There's | *There's / It's | There's / There's :: وجود ثم وصف.
+? ___ some water in the bottle? | Are there | *Is there | Has it :: غير معدود.
+? I think ___ will be rain tomorrow. | it | *there | they :: يوجد مطر.
+?= ___ are twelve months in a year. | There :: يوجد.
+?= ___ is nearly midnight. | It :: الوقت.
+?= Is ___ a bank near here? | there :: سؤال وجود.

@@ -1,0 +1,154 @@
+# negatives | Negatives & Auxiliary Verbs | النفي والأفعال المساعدة | 🚫 | A1 | questions
+> النفي في الإنجليزي بيحتاج فعل مساعد + not، ولا نجمع نفيين في جملة واحدة.
+## النفي حسب الزمن
+| الزمن | النفي
+| be | I'm not / He isn't / They aren't / I wasn't
+| مضارع بسيط | I don't work / She doesn't work
+| ماضي بسيط | I didn't work
+| مستمر | I'm not working / I wasn't working
+| تام | I haven't worked / She hasn't / I hadn't
+| مستقبل | I won't work
+| modals | can't, couldn't, shouldn't, mustn't
+## نفي واحد فقط
+- I don't know anything. ✓ / I know nothing. ✓ / I don't know nothing. ✗
+- not … any = no: There isn't any milk. = There's no milk.
+- never = not ever: I have never been there.
+## نفي الأمر
+- Don't touch it! / Don't be late! / Let's not go.
+## نفي بعد think / believe
+- I don't think it will rain. = (أطبع من I think it won't rain)
+! I don't know nothing. => I don't know anything. :: لا نفي مزدوج.
+! She don't like it. => She doesn't like it. :: she ← doesn't.
+! I no like it. => I don't like it. :: النفي بالمساعد.
+? She ___ to the party yesterday. | don't go | *didn't go | didn't went :: ماضي.
+? I have ___ been to Spain. | not ever | *never | no :: never.
+? There ___ any bread left. | is | *isn't | aren't :: نفي + any.
+? He ___ speak French. | doesn't can | *can't | don't can :: modal.
+? ___ be late again! | Not | *Don't | No :: أمر منفي.
+? I ___ think he's coming. | am not | *don't | not :: don't think.
+? They ___ finished yet. | didn't | *haven't | don't :: تام.
+? I saw ___ in the room. It was empty. | anybody | *nobody | somebody :: نفي واحد.
+? We ___ be there tomorrow. | don't | *won't | not will :: مستقبل.
+? I ___ want any help, thanks. | no | *don't | not :: نفي بالمساعد.
+?= I ___ (not / like) horror films. | don't like / do not like :: مضارع.
+?= She ___ (not / call) me since Monday. | hasn't called / has not called :: تام.
+
+# indefinite | Indefinite Pronouns: some-, any-, no-, every- | الضمائر غير المحددة | 🌫️ | A2 | nouns
+> some/any/no/every + one/body/thing/where — وكلها تأخذ فعل مفرد.
+## الجدول
+| | one/body (شخص) | thing (شيء) | where (مكان)
+| some (إثبات/عرض) | someone | something | somewhere
+| any (نفي/سؤال) | anyone | anything | anywhere
+| no (نفي) | no one / nobody | nothing | nowhere
+| every (الكل) | everyone | everything | everywhere
+## ملاحظات
+- Someone is at the door. / Everyone is happy. = (فعل مفرد)
+- Is anyone there? / I didn't see anyone. = I saw no one.
+- any في الإثبات = أي حد/حاجة: You can sit anywhere.
+- else: someone else (حد تاني), nothing else (ولا حاجة تانية)
+- مع tag أو ضمير لاحق نستخدم they: Everyone loves it, don't they?
+! Everybody are here. => Everybody is here. :: مفرد.
+! I didn't see nobody. => I didn't see anybody. :: نفي واحد.
+? There's ___ at the door. Can you open it? | anyone | *someone | no one :: إثبات.
+? I looked ___ but I couldn't find my keys. | somewhere | *everywhere | nowhere :: في كل مكان.
+? Is there ___ to eat? I'm hungry. | something | *anything | nothing :: سؤال.
+? ___ knows the answer. It's too hard. | Anybody | *Nobody | Somebody :: نفي واحد.
+? Would you like ___ to drink? | anything | *something | nothing :: عرض.
+? I don't want to go ___ tonight. | somewhere | *anywhere | nowhere :: نفي.
+? ___ in my family likes football. | Every | *Everyone | All :: الكل.
+? Is there anything ___ you need? | other | *else | more :: else.
+? You can sit ___ you like. | nowhere | *anywhere | somewhere :: أي مكان.
+? Everyone ___ their own opinion. | have | *has | having :: مفرد.
+?= I have ___ to say. (ولا حاجة) | nothing :: نفي.
+?= Did ___ call me while I was out? | anyone / anybody :: سؤال.
+
+# ellipsis | Ellipsis & Substitution | الحذف والاستبدال | ✂️ | C1 | advanced
+> المتحدث الطليق بيتجنب التكرار: يحذف كلمات مفهومة أو يستبدلها بـ one / so / do.
+## الاستبدال
+| الكلمة | تحل محل | مثال
+| one / ones | اسم معدود | I don't like this shirt. I prefer the blue one.
+| so | جملة إثبات (بعد think, hope, expect, suppose, I'm afraid) | "Is it going to rain?" "I think so."
+| not | جملة نفي | "Will he come?" "I hope not."
+| do / does / did | فعل + ما بعده | She speaks French and so does her sister.
+| do so | (رسمي) | He promised to help, and he did so.
+## الحذف
+- "Are you coming?" "I'd like to." = (to come محذوفة)
+- I can swim but my brother can't. = (swim محذوفة)
+- She was tired and (she) went to bed.
+- "Where are you going?" "(I'm going) To the shop."
+! "Is he coming?" "I think yes." => "I think so." :: so بعد think.
+! "Will it rain?" "I hope no." => "I hope not." :: not.
+! I like the red car and the blue. => I like the red car and the blue one. :: one.
+? "Is the shop open?" "I don't think ___." | it | *so | yes :: so.
+? "Will we be late?" "I hope ___." | no | *not | don't :: not.
+? These shoes are too small. Do you have bigger ___? | one | *ones | it :: جمع.
+? I wanted to go, but I couldn't ___. | it | *— (لا شيء) | so :: حذف الفعل.
+? "Can you come tomorrow?" "I'd love ___." | it | *to | so :: to فقط.
+? Ali likes coffee and so ___ I. | am | *do | have :: do.
+? "Have you finished?" "I'm afraid ___." | no | *not | don't :: not.
+? I've got a pen. Do you need ___? | it | *one | ones :: نكرة ← one.
+? She can't drive, but her brother ___. | does | *can | is :: نفس المساعد.
+?= "Is it true?" "I suppose ___." | so :: so.
+?= I didn't like the first film, but I loved the second ___. | one :: one.
+
+# subjunctive | The Subjunctive & Formal Structures | صيغة الشرط الرسمية (Subjunctive) | ⚜️ | C1 | advanced
+> بعد أفعال وصفات الاقتراح والطلب والضرورة، نستخدم المصدر بدون to وبدون s.
+## بعد الأفعال
+suggest, recommend, insist, demand, request, propose, ask, require + that + فاعل + مصدر
+- I suggest that he see a doctor. = (ليس sees)
+- They insisted that she be present.
+- The doctor recommended that I not eat sugar. = (النفي: not + مصدر)
+- البريطاني يقبل: I suggest that he should see a doctor.
+## بعد الصفات
+essential, important, vital, necessary, crucial + that + مصدر
+- It is essential that every student attend.
+## تعبيرات ثابتة
+- If I were you… / as it were / so be it / God save the King / Be that as it may
+## suggest — طرق صحيحة
+| صحيح | خطأ
+| I suggest going out. | I suggest to go out.
+| I suggest (that) we go out. | I suggest you to go out.
+! I suggest him to rest. => I suggest that he rest. / I suggest that he should rest. :: suggest + that.
+! It is important that he comes. => It is important that he come. :: subjunctive بدون s.
+? The teacher insisted that he ___ the essay again. | writes | *write | to write :: subjunctive.
+? I recommend that she ___ a lawyer. | sees | *see | to see :: مصدر.
+? It's vital that everyone ___ on time. | is | *be | will be :: be.
+? She suggested ___ to the cinema. | to go | *going | go :: suggest + ing.
+? They demanded that the manager ___ immediately. | resigns | *resign | resigned :: مصدر.
+? The doctor advised that he ___ smoke. | doesn't | *not | no :: النفي = not + مصدر.
+? It is essential that the form ___ by Friday. | is submitted | *be submitted | submits :: مجهول subjunctive.
+? If I ___ you, I'd take the job. | was being | *were | am :: were.
+?= I propose that the meeting ___ (postpone). | be postponed :: مجهول.
+?= We request that every guest ___ (wear) formal dress. | wear :: مصدر.
+
+# like-as | Like vs As, Alike, Unlike | like و as | 🪞 | B1 | adj
+> like = مثل (يتبعها اسم/ضمير). as = بصفته / كما (يتبعها جملة أو وظيفة).
+## like
+- She sings like an angel. = (تشبه)
+- He looks like his father.
+- Cities like Cairo are crowded. = (مثل — أمثلة)
+- What's the weather like? = (عامل إزاي)
+## as
+- He works as a teacher. = (بصفته — وظيفته فعلاً)
+- Do as I say. = (كما)
+- As you know, the exam is tomorrow.
+- as … as: as tall as
+## like vs as مع الوظائف
+- He works as a doctor. = (هو دكتور)
+- He talks like a doctor. = (مش دكتور، بس بيتكلم زيهم)
+## alike و unlike
+- The twins look alike. = (يشبهون بعض — بعد الفعل)
+- Unlike his brother, Ali is quiet. = (على عكس)
+! He works like a teacher. (وهو مدرس فعلاً) => He works as a teacher. :: الوظيفة الحقيقية.
+! Do like I say. => Do as I say. :: قبل جملة ← as.
+! They look like. => They look alike. :: بدون مفعول ← alike.
+? She works ___ a nurse in a big hospital. | like | *as | alike :: وظيفة حقيقية.
+? He swims ___ a fish. | as | *like | alike :: تشبيه.
+? ___ I told you, the shop is closed. | Like | *As | Alike :: كما.
+? What's your new teacher ___? | as | *like | alike :: وصف.
+? My sister and I look ___. | like | *alike | as :: بعد الفعل.
+? ___ my brother, I love reading. He hates it. | Like | *Unlike | As :: على عكس.
+? I used my coat ___ a pillow. | like | *as | alike :: استخدمته بصفته.
+? She's acting ___ a child. | as | *like | alike :: تشبيه (ليست طفلة).
+?= He's as tall ___ his father. | as :: as … as.
+?= Fruits ___ apples and oranges are healthy. | like / such as :: أمثلة.

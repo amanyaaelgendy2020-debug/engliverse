@@ -1,0 +1,264 @@
+# modals-overview | Modal Verbs — Rules & Overview | الأفعال الناقصة: القواعد العامة | 🔑 | A2 | modals
+> can, could, may, might, must, shall, should, will, would — بعدها مصدر بدون to، ولا تأخذ s، والسؤال والنفي بدون do.
+## القواعد الثابتة
+- She can swim. = (ليس She cans swim / can to swim)
+- He mustn't smoke. / Should I go?
+- لا يوجد منها ماضي أو مستقبل مباشر ← نستخدم بدائل: can → was able to / will be able to.
+## الجدول الشامل
+| الوظيفة | الأفعال | مثال
+| القدرة | can, could, be able to | I can swim. I could read at 4.
+| الإذن | can, could, may | Can I go? May I come in?
+| الطلب | can, could, would, will | Could you help me?
+| الإلزام | must, have to | You must wear a helmet.
+| عدم الإلزام | don't have to, needn't | You don't have to come.
+| المنع | mustn't, can't | You mustn't smoke here.
+| النصيحة | should, ought to, had better | You should rest.
+| الاحتمال | may, might, could | It might rain.
+| الاستنتاج | must, can't, might | He must be tired.
+| العرض والاقتراح | shall, will | Shall I open the window?
+! He cans speak French. => He can speak French. :: modals لا تأخذ s.
+! You must to go. => You must go. :: بدون to.
+! Do you can swim? => Can you swim? :: السؤال بدون do.
+? She ___ speak four languages. | cans | *can | can to :: بدون s.
+? You ___ wear a seatbelt. It's the law. | can | *must | might :: إلزام قانوني.
+? ___ I borrow your pen? | Must | *Could | Should :: إذن مهذب.
+? It ___ rain later; take an umbrella. | must | *might | can't :: احتمال.
+? You look ill. You ___ see a doctor. | might | *should | can :: نصيحة.
+? ___ I carry your bag for you? | Will | *Shall | Must :: عرض.
+? You ___ come if you don't want to. | mustn't | *don't have to | can't :: عدم إلزام.
+? You ___ use your phone during the exam. It's forbidden. | don't have to | *mustn't | needn't :: منع.
+? I'm sorry, I ___ come to your party yesterday. | can't | *couldn't | mustn't :: ماضي القدرة.
+? Will you ___ come tomorrow? | can | *be able to | could :: مستقبل القدرة.
+?= ___ you help me, please? (طلب مهذب) | could / can / would / will :: طلب.
+?= We ___ (لازم) leave now or we'll miss the bus. | must / have to :: إلزام.
+
+# must-have-to | Obligation: must, have to, should, need | الإلزام والنصيحة | 📏 | B1 | modals
+> must = إلزام من المتكلم أو قانون مكتوب. have to = إلزام خارجي. mustn't = ممنوع. don't have to = مش لازم.
+## must vs have to
+- I must call my mum. = (أنا اللي شايف إنه لازم)
+- I have to wear a uniform at work. = (قاعدة الشغل)
+- Past: I had to work late yesterday. = (لا يوجد must في الماضي)
+- Future: You will have to wait.
+## mustn't vs don't have to
+| mustn't | don't have to
+| ممنوع | مش ضروري (براحتك)
+| You mustn't park here. | You don't have to bring food; there's plenty.
+## should / ought to / had better
+- You should eat more vegetables. = (نصيحة)
+- You ought to apologise. = (نفس should — أرسمية)
+- You'd better hurry or you'll miss the train. = (نصيحة قوية فيها تحذير)
+## need
+- You need to book in advance. / You don't need to / needn't come.
+! You don't have to smoke here. (يقصد ممنوع) => You mustn't smoke here. :: المنع ← mustn't.
+! I must work late yesterday. => I had to work late yesterday. :: ماضي ← had to.
+! You had better to go. => You had better go. :: بدون to.
+? In my country, you ___ drive on the right. (قانون) | should | *have to | needn't :: إلزام خارجي.
+? It's a secret. You ___ tell anyone! | don't have to | *mustn't | needn't :: منع.
+? Tomorrow is a holiday, so I ___ get up early. | mustn't | *don't have to | must :: مش ضروري.
+? Yesterday I ___ wait two hours for the bus. | must | *had to | have to :: ماضي.
+? You ___ see that film. It's brilliant! | mustn't | *must | don't have to :: توصية قوية = must.
+? You ___ take a jacket. It might get cold. | mustn't | *should | had :: نصيحة.
+? You'd better ___ now. | to leave | *leave | leaving :: بدون to.
+? ___ I bring anything to the party? | Have | *Do I need to | Must to :: هل يجب؟
+? Students ___ use phones in class. It's against the rules. | don't have to | *aren't allowed to | needn't :: ممنوع.
+? We ___ to buy tickets in advance. | must | *need | should :: need to.
+?= You ___ (ما ينفعش) touch the paintings in the museum. | mustn't / must not / can't :: منع.
+?= She ___ (اضطرت) take a taxi because the metro was closed. | had to :: ماضي الإلزام.
+
+# deduction | Modals of Possibility & Deduction | الاحتمال والاستنتاج | 🕵️ | B2 | modals
+> must = متأكد إنه صح. can't = متأكد إنه غلط. may/might/could = ممكن.
+## الحاضر
+| درجة اليقين | التركيب | مثال
+| متأكد 100% صح | must + مصدر | He's been working all day. He must be tired.
+| ممكن | may / might / could + مصدر | She might be at home.
+| متأكد 100% غلط | can't / couldn't + مصدر | That can't be Ali. He's in Dubai.
+## الماضي
+| درجة اليقين | التركيب | مثال
+| متأكد صح | must have + V3 | The streets are wet. It must have rained.
+| ممكن | may / might / could have + V3 | She might have missed the bus.
+| متأكد غلط | can't / couldn't have + V3 | He can't have stolen it. He was with me.
+## ندم ونقد في الماضي
+- You should have told me. = (كان المفروض تقولّي)
+- I shouldn't have eaten so much.
+- You could have called me! = (كان ممكن تتصل)
+- He needn't have bought it. = (اشتراه ومكنش محتاج)
+! He mustn't be at home; his car isn't here. => He can't be at home. :: عكس must في الاستنتاج = can't.
+! She must have went. => She must have gone. :: have + V3.
+? The lights are off. They ___ be out. | can't | *must | should :: استنتاج إيجابي.
+? That ___ be true! I don't believe it. | must | *can't | might :: استنتاج سلبي.
+? I'm not sure where she is. She ___ be in the library. | must | *might | can't :: احتمال.
+? He looks very happy. He ___ have passed the exam. | can't | *must | should :: استنتاج ماضي.
+? She ___ have seen me — she didn't wave. | must | *can't | should :: متأكد لم يحدث.
+? You ___ have told me about the meeting! I missed it. | must | *should | can't :: لوم.
+? I ___ have stayed up so late. I'm exhausted. | mustn't | *shouldn't | can't :: ندم.
+? Where's my phone? I ___ have left it at work. | can't | *may | should :: احتمال ماضي.
+? He ___ have driven; he doesn't have a licence. | must | *can't | should :: مستحيل.
+? Why did you walk? You ___ have taken a taxi. | must | *could | can't :: فرصة ضائعة.
+?= The ground is wet. It ___ (must / rain) last night. | must have rained :: استنتاج ماضي.
+?= She ___ (can't / be) 40. She looks 25! | can't be :: استنتاج سلبي حاضر.
+
+# ability-permission | Ability, Permission & Requests | القدرة والإذن والطلب | 🙋 | A2 | modals
+> can / could / be able to للقدرة، و can / could / may للإذن، و could / would للطلب المهذب.
+## القدرة
+- I can swim. / I could swim when I was five. = (قدرة عامة في الماضي)
+- I was able to / managed to open the door. = (نجحت في موقف معين)
+- I couldn't open the door. = (النفي يجوز في الحالتين)
+- I'll be able to drive next year. / I'd like to be able to speak French.
+## الإذن
+- Can I use your phone? = (عادي)
+- Could I use your phone? = (أكثر أدباً)
+- May I come in? = (رسمي جداً)
+- You can/may leave now. / You can't park here.
+## الطلب
+- Can you open the window? < Could you…? < Would you mind opening…?
+- Would you mind + V-ing: Would you mind closing the door?
+! Would you mind to close the door? => Would you mind closing the door? :: mind + ing.
+! Yesterday I could pass the exam. => Yesterday I was able to / managed to pass the exam. :: نجاح في موقف معين.
+? When I was young, I ___ run very fast. | can | *could | am able :: قدرة عامة ماضية.
+? The fire spread quickly, but everyone ___ escape. | could | *was able to | can :: نجاح في موقف.
+? ___ I sit here? (رسمي جداً) | Will | *May | Must :: إذن رسمي.
+? Would you mind ___ the window? | to open | *opening | open :: mind + ing.
+? I hope I ___ visit you next summer. | can to | *will be able to | could to :: مستقبل.
+? ___ you tell me the way to the station, please? | Must | *Could | Should :: طلب.
+? I tried, but I ___ find the key. | can't | *couldn't | mustn't :: نفي ماضي.
+? Sorry, you ___ smoke here. | mustn't to | *can't | don't can :: منع.
+? I'd love to ___ play the piano. | can | *be able to | could :: بعد to.
+? ___ I help you? (عرض في محل) | Must | *Can | Would :: عرض مساعدة.
+?= Would you mind ___ (wait) a moment? | waiting :: mind + ing.
+?= She ___ (قدرت) finish the marathon despite the heat. | was able to / managed to :: موقف معين.
+
+# adj-order | Adjectives: Order, -ed/-ing & Position | الصفات: الترتيب والنهايات | 🎨 | B1 | adj
+> لما يكون فيه أكتر من صفة قبل الاسم، ليها ترتيب ثابت. ومهم تعرف الفرق بين -ed و -ing.
+## ترتيب الصفات (OSASCOMP)
+| 1 رأي | 2 حجم | 3 عمر | 4 شكل | 5 لون | 6 أصل | 7 مادة | 8 غرض | الاسم
+| beautiful | big | old | round | brown | Italian | wooden | dining | table
+- a lovely little white cat
+- an expensive new Japanese car
+- a long black leather coat
+## -ed و -ing
+-ed = الشعور (الشخص). -ing = الشيء اللي بيسبب الشعور.
+- I'm bored. The film is boring.
+- She was surprised. The news was surprising.
+- tired/tiring, interested/interesting, confused/confusing, excited/exciting, embarrassed/embarrassing
+## صفات بعد الفعل
+بعد be, seem, look, feel, sound, taste, smell, become, get نستخدم صفة وليس ظرف.
+- You look tired. / It smells good. / The music sounds great.
+## صفات لا تأتي إلا بعد الفعل
+- alone, asleep, afraid, alive, awake: The baby is asleep. = (ليس an asleep baby — قل a sleeping baby)
+! a black big dog => a big black dog :: الحجم قبل اللون.
+! I'm very boring today. (والمقصود زهقان) => I'm very bored today. :: الشعور ← -ed.
+! It smells well. => It smells good. :: بعد smell صفة.
+? Choose the correct order: | a wooden old small box | *a small old wooden box | an old wooden small box :: حجم ← عمر ← مادة.
+? Choose: | a Chinese beautiful vase | *a beautiful Chinese vase | a vase beautiful Chinese :: رأي قبل الأصل.
+? The lecture was so long and ___. | bored | *boring | bore :: صفة الشيء.
+? I'm ___ in history. | interesting | *interested | interest :: الشعور.
+? The instructions were very ___. I didn't understand. | confused | *confusing | confuse :: صفة الشيء.
+? You look ___. Did you sleep well? | tiredly | *tired | tiring :: بعد look صفة.
+? This soup tastes ___. | badly | *bad | worse :: بعد taste صفة.
+? Choose: | an asleep baby | *a sleeping baby | a baby sleep :: asleep لا تأتي قبل الاسم.
+? Choose: | *a long red silk dress | a silk long red dress | a red long silk dress :: حجم ← لون ← مادة.
+? She was ___ when she forgot his name. | embarrassing | *embarrassed | embarrass :: الشعور.
+?= What an ___ (excite) match! | exciting :: صفة الشيء.
+?= I was ___ (shock) by the price. | shocked :: الشعور.
+
+# comparisons | Comparatives & Superlatives (Complete) | المقارنة والتفضيل (شامل) | 📊 | A2 | adj
+> مقطع واحد ← er/est. مقطعين أو أكتر ← more/most. وفي شواذ لازم تحفظها.
+## القواعد
+| الصفة | مقارنة | تفضيل
+| قصيرة: tall | taller than | the tallest
+| تنتهي بـ e: nice | nicer | the nicest
+| ساكن-متحرك-ساكن: big | bigger | the biggest
+| تنتهي بـ y: happy | happier | the happiest
+| طويلة: expensive | more expensive | the most expensive
+| شاذة: good / bad / far | better / worse / further (farther) | the best / the worst / the furthest
+| little / much / many | less / more | the least / the most
+## تراكيب مهمة
+- as + صفة + as: She is as tall as her mother. = (مساوٍ)
+- not as/so … as: This book isn't as good as the film.
+- much / far / a lot + مقارنة: much bigger, far more expensive = (أكبر بكتير)
+- a bit / slightly + مقارنة: a bit cheaper
+- the + مقارنة, the + مقارنة: The more you practise, the better you get.
+- مقارنة and مقارنة: It's getting hotter and hotter.
+- the same as / similar to / different from
+- one of the + تفضيل + جمع: one of the best players
+! He is more tall than me. => He is taller than me. :: صفة قصيرة ← er.
+! She is the most happiest. => She is the happiest. :: لا نجمع most مع est.
+! It's very bigger. => It's much bigger. :: very لا تأتي مع المقارنة.
+? Cairo is ___ than Alexandria. | big | *bigger | more big :: مضاعفة.
+? This is the ___ day of my life! | happyest | *happiest | most happy :: y → iest.
+? My English is ___ than last year. | gooder | *better | more good :: شاذ.
+? Gold is ___ than silver. | expensiver | *more expensive | most expensive :: صفة طويلة.
+? He is ___ person I know. | the funnyest | *the funniest | funniest :: the + est.
+? My bag is ___ heavy ___ yours. | as / than | *as / as | so / than :: مساواة.
+? The ___ you sleep, the ___ you feel. | most / best | *more / better | much / good :: the more…the better.
+? This phone is ___ more expensive than that one. | very | *much | most :: تقوية المقارنة.
+? It's getting ___. Winter is coming. | cold and cold | *colder and colder | more cold :: تزايد.
+? She is one of the ___ students in the class. | clever | *cleverest | more clever :: one of the + تفضيل.
+? Today is ___ than yesterday. (أسوأ) | badder | *worse | worst :: شاذ.
+?= This exam was ___ (easy) than the last one. | easier :: y → ier.
+?= He is ___ (bad) driver in the family. | the worst :: تفضيل شاذ.
+
+# adverbs | Adverbs: Formation & Position | الظروف: التكوين والمكان | 🏃 | B1 | adj
+> الظرف يصف الفعل أو الصفة أو الجملة. أغلبه = صفة + ly، لكن فيه شواذ مهمة.
+## التكوين
+| الصفة | الظرف
+| quick | quickly
+| easy | easily (y → ily)
+| gentle | gently (le → ly)
+| automatic | automatically (ic → ically)
+| good | well (شاذ)
+| fast / hard / late / early | fast / hard / late / early (نفس الشكل)
+* hardly = بالكاد، lately = مؤخراً (معاني مختلفة!)
+## أنواع ومواقع
+| النوع | أمثلة | المكان
+| الطريقة | carefully, well | بعد الفعل/المفعول: She drives carefully.
+| التكرار | always, often, never | قبل الفعل الأساسي، بعد be
+| الدرجة | very, really, quite, extremely | قبل الصفة/الظرف
+| الزمان | yesterday, soon | آخر الجملة
+| الجملة كلها | fortunately, obviously | أول الجملة
+## ترتيب ظروف متعددة: طريقة ← مكان ← زمان
+- She sang beautifully at the concert last night.
+! He speaks English very good. => He speaks English very well. :: الظرف من good = well.
+! She works hardly. => She works hard. :: hardly = بالكاد.
+! He drives careful. => He drives carefully. :: الفعل يحتاج ظرف.
+? She sings ___. | beautiful | *beautifully | beautifuly :: يصف الفعل.
+? He plays tennis very ___. | good | *well | goodly :: شاذ.
+? I can ___ hear you. Speak up! | hard | *hardly | hardy :: بالكاد.
+? Have you seen any good films ___? | late | *lately | latest :: مؤخراً.
+? Please close the door ___. | quiet | *quietly | quietness :: طريقة.
+? The adverb of "easy" is… | easyly | *easily | easly :: y → ily.
+? The adverb of "basic" is… | basicly | *basically | basicaly :: ic → ically.
+? Choose the correct order: | We arrived last night safely at the hotel. | *We arrived safely at the hotel last night. | We last night arrived safely. :: طريقة ← مكان ← زمان.
+? He works ___; he never stops. | hardly | *hard | hardy :: بجد.
+? ___, nobody was hurt. | Fortunate | *Fortunately | Fortune :: ظرف للجملة.
+?= She answered ___ (polite). | politely :: ظرف طريقة.
+?= The bus arrived ___ (late). | late :: نفس الشكل.
+
+# too-enough-so-such | Too, Enough, So, Such | too و enough و so و such | 🎚️ | B1 | adj
+> too = أكثر من اللازم (سلبي). enough = بما يكفي. so/such = جداً (للتأكيد).
+## too و enough
+- too + صفة: It's too hot to go out. = (حر زيادة لدرجة إننا ما نخرجش)
+- too much + غير معدود / too many + معدود: too much sugar, too many cars
+- صفة + enough: He isn't old enough to drive.
+- enough + اسم: We have enough money.
+- too / enough + for someone + to do: It's too difficult for me to understand.
+## so و such
+- so + صفة/ظرف: The film was so good!
+- such (a/an) + (صفة) + اسم: It was such a good film! / such nice people
+- so … that / such … that = (لدرجة أن): It was so cold that we stayed in.
+- so much / so many: There were so many people.
+! He is enough old. => He is old enough. :: enough بعد الصفة.
+! It was so a good day. => It was such a good day. :: so لا تأتي مع a + اسم.
+! It's too much hot. => It's too hot. :: too مباشرة قبل الصفة.
+? The coffee is ___ hot to drink. Wait a minute. | enough | *too | so :: أكثر من اللازم.
+? She isn't tall ___ to reach the shelf. | too | *enough | so :: بعد الصفة.
+? Do we have ___ chairs for everyone? | too | *enough | so :: enough + اسم.
+? There are ___ cars in Cairo! | too much | *too many | too :: معدود.
+? It was ___ a beautiful day that we went to the beach. | so | *such | too :: such a + اسم.
+? The exam was ___ difficult that nobody passed. | such | *so | too much :: so + صفة + that.
+? I ate ___ food. I feel sick. | too many | *too much | enough of :: غير معدود.
+? He spoke ___ quickly for me to understand. | enough | *too | such :: too + for + to.
+? They are ___ kind people! | so | *such | too :: such + جمع.
+? Is the room big ___ for ten people? | too | *enough | so :: بعد الصفة.
+?= I'm not ___ (enough / strong) to lift it. | strong enough :: صفة + enough.
+?= She has ___ (too / many) books. | too many :: معدود.

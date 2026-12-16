@@ -1,0 +1,339 @@
+# gerund-infinitive | Gerund or Infinitive? (Complete) | المصدر أم V-ing؟ (شامل) | 🔀 | B1 | verbs
+> بعض الأفعال يتبعها V-ing، وبعضها to + مصدر، وبعضها الاتنين بنفس المعنى أو بمعنى مختلف.
+## + V-ing
+enjoy, mind, avoid, finish, keep, suggest, consider, practise, miss, deny, admit, imagine, risk, can't stand, give up, look forward to, be used to
+- I enjoy reading. / She suggested going out. / I'm looking forward to seeing you.
+* بعد أي حرف جر نستخدم V-ing: interested in learning, good at swimming, before leaving.
+## + to + مصدر
+want, need, decide, hope, plan, promise, agree, refuse, manage, afford, learn, offer, seem, expect, would like, pretend
+- I decided to leave. / He refused to help. / I'd like to come.
+## + مفعول + to + مصدر
+want, ask, tell, advise, allow, encourage, expect, remind, invite, teach, warn
+- She asked me to help. / My parents want me to study medicine.
+## + مفعول + مصدر بدون to
+make, let, help (to اختيارية)
+- My mum made me clean my room. / Let me go! / He helped me (to) carry it.
+## نفس المعنى تقريباً
+like, love, hate, start, begin, continue, prefer: I like swimming / I like to swim.
+## معنى مختلف
+| الفعل | + V-ing | + to
+| remember | تتذكر إنك عملت: I remember locking the door. | تفتكر تعمل: Remember to lock the door.
+| forget | I'll never forget meeting her. | Don't forget to call.
+| stop | توقف عن: He stopped smoking. | توقف عشان: He stopped to smoke.
+| try | جرّب كحل: Try restarting it. | حاول (صعب): I tried to open it.
+| regret | ندم على ما فات: I regret saying that. | يؤسفني (رسمي): We regret to inform you…
+! I enjoy to read. => I enjoy reading. :: enjoy + ing.
+! I want that you come. => I want you to come. :: want + مفعول + to.
+! She made me to cry. => She made me cry. :: make + مصدر بدون to.
+! I look forward to see you. => I look forward to seeing you. :: to هنا حرف جر.
+? I've finished ___ my essay. | to write | *writing | write :: finish + ing.
+? We decided ___ a new car. | buying | *to buy | buy :: decide + to.
+? Would you mind ___ the door? | to close | *closing | close :: mind + ing.
+? My teacher told me ___ harder. | study | *to study | studying :: tell + obj + to.
+? The film made me ___. | to cry | *cry | crying :: make + مصدر.
+? I'm interested in ___ Chinese. | learn | *learning | to learn :: بعد حرف جر.
+? He stopped ___ when he saw the police. (توقف عن الجري) | to run | *running | run :: stop + ing.
+? On the way home, we stopped ___ some bread. (توقفنا لنشتري) | buying | *to buy | buy :: stop + to = غرض.
+? Remember ___ the lights when you leave. | turning off | *to turn off | turn off :: مهمة مستقبلية.
+? I remember ___ him at a wedding years ago. | to meet | *meeting | meet :: ذكرى.
+? Let me ___ you. | to help | *help | helping :: let + مصدر.
+? She can't afford ___ a new phone. | buying | *to buy | buy :: afford + to.
+? I'm looking forward to ___ you. | see | *seeing | to see :: حرف جر.
+?= He admitted ___ (steal) the money. | stealing :: admit + ing.
+?= They refused ___ (pay) the bill. | to pay :: refuse + to.
+?= My dad doesn't let me ___ (stay) out late. | stay :: let + مصدر.
+
+# causative | Causative: have/get something done | التركيب السببي | 💇 | B2 | verbs
+> لما حد تاني يعمل حاجة لك (غالباً بفلوس): have/get + الشيء + V3.
+## التركيب
+| الصيغة | مثال | المعنى
+| have + شيء + V3 | I had my hair cut. | قصّيت شعري عند الحلاق
+| get + شيء + V3 | I'm getting my car repaired. | بصلّح عربيتي (حد بيصلحها)
+| have + شخص + مصدر | I had the mechanic check the brakes. | خليت الميكانيكي يكشف
+| get + شخص + to + مصدر | I got my brother to help me. | أقنعت أخويا يساعدني
+- She has her nails done every week.
+- We need to get the roof fixed.
+- I had my phone stolen. = (حدث سيئ حصل لي)
+! I cut my hair yesterday. (والحلاق هو اللي قص) => I had my hair cut yesterday. :: التركيب السببي.
+! I had my car repair. => I had my car repaired. :: V3.
+? I ___ my eyes tested last week. | tested | *had | did :: had + obj + V3.
+? She's getting her dress ___. | make | *made | making :: V3.
+? We had the painter ___ the walls. | painted | *paint | to paint :: have + شخص + مصدر.
+? I finally got my sister ___ me her car. | lend | *to lend | lent :: get + شخص + to.
+? He had his wallet ___ on the bus. | steal | *stolen | stealing :: حدث سيئ.
+? Where do you ___ your hair cut? | make | *have | do :: have.
+? You should get that tooth ___. | check | *checked | to check :: V3.
+? I'm going to have my house ___ next month. | paint | *painted | painting :: V3.
+?= I need to ___ my laptop repaired. | have / get :: causative.
+?= She had her photo ___ (take) for her passport. | taken :: V3.
+
+# conditionals | Conditionals: All Types | الجمل الشرطية بأنواعها | 🔀 | B1 | cond
+> جملة شرط (if) + جملة نتيجة. النوع يتحدد بالواقعية والزمن.
+## الأنواع الأربعة
+| النوع | الاستخدام | if + | النتيجة | مثال
+| Zero | حقائق عامة | مضارع | مضارع | If you heat ice, it melts.
+| First | احتمال حقيقي في المستقبل | مضارع | will + مصدر | If it rains, I'll stay home.
+| Second | خيالي/غير مرجح الآن | ماضي | would + مصدر | If I had money, I would travel.
+| Third | خيالي في الماضي (ندم) | had + V3 | would have + V3 | If I had studied, I would have passed.
+## Mixed Conditionals
+- If I had studied medicine, I would be a doctor now. = (ماضي ← نتيجة حاضرة)
+- If I were braver, I would have said something. = (صفة حاضرة ← نتيجة ماضية)
+## ملاحظات
+- If I were you, I'd … = (للنصيحة — were مع كل الضمائر في الرسمي)
+- لو بدأت بـ if نحط فاصلة: If it rains, … / I'll stay home if it rains.
+- بدائل if: unless (= if not), as long as, provided that, in case, suppose
+- may/might/could ممكن تحل محل will/would: If you hurry, you might catch the bus.
+! If it will rain, I'll stay home. => If it rains, I'll stay home. :: لا will بعد if.
+! If I would have money, I would buy it. => If I had money, I would buy it. :: لا would في جملة if.
+! If I had known, I would told you. => If I had known, I would have told you. :: would have + V3.
+? If you mix red and blue, you ___ purple. | will get | *get | got :: حقيقة عامة.
+? If she ___ hard, she will pass. | will study | *studies | studied :: First.
+? If I ___ rich, I would buy a villa. | am | *were | will be :: Second.
+? If I had seen him, I ___ hello. | would say | *would have said | said :: Third.
+? I won't go ___ you come with me. | if | *unless | in case :: = if you don't.
+? If I ___ you, I'd apologise. | am | *were | would be :: نصيحة.
+? If he had left earlier, he ___ the train. | wouldn't miss | *wouldn't have missed | didn't miss :: Third.
+? If I had taken the job, I ___ in London now. | would have lived | *would live | lived :: Mixed.
+? What would you do if you ___ the lottery? | win | *won | will win :: Second.
+? If you ___ water to 100°C, it boils. | will heat | *heat | heated :: Zero.
+? If we don't hurry, we ___ late. | would be | *will be | are :: First.
+? She would have come if you ___ her. | invited | *had invited | would invite :: Third.
+?= If I ___ (know) his number, I would call him. | knew :: Second.
+?= If they ___ (not / help) us, we would have failed. | hadn't helped / had not helped :: Third.
+?= I'll call you if I ___ (have) time. | have :: First.
+
+# wishes | Wish, If only, I'd rather, It's time | التمني والتفضيل | 🌠 | B2 | cond
+> wish/if only للتمني عكس الواقع: نرجع زمن خطوة للخلف.
+## الجدول
+| التمني عن | التركيب | مثال | الواقع
+| الحاضر | wish + ماضي بسيط | I wish I had a car. | ما عنديش عربية
+| الحاضر (be) | wish + were | I wish I were taller. | قصير
+| الماضي (ندم) | wish + had + V3 | I wish I had studied. | ما ذاكرتش
+| تصرف مزعج (شخص تاني) | wish + would | I wish you would stop talking. | بيتكلم
+| القدرة | wish + could | I wish I could fly. |
+- If only = نفس wish لكن أقوى: If only I had listened!
+## would rather و it's time
+- I'd rather stay home. = (أفضّل — مصدر بدون to)
+- I'd rather you didn't smoke. = (أفضل إن شخص تاني… + ماضي)
+- It's time to go. / It's (high) time we left. = (آن الأوان — ماضي بمعنى حاضر)
+! I wish I have a car. => I wish I had a car. :: الحاضر ← ماضي.
+! I wish I didn't eat so much yesterday. => I wish I hadn't eaten so much yesterday. :: الماضي ← had + V3.
+! I'd rather to stay. => I'd rather stay. :: بدون to.
+? I wish I ___ speak Chinese. | can | *could | will :: القدرة.
+? I wish I ___ to the party last night. It was great! | went | *had gone | would go :: ندم.
+? If only I ___ more money now! | have | *had | would have :: حاضر.
+? I wish he ___ making that noise. It's annoying! | stops | *would stop | stopped :: تصرف مزعج.
+? I wish I ___ so tired. | am not | *weren't | won't be :: be ← were.
+? It's time we ___ home. | go | *went | will go :: it's time + ماضي.
+? I'd rather ___ by train. | to travel | *travel | travelling :: بدون to.
+? I'd rather you ___ tell anyone. | don't | *didn't | won't :: شخص تاني + ماضي.
+? She wishes she ___ that job. Now she regrets it. | didn't take | *hadn't taken | doesn't take :: ندم.
+?= I wish I ___ (live) near the sea. | lived :: حاضر.
+?= If only I ___ (not / say) that! | hadn't said / had not said :: ندم ماضي.
+
+# passive | Passive Voice: All Tenses | المبني للمجهول بكل الأزمنة | 🔄 | B1 | voice
+> be (بزمن الجملة) + V3. نستخدمه لما الفاعل مجهول أو مش مهم، أو للتركيز على الحدث.
+## الجدول
+| الزمن | المعلوم | المجهول
+| مضارع بسيط | They make cars here. | Cars are made here.
+| مضارع مستمر | They are building a bridge. | A bridge is being built.
+| مضارع تام | They have sold the house. | The house has been sold.
+| ماضي بسيط | Someone stole my bike. | My bike was stolen.
+| ماضي مستمر | They were repairing the road. | The road was being repaired.
+| ماضي تام | They had cancelled the flight. | The flight had been cancelled.
+| مستقبل | They will announce the results. | The results will be announced.
+| modal | You must sign the form. | The form must be signed.
+## by
+نذكر الفاعل بـ by فقط لو مهم: Hamlet was written by Shakespeare.
+## مفعولين
+- They gave me a prize. → I was given a prize. / A prize was given to me.
+## تراكيب مهمة
+- It is said that… / He is said to be… = (يقال إن)
+- I was born in 1995. = (دايماً مجهول)
+- get + V3 في الكلام: He got arrested.
+! The bridge was build in 1990. => The bridge was built in 1990. :: V3.
+! The car is repairing. => The car is being repaired. :: مجهول المستمر.
+! I born in Cairo. => I was born in Cairo. :: born مجهول.
+? English ___ all over the world. | speaks | *is spoken | is speaking :: مجهول مضارع.
+? The pyramids ___ thousands of years ago. | built | *were built | are built :: ماضي.
+? My car ___ at the moment. | is repaired | *is being repaired | repairs :: مستمر.
+? The thief ___ yet. | hasn't caught | *hasn't been caught | wasn't caught :: تام.
+? The results ___ next week. | will announce | *will be announced | are announcing :: مستقبل.
+? This form must ___ in black ink. | fill | *be filled | filled :: modal.
+? I ___ a scholarship last year. | gave | *was given | was giving :: مفعولين.
+? The letter ___ before I arrived. | was sent | *had been sent | has sent :: ماضي تام.
+? The house ___ when we visited. | was painting | *was being painted | painted :: ماضي مستمر.
+? She ___ in Alexandria in 2001. | born | *was born | is born :: born.
+? Paper ___ from wood. | makes | *is made | made :: حقيقة.
+? He ___ to be the richest man in town. | says | *is said | said :: يقال.
+?= The window ___ (break) by the children yesterday. | was broken :: ماضي.
+?= Rice ___ (grow) in Egypt. | is grown :: مضارع.
+?= A new hospital ___ (build) now. | is being built :: مستمر.
+
+# reported-speech | Reported Speech (Complete) | الكلام المنقول (شامل) | 💬 | B1 | voice
+> لما ننقل كلام حد، بنرجع الزمن خطوة للخلف ونغيّر الضمائر والزمان والمكان.
+## تغيير الأزمنة
+| مباشر | منقول
+| am / is / are | was / were
+| مضارع بسيط: "I work." | ماضي بسيط: He said he worked.
+| مضارع مستمر | ماضي مستمر
+| ماضي بسيط / مضارع تام | ماضي تام: He said he had seen it.
+| will | would
+| can / may / must | could / might / had to
+## تغيير الكلمات
+| مباشر | منقول
+| now | then / at that time
+| today / tonight | that day / that night
+| yesterday | the day before / the previous day
+| tomorrow | the next day / the following day
+| here / this | there / that
+| ago | before
+## say و tell
+- He said (that) he was tired. / He told me (that) he was tired. = (tell لازم مفعول)
+## الأسئلة المنقولة
+ترتيب الجملة يرجع عادي (فاعل + فعل)، ولا نستخدم do/does/did ولا علامة استفهام.
+- "Where do you live?" → She asked me where I lived.
+- "Are you OK?" → He asked if/whether I was OK.
+## الأوامر والطلبات
+- "Sit down." → He told me to sit down.
+- "Don't be late." → She told us not to be late.
+- "Please help me." → He asked me to help him.
+* لو الكلام لسه صحيح، ممكن ما نرجعش الزمن: He said the Earth goes around the Sun.
+! He said me that… => He told me that… / He said that… :: say لا تأخذ مفعول شخص.
+! She asked me where did I live. => She asked me where I lived. :: ترتيب عادي.
+! He told me don't go. => He told me not to go. :: not to.
+? "I am tired," she said. → She said she ___ tired. | is | *was | has been :: am → was.
+? "I will call you," he said. → He said he ___ call me. | will | *would | can :: will → would.
+? "I saw the film yesterday." → He said he ___ the film the day before. | saw | *had seen | has seen :: ماضي → ماضي تام.
+? "Where is the bank?" → She asked me where the bank ___. | is | *was | did be :: ترتيب عادي + رجوع.
+? "Do you like tea?" → He asked me ___ I liked tea. | that | *if | what :: سؤال yes/no.
+? "Close the door." → She told me ___ the door. | close | *to close | closing :: أمر.
+? "Don't touch it!" → He told us ___ it. | don't touch | *not to touch | to not touched :: أمر منفي.
+? "I can swim." → She said she ___ swim. | can | *could | could to :: can → could.
+? He ___ me that he was leaving. | said | *told | asked :: tell + مفعول.
+? "We're leaving tomorrow." → They said they were leaving ___. | tomorrow | *the next day | yesterday :: تغيير الزمان.
+? "What are you doing?" → He asked what I ___. | am doing | *was doing | did :: مستمر → ماضي مستمر.
+?= "I have finished." → She said she ___ finished. | had :: تام → ماضي تام.
+?= "Are you hungry?" → He asked me ___ I was hungry. | if / whether :: سؤال yes/no.
+
+# relative-clauses | Relative Clauses (Complete) | جمل الصلة (شامل) | 🔗 | B1 | clauses
+> جملة الصلة بتدي معلومة عن اسم: who للعاقل، which لغير العاقل، that للاتنين (في المحددة)، whose للملكية، where للمكان، when للزمان.
+## الضمائر
+| الضمير | يعود على | مثال
+| who | الأشخاص | The man who lives next door is a doctor.
+| which | الأشياء والحيوانات | The book which I bought is great.
+| that | الاتنين (محددة فقط) | The car that he drives is old.
+| whose | الملكية | The girl whose father is a pilot…
+| where | المكان | The town where I grew up…
+| when | الزمان | the day when we met
+| whom | الأشخاص كمفعول (رسمي) | the man whom I met
+## Defining vs Non-defining
+| محددة Defining | غير محددة Non-defining
+| معلومة ضرورية لتحديد الاسم | معلومة إضافية
+| بدون فواصل | بين فاصلتين
+| يجوز that | لا يجوز that
+| My brother who lives in Dubai… (عندي كذا أخ) | My brother, who lives in Dubai, … (عندي أخ واحد)
+## حذف الضمير
+ممكن نحذف who/which/that لما يكون مفعول (بعده فاعل):
+- The film (that) we saw was boring. = (we فاعل ← يجوز الحذف)
+- The man who called you… = (لا يجوز — who فاعل)
+## which تعود على الجملة كلها
+- He passed the exam, which surprised everyone.
+! The man which lives here… => The man who lives here… :: للعاقل who.
+! My father, that is a doctor, … => My father, who is a doctor, … :: لا that مع الفواصل.
+! The girl who her father is a pilot… => The girl whose father is a pilot… :: الملكية ← whose.
+? The woman ___ teaches us English is from Canada. | which | *who | whose :: عاقل.
+? This is the house ___ I was born. | which | *where | who :: مكان.
+? I have a friend ___ brother plays for Al Ahly. | who | *whose | which :: ملكية.
+? The phone ___ I bought last week is broken. | who | *which | where :: شيء.
+? Cairo, ___ is the capital of Egypt, is huge. | that | *which | where :: غير محددة.
+? Do you remember the day ___ we first met? | which | *when | where :: زمان.
+? He failed the test, ___ made him sad. | that | *which | what :: على الجملة كلها.
+? The man ___ I met yesterday was very kind. (رسمي) | which | *whom | whose :: مفعول عاقل.
+? Which sentence can drop the pronoun? | The boy who won is my son. | *The book that I read was good. | The car which broke is old. :: الضمير مفعول.
+? My mother, ___ is 60, still works. | that | *who | which :: غير محددة لعاقل.
+? That's the restaurant ___ food made me sick. | which | *whose | where :: ملكية.
+?= The hotel ___ we stayed was lovely. | where :: مكان.
+?= I don't like people ___ are rude. | who / that :: عاقل.
+?= The man ___ car was stolen called the police. | whose :: ملكية.
+
+# questions | Questions: Wh-, Subject & Indirect | الأسئلة بأنواعها | ❓ | A2 | questions
+> السؤال = (كلمة استفهام) + فعل مساعد + فاعل + فعل أساسي. إلا لو بنسأل عن الفاعل نفسه.
+## كلمات الاستفهام
+| الكلمة | المعنى | مثال
+| what | ماذا / ما | What do you do?
+| where | أين | Where do you live?
+| when | متى | When did you arrive?
+| who | مَن | Who is she?
+| whose | لمن | Whose bag is this?
+| which | أي (من اختيارات) | Which colour do you prefer?
+| why | لماذا | Why are you late?
+| how | كيف | How do you go to work?
+| how much / how many | كم (غير معدود/معدود) | How much is it? How many brothers?
+| how long / how often / how far / how old | كم مدة / كم مرة / كم مسافة / كم عمر | How often do you swim?
+## الترتيب
+- Where do you work? / What is she doing? / Have you seen it?
+## السؤال عن الفاعل (بدون do)
+- Who called you? = (بنسأل عن الفاعل ← بدون did)
+- Who did you call? = (بنسأل عن المفعول ← مع did)
+- What happened? = (ليس What did happen?)
+## الأسئلة غير المباشرة (المهذبة)
+بعد Can you tell me / Do you know / I wonder: ترتيب عادي بدون do.
+- Where is the station? → Can you tell me where the station is?
+- What time does it open? → Do you know what time it opens?
+## أسئلة بحرف جر في الآخر
+- Who are you talking to? / What are you looking for?
+! Where you live? => Where do you live? :: يلزم do.
+! What did happen? => What happened? :: سؤال عن الفاعل.
+! Can you tell me where is the bank? => Can you tell me where the bank is? :: غير مباشر ← ترتيب عادي.
+? ___ do you go to the gym? Twice a week. | How long | *How often | How much :: التكرار.
+? ___ is this car? It's my uncle's. | Who | *Whose | Which :: الملكية.
+? ___ broke the window? | Who did | *Who | Whom did :: السؤال عن الفاعل.
+? ___ did you meet at the party? | *Who | Whose | What did :: السؤال عن المفعول + did.
+? Do you know what time ___? | does the film start | *the film starts | starts the film :: غير مباشر.
+? ___ sugar do you want? | How many | *How much | How long :: غير معدود.
+? ___ does it take to get there? Two hours. | How far | *How long | How often :: المدة.
+? What ___ you doing now? | do | *are | did :: مستمر.
+? ___ did you go to bed so late? | What | *Why | How :: السبب.
+? ___ one do you want, the red or the blue? | What | *Which | Who :: اختيار محدود.
+? Who ___ you waiting for? | do | *are | is :: مستمر + حرف جر.
+?= ___ (you / live) near here? | Do you live :: سؤال yes/no.
+?= Could you tell me where the toilets ___? | are :: غير مباشر.
+
+# tags-short | Question Tags, Short Answers, So/Neither | أسئلة التذييل والإجابات القصيرة | 🏷️ | B1 | questions
+> question tag = سؤال صغير آخر الجملة للتأكيد: إثبات ← tag منفي، ونفي ← tag مثبت.
+## القاعدة
+- You're Egyptian, aren't you?
+- She doesn't eat meat, does she?
+- They went home, didn't they?
+- He can swim, can't he?
+## حالات خاصة
+| الجملة | الـ tag
+| I am … | aren't I? — I'm late, aren't I?
+| Let's … | shall we? — Let's go, shall we?
+| أمر | will you? — Close the door, will you?
+| never / nothing / nobody (نفي) | tag مثبت — He never lies, does he?
+| There is … | isn't there?
+| everyone / nobody | they — Everyone is here, aren't they?
+## الإجابات القصيرة
+- Do you like tea? Yes, I do. / No, I don't.
+- Can she drive? Yes, she can.
+## So / Neither (وأنا كمان)
+| موافقة على | التركيب | مثال
+| إثبات | So + مساعد + فاعل | "I'm hungry." "So am I."
+| نفي | Neither/Nor + مساعد + فاعل | "I don't like it." "Neither do I."
+- "I went to Alex." "So did I."
+! You are a student, isn't it? => You are a student, aren't you? :: نفس الفاعل والمساعد.
+! "I like pizza." "So I do." => "So do I." :: الترتيب So + مساعد + فاعل.
+? She's a doctor, ___? | is she | *isn't she | doesn't she :: إثبات ← نفي.
+? You didn't call him, ___? | didn't you | *did you | do you :: نفي ← مثبت.
+? I'm right, ___? | am not I | *aren't I | isn't I :: حالة خاصة.
+? Let's have lunch, ___? | will we | *shall we | don't we :: let's.
+? He never helps, ___? | doesn't he | *does he | is he :: never نفي.
+? There's a problem, ___? | is there | *isn't there | isn't it :: there.
+? "I can't swim." "___." | So can I | *Neither can I | Neither I can :: نفي.
+? "I've finished." "___." | So I have | *So have I | Neither have I :: إثبات.
+? "Did you enjoy it?" "Yes, I ___." | enjoyed | *did | do :: إجابة قصيرة.
+? They will come, ___? | will they | *won't they | don't they :: will ← won't.
+?= She can drive, ___? | can't she :: can ← can't.
+?= "I love football." "So ___ I." | do :: مضارع ← do.

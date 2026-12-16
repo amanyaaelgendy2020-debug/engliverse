@@ -86,7 +86,7 @@ label.lb{display:block;font-weight:700;margin:12px 0 6px;font-size:14px}
 .hero-art{position:relative;height:440px}
 .float-card{position:absolute;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:16px 18px;box-shadow:var(--shadow);animation:float 5s ease-in-out infinite;font-weight:700}
 .big-orb{position:absolute;inset:40px;border-radius:40% 60% 55% 45%/50% 45% 55% 50%;background:linear-gradient(135deg,var(--p),var(--pink) 60%,var(--orange));animation:blob 14s infinite;display:grid;place-items:center;color:#fff;font:900 90px Poppins;box-shadow:0 40px 80px -30px var(--p)}
-.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1100px;margin:10px auto 0;padding:0 5vw}
+.stats-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:1100px;margin:10px auto 0;padding:0 5vw}
 .stat-big{text-align:center;padding:22px}
 .stat-big b{display:block;font:900 34px Poppins}
 .lsec{max-width:1200px;margin:70px auto;padding:0 5vw}
@@ -208,6 +208,12 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 /* reading */
 .passage{line-height:2;font-size:17px;font-family:'Poppins';direction:ltr;text-align:left}
 .passage p{margin-bottom:14px}
+.gex{display:flex;flex-direction:column;gap:2px;background:var(--bg2);border-radius:12px;padding:9px 14px;margin:6px 0;cursor:pointer;border-right:4px solid var(--p)}
+.gex .en{text-align:left;font-weight:600}
+.gnote{background:rgba(253,203,110,.2);border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:600}
+.gtbl-wrap{overflow-x:auto;margin:8px 0}
+.gtbl td,.gtbl th{white-space:normal;min-width:90px}
+.gtbl td:first-child{font-weight:700}
 .wrow{display:flex;align-items:flex-start;gap:12px;padding:12px 4px;border-bottom:1px solid var(--border);transition:background .2s}
 .wrow:last-child{border-bottom:0}
 .wrow.mem{background:rgba(0,184,148,.07)}
@@ -494,6 +500,7 @@ function loadApp(firstRoute) {
     hideLoader(); renderSide(); renderTop(); renderAnnounce();
     startHeartbeat();
     if (firstRoute) go(firstRoute); else if (U().placementLevel === null && !store.get('ev_skipPlace_' + U().id)) go('placementIntro'); else go('home');
+    pullUserData();
   });
 }
 
@@ -548,7 +555,7 @@ function renderLanding(info) {
     '<div class="float-card en" style="bottom:70px;right:10px;animation-delay:-3s">IELTS Band 7.5 🎓</div>' +
     '<div class="float-card en" style="bottom:10px;left:40px;animation-delay:-2s">🤖 Hi! How was your day?</div></div></section>' +
     '<div class="stats-strip stagger">' +
-    [[info.stats.levels, 'مستوى'], [info.stats.lessons, 'درس قواعد'], [info.stats.questions, 'سؤال وتمرين'], [4, 'مهارات IELTS']].map(function (s) { return '<div class="card stat-big"><b class="grad-text" data-count="' + s[0] + '">0</b><span class="muted">' + s[1] + '</span></div>'; }).join('') + '</div>' +
+    [[info.stats.levels, 'مستوى'], [6540, 'كلمة وتعبير'], [info.stats.lessons + 54, 'درس قواعد'], [info.stats.questions + 1030, 'سؤال وتمرين'], [78, 'قصة للقراءة']].map(function (s) { return '<div class="card stat-big"><b class="grad-text" data-count="' + s[0] + '">0</b><span class="muted">' + s[1] + '</span></div>'; }).join('') + '</div>' +
     '<section class="lsec"><h2>كل ما تحتاجه في مكان واحد</h2><p>صُممت المنصة بنفس أسلوب المنصات العالمية: تعلم، تدرب، اختبر، وتابع تقدمك.</p><div class="grid g4 stagger">' +
     feats.map(function (f) { return '<div class="card hov feat"><div class="ic" style="background:' + f[1] + '22">' + f[0] + '</div><h3 style="margin-bottom:6px">' + f[2] + '</h3><p class="muted small">' + f[3] + '</p></div>'; }).join('') + '</div></section>' +
     (levels.length ? '<section class="lsec"><h2>خريطة المستويات</h2><p>من أول حرف حتى مستوى الإتقان C2</p><div class="road">' +
@@ -609,7 +616,7 @@ function forgotPw() {
    ===================================================================== */
 var NAV = [['home', '🏠', 'الرئيسية'], ['levels', '🪜', 'المستويات'], ['grammar', '📘', 'القواعد'], ['vocab', '🧩', 'الكلمات'], ['library', '📚', 'القصص'], ['connectors', '🔗', 'أدوات الربط'], ['bank', '🏦', 'بنك اللغة'], ['skills', '🎯', 'المهارات'], ['ielts', '🎓', 'IELTS'], ['chat', '🤖', 'المدرّس الذكي'], ['leaderboard', '🏆', 'المتصدرون'], ['profile', '👤', 'حسابي']];
 var BNAV = [['home', '🏠', 'الرئيسية'], ['levels', '🪜', 'المستويات'], ['vocab', '🧩', 'الكلمات'], ['ielts', '🎓', 'IELTS'], ['chat', '🤖', 'المدرّس'], ['profile', '👤', 'حسابي']];
-var PARENT = { level: 'levels', lesson: 'levels', practice: 'levels', quiz: 'levels', reading: 'skills', activity: 'skills', placementIntro: 'home', ieltsGuide: 'ielts', ieltsTest: 'ielts', ieltsWrite: 'ielts', ieltsSpeak: 'ielts', ieltsVocab: 'ielts', ieltsCalc: 'ielts', ieltsStrat: 'ielts', ieltsStratOne: 'ielts', ieltsDrills: 'ielts', ieltsBands: 'ielts', ieltsMock: 'ielts', vocabLevel: 'vocab', vocabCore: 'vocab', vtopic: 'vocab', flash: 'vocab', library: 'library', stories: 'library', story: 'library', cgroup: 'connectors', cmp: 'connectors', bankSec: 'bank' };
+var PARENT = { level: 'levels', lesson: 'levels', practice: 'levels', quiz: 'levels', reading: 'skills', activity: 'skills', placementIntro: 'home', ieltsGuide: 'ielts', ieltsTest: 'ielts', ieltsWrite: 'ielts', ieltsSpeak: 'ielts', ieltsVocab: 'ielts', ieltsCalc: 'ielts', ieltsStrat: 'ielts', ieltsStratOne: 'ielts', ieltsDrills: 'ielts', ieltsBands: 'ielts', ieltsMock: 'ielts', vocabLevel: 'vocab', vocabCore: 'vocab', gtopic: 'grammar', vtopic: 'vocab', flash: 'vocab', library: 'library', stories: 'library', story: 'library', cgroup: 'connectors', cmp: 'connectors', bankSec: 'bank' };
 function renderSide() {
   $('side').innerHTML = '<div class="brand"><div class="logo-mark">E</div><span>' + esc(S.d.settings.platformName) + '</span></div>' +
     NAV.map(function (n) { return '<button class="nav-item" data-v="' + n[0] + '" onclick="go(\'' + n[0] + '\')"><span class="ni">' + n[1] + '</span>' + n[2] + '</button>'; }).join('') +
@@ -899,7 +906,7 @@ function checkQ() {
   var Q = S.q, t = Q.items[Q.i], instant = Q.cfg.instant !== false;
   Q.ans[Q.i] = Q.sel;
   if (!instant || t.a === undefined) { nextQ(); return; }
-  var ok = t.type === 'gap' ? (t.a || []).indexOf(String(Q.sel).trim().toLowerCase()) > -1 : Q.sel === t.a;
+  var ok = itemRight(t, Q.sel);
   Q.lastOk = ok; if (ok) Q.ok++; sfx(ok); Q.checked = true; renderQuiz();
 }
 function nextQ() {
@@ -919,7 +926,7 @@ function showResult(r, Q, opts) {
     '<h3 style="text-align:right;margin:24px 0 10px">📋 مراجعة الإجابات</h3>' +
     Q.items.map(function (t, i) {
       var c = r.correct ? r.correct[i] : t.a, a = Q.ans[i], good;
-      if (t.type === 'gap') { good = String(a || '').trim().toLowerCase() === String(c).toLowerCase() || (t.a && t.a.indexOf && t.a.indexOf(String(a || '').trim().toLowerCase()) > -1); }
+      if (t.type === 'gap') { good = gapNorm(a) === gapNorm(c) || (t.a && t.a.map && t.a.map(gapNorm).indexOf(gapNorm(a)) > -1); }
       else good = a === c;
       var cTxt = t.type === 'gap' ? c : t.o[c], aTxt = t.type === 'gap' ? (a || '—') : (a === null || a === undefined || a < 0 || !t.o[a] ? '—' : t.o[a]);
       return '<div class="rev ' + (good ? 'ok' : 'no') + '"><div style="font-weight:600">' + (i + 1) + '. ' + esc(t.q) + '</div><div class="small" style="margin-top:6px">' + (good ? '✅ ' + esc(cTxt) : '❌ <s>' + esc(aTxt) + '</s> &nbsp; ✅ <b>' + esc(cTxt) + '</b>') + '</div></div>';
@@ -954,9 +961,70 @@ function startLevelTest(n) {
 /* =====================================================================
    GRAMMAR INDEX
    ===================================================================== */
+/* =====================================================================
+   GRAMMAR — encyclopedia (54 topics) + level lessons
+   ===================================================================== */
+function gapNorm(s) { return String(s === undefined || s === null ? '' : s).toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/[.!?]+$/, '').trim(); }
+function itemRight(t, a) { return t.type === 'gap' ? (t.a || []).map(gapNorm).indexOf(gapNorm(a)) > -1 : a === t.a; }
+function gItems(T, n) {
+  return shuffle(T.quiz).slice(0, n || T.quiz.length).map(function (x) {
+    return x.t === 'gap' ? { type: 'gap', q: x.q, a: x.a.map(gapNorm), say: '', why: x.why ? '✅ ' + x.a.join(' / ') + ' — ' + x.why : '' } : { q: x.q, o: x.o, a: x.a, say: /[؀-ۿ]/.test(x.q) ? '' : undefined, why: x.why };
+  });
+}
 VIEWS.grammar = function () {
-  return '<h1 class="h-title">📘 مرجع القواعد الكامل</h1><p class="muted">كل قواعد اللغة الإنجليزية مرتبة من المبتدئ حتى الاحتراف. ابحث بالعربي أو الإنجليزي.</p>' +
-    '<input class="inp" style="margin:18px 0" placeholder="🔎 ابحث: present perfect، المبني للمجهول، conditional…" oninput="filterGrammar(this.value)"><div id="gList">' + grammarList('') + '</div>';
+  S.gTab = S.gTab || 'enc';
+  return '<h1 class="h-title">📘 القواعد</h1><p class="muted">موسوعة قواعد كاملة: شرح بالعربي، جداول، أمثلة بالنطق، أخطاء شائعة، وأكثر من 650 تمرين — بالإضافة لدروس المستويات.</p>' +
+    '<div class="tabs" style="margin-top:14px"><button class="' + (S.gTab === 'enc' ? 'on' : '') + '" onclick="S.gTab=\'enc\';rerender()">📚 موسوعة القواعد</button><button class="' + (S.gTab === 'lv' ? 'on' : '') + '" onclick="S.gTab=\'lv\';rerender()">🪜 دروس المستويات</button></div>' +
+    (S.gTab === 'lv' ? '<input class="inp" style="margin:6px 0 18px" placeholder="🔎 ابحث: present perfect، المبني للمجهول، conditional…" oninput="filterGrammar(this.value)"><div id="gList">' + grammarList('') + '</div>'
+      : '<input class="inp" id="geQ" style="margin:6px 0 14px" placeholder="🔎 ابحث في الموسوعة: tenses، الشرط، articles، الضمائر…">' + loadingBox('geBox'));
+};
+AFTER.grammar = function () {
+  if (S.gTab !== 'enc') return;
+  loadData('grammar').then(function (G) {
+    var draw = function (qs) {
+      qs = (qs || '').trim().toLowerCase(); R = R.slice(0, 50);
+      var html = '';
+      if (!qs) html += '<div class="grid g2 stagger" style="margin-bottom:8px"><div class="card hov" style="background:linear-gradient(135deg,#6c5ce7,#fd79a8);color:#fff" onclick="go(\'gtopic\',\'tenses-map\')"><div class="row"><span style="font-size:38px">🗺️</span><div><h3>خريطة الأزمنة الـ 12</h3><p class="small" style="opacity:.9">ابدأ من هنا — جدول كل الأزمنة في صفحة واحدة</p></div></div></div>' +
+        '<div class="card hov" style="background:linear-gradient(135deg,#00b894,#00cec9);color:#fff" onclick="' + act(function () { gMegaTest(G); }) + '"><div class="row"><span style="font-size:38px">🎯</span><div><h3>اختبار قواعد شامل</h3><p class="small" style="opacity:.9">25 سؤال عشوائي من كل الموسوعة</p></div></div></div></div>';
+      G.cats.forEach(function (c) {
+        var ts = G.topics.filter(function (t) { return t.cat === c.id && (!qs || (t.title + ' ' + t.ar + ' ' + t.sum + ' ' + t.id).toLowerCase().indexOf(qs) > -1); });
+        if (!ts.length) return;
+        html += '<div class="sec-title">' + c.icon + ' ' + esc(c.ar) + ' <span class="chip" style="font-size:11px">' + ts.length + '</span></div><div class="grid g3">' + ts.map(function (t) {
+          var p = prog('GRAMMAR-' + t.id);
+          return '<div class="card hov" style="padding:16px" onclick="go(\'gtopic\',\'' + t.id + '\')"><div class="row" style="align-items:flex-start"><span style="font-size:26px">' + t.icon + '</span><div style="flex:1;min-width:0"><b>' + esc(t.ar) + '</b><div class="en muted small" style="text-align:right">' + esc(t.title) + '</div></div><span class="chip ' + (p ? (p.score >= 70 ? 'g' : 'r') : '') + '" style="font-size:11px">' + (p ? p.score + '%' : bd(t.cefr)) + '</span></div></div>';
+        }).join('') + '</div>';
+      });
+      $('geBox').innerHTML = html || '<div class="empty"><span class="ei">🔍</span>لا توجد نتائج</div>';
+      animateUI();
+    };
+    $('geBox').outerHTML = '<div id="geBox"></div>'; draw('');
+    $('geQ').oninput = function () { draw(this.value); };
+  }).catch(function (e) { failBox('geBox', e); });
+};
+function gMegaTest(G) {
+  var all = []; G.topics.forEach(function (t) { all = all.concat(gItems(t, 3)); });
+  practiceQuiz('🎯 اختبار القواعد الشامل', shuffle(all).slice(0, 25), 'grammar', 'mega', ['grammar']);
+}
+function gBlock(b) {
+  if (b.k === 'p') return '<p style="margin:8px 0;line-height:1.9">' + mix(b.t) + '</p>';
+  if (b.k === 'note') return '<div class="gnote">💡 ' + mix(b.t) + '</div>';
+  if (b.k === 'ex') return '<div class="gex" onclick="' + act(function () { speak(b.en, { rate: .9 }); }) + '"><span class="en">🔊 ' + esc(b.en) + '</span>' + (b.ar ? '<span class="muted small">' + mix(b.ar) + '</span>' : '') + '</div>';
+  if (b.k === 'tbl') return '<div class="gtbl-wrap"><table class="tbl gtbl"><thead><tr>' + b.h.map(function (h) { return '<th>' + mix(h) + '</th>'; }).join('') + '</tr></thead><tbody>' + b.r.map(function (r) { return '<tr>' + r.map(function (c) { return '<td dir="auto">' + mix(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+  return '';
+}
+VIEWS.gtopic = function (id) { return backBtn('grammar', null, 'موسوعة القواعد') + loadingBox('gtBox'); };
+AFTER.gtopic = function (id) {
+  loadData('grammar').then(function (G) {
+    var i = -1; G.topics.forEach(function (t, k) { if (t.id === id) i = k; });
+    var T = G.topics[i]; if (!T) throw new Error('الموضوع غير موجود');
+    var cat = G.cats.filter(function (c) { return c.id === T.cat; })[0], prev = G.topics[i - 1], next = G.topics[i + 1], p = prog('GRAMMAR-' + T.id);
+    var qBtn = function (n, label, cls) { return '<button class="btn ' + (cls || '') + '" onclick="' + act(function () { practiceQuiz(T.icon + ' ' + T.ar, gItems(T, n), 'grammar', T.id, ['gtopic', id], next ? '<button class="btn lg green" onclick="go(\'gtopic\',\'' + next.id + '\')">الموضوع التالي ←</button>' : ''); }) + '">' + label + '</button>'; };
+    $('gtBox').outerHTML = '<div class="page-head" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe)"><div style="position:relative;z-index:1"><span class="chip" style="background:rgba(255,255,255,.2);color:#fff;border:0">' + cat.icon + ' ' + esc(cat.ar) + ' · ' + bd(T.cefr) + '</span><h1 style="font-size:28px;margin-top:10px">' + T.icon + ' ' + esc(T.ar) + '</h1><div class="en" style="opacity:.92;text-align:right;font-size:18px">' + esc(T.title) + '</div><p style="opacity:.95;margin-top:8px;max-width:640px">' + mix(T.sum) + '</p></div></div>' +
+      '<div class="row" style="margin:16px 0;flex-wrap:wrap;gap:8px">' + qBtn(10, '🎯 تمرين سريع (10)', 'green') + qBtn(0, '📝 كل الأسئلة (' + T.quiz.length + ')') + (p ? '<span class="chip ' + (p.score >= 70 ? 'g' : 'r') + '">أفضل نتيجة: ' + p.score + '%</span>' : '') + '</div>' +
+      T.sections.map(function (s) { return '<div class="card" style="margin-bottom:14px">' + (s.h ? '<h3 style="margin-bottom:8px;color:var(--p)">' + mix(s.h) + '</h3>' : '') + s.b.map(gBlock).join('') + '</div>'; }).join('') +
+      (T.mistakes.length ? '<div class="card" style="margin-bottom:14px;border:2px solid rgba(225,112,85,.35)"><h3 style="margin-bottom:8px">🚫 أخطاء شائعة</h3>' + T.mistakes.map(function (m) { return '<div style="padding:10px 0;border-bottom:1px dashed var(--border)"><div class="en" style="text-align:left;color:var(--red)">❌ <s>' + esc(m.w) + '</s></div><div class="en" style="text-align:left;color:var(--green);font-weight:700;cursor:pointer" onclick="' + act(function () { speak(m.r); }) + '">✅ ' + esc(m.r) + '</div>' + (m.why ? '<div class="small muted">💡 ' + mix(m.why) + '</div>' : '') + '</div>'; }).join('') + '</div>' : '') +
+      '<div class="row between" style="margin-top:18px">' + (prev ? '<button class="btn ghost" onclick="go(\'gtopic\',\'' + prev.id + '\')">→ ' + esc(prev.ar) + '</button>' : '<span></span>') + qBtn(10, '🎯 اختبر نفسك', 'lg') + (next ? '<button class="btn ghost" onclick="go(\'gtopic\',\'' + next.id + '\')">' + esc(next.ar) + ' ←</button>' : '<span></span>') + '</div>';
+  }).catch(function (e) { failBox('gtBox', e); });
 };
 function grammarList(qs) {
   qs = qs.trim().toLowerCase();
@@ -976,7 +1044,7 @@ function filterGrammar(v) { R = []; $('gList').innerHTML = grammarList(v); }
 /* =====================================================================
    LANGUAGE LIBRARY — vocab topics (500+/level), stories, connectors, bank
    ===================================================================== */
-var DATA = {}; window.DATA_V = '20261216';
+var DATA = {}; window.DATA_V = '20261216b';
 function loadData(name) {
   if (DATA[name]) return Promise.resolve(DATA[name]);
   if (DATA['_p_' + name]) return DATA['_p_' + name];
@@ -987,9 +1055,20 @@ function loadData(name) {
 function loadingBox(id) { return '<div id="' + id + '" class="empty"><div class="spinner" style="margin:auto"></div><p style="margin-top:12px" class="muted">جاري التحميل…</p></div>'; }
 function failBox(id, e) { var b = $(id); if (b) b.innerHTML = '<div class="empty"><span class="ei">⚠️</span>' + esc(e && e.message || 'حدث خطأ') + '<br><br><button class="btn" onclick="rerender()">إعادة المحاولة</button></div>'; }
 /* memorised words (local) */
-function memKey(n) { return 'ev_mem_L' + n; }
+function memKey(n) { return 'ev_mem_' + (S.d && S.d.user ? S.d.user.id : 'x') + '_L' + n; }
+function memAll() { var o = {}; for (var n = 0; n <= 12; n++) { var m = memSet(n); if (Object.keys(m).length) o['L' + n] = m; } return o; }
+function syncMem() { store.set('ev_memdirty_' + U().id, '1'); clearTimeout(S.memT); S.memT = setTimeout(function () { api('setUserData', S.token, 'mem', memAll()).then(function () { store.del('ev_memdirty_' + U().id); }).catch(function () {}); }, 1500); }
+function pullUserData() {
+  return api('getUserData', S.token).then(function (d) {
+    var srv = d.mem, dirty = store.get('ev_memdirty_' + U().id);
+    if (!srv) { if (Object.keys(memAll()).length) syncMem(); return; }
+    for (var n = 0; n <= 12; n++) { var s2 = srv['L' + n] || {}, loc = dirty ? memSet(n) : {}; Object.keys(s2).forEach(function (w) { loc[w] = 1; }); store.set(memKey(n), JSON.stringify(loc)); }
+    if (dirty) syncMem();
+    if (S.view === 'vocab' || S.view === 'vocabLevel') rerender();
+  }).catch(function () {});
+}
 function memSet(n) { try { return JSON.parse(store.get(memKey(n)) || '{}'); } catch (e) { return {}; } }
-function memToggle(n, w) { var m = memSet(n); if (m[w]) delete m[w]; else m[w] = 1; store.set(memKey(n), JSON.stringify(m)); return !!m[w]; }
+function memToggle(n, w) { var m = memSet(n); if (m[w]) delete m[w]; else m[w] = 1; store.set(memKey(n), JSON.stringify(m)); syncMem(); return !!m[w]; }
 function memCount(n, words) { var m = memSet(n), c = 0; words.forEach(function (x) { if (m[x[0]]) c++; }); return c; }
 function wordQuizItems(words, pool, mode) {
   pool = pool && pool.length >= 4 ? pool : words;
@@ -1004,7 +1083,7 @@ function wordQuizItems(words, pool, mode) {
 }
 function practiceQuiz(title, items, kind, ref, back, after) {
   runQuiz({ title: title, items: items, back: back,
-    submit: function (ans) { var ok = 0; ans.forEach(function (a, i) { if (a === items[i].a) ok++; }); var pct = Math.round(ok / items.length * 100); return api('completePractice', S.token, kind, ref, pct).then(function (r) { r.percent = pct; r.score = ok; r.total = items.length; r.passed = pct >= 60; return r; }); },
+    submit: function (ans) { var ok = 0; ans.forEach(function (a, i) { if (itemRight(items[i], a)) ok++; }); var pct = Math.round(ok / items.length * 100); return api('completePractice', S.token, kind, ref, pct).then(function (r) { r.percent = pct; r.score = ok; r.total = items.length; r.passed = pct >= 60; return r; }); },
     done: function (r, Q) { upsertLocalProgress(kind.toUpperCase() + '-' + ref, null, r.percent, true); applyUser(r.user); showResult(r, Q, { buttons: (after || '') + '<button class="btn lg" onclick="' + act(function () { go.apply(null, back); }) + '">رجوع</button>' }); } });
 }
 
@@ -1016,6 +1095,7 @@ VIEWS.vocab = function () {
     '<div class="card hov" onclick="go(\'connectors\')" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe);color:#fff"><div style="font-size:36px">🔗</div><h3>أدوات الربط والانتقال</h3><p class="small" style="opacity:.9">200 أداة + الفرق بينها + تمارين</p></div>' +
     '<div class="card hov" onclick="go(\'bank\')" style="background:linear-gradient(135deg,#00b894,#55efc4);color:#fff"><div style="font-size:36px">🏦</div><h3>بنك اللغة</h3><p class="small" style="opacity:.9">أفعال شاذة، phrasal verbs، كلمات بتتلخبط، أخطاء شائعة</p></div>' +
     '<div class="card hov" onclick="go(\'library\')" style="background:linear-gradient(135deg,#e17055,#fdcb6e);color:#fff"><div style="font-size:36px">📚</div><h3>مكتبة القصص</h3><p class="small" style="opacity:.9">78 قصة وموضوع قراءة بكل المستويات</p></div></div>' +
+    '<div class="card hov" style="margin-top:16px;border:2px dashed var(--green)" onclick="' + act(startReview) + '"><div class="row"><span style="font-size:36px">🔁</span><div><h3>مراجعة الكلمات اللي حفظتها</h3><p class="muted small">20 كلمة عشوائية من كل اللي علّمت عليه ✓ — عشان ما تنساش</p></div></div></div>' +
     '<div class="sec-title">🪜 كلمات المستويات</div><div class="grid g4 stagger">' +
     S.d.curriculum.map(function (l) { var ok = unlocked(l.n), m = Object.keys(memSet(l.n)).length; return '<div class="card hov" style="opacity:' + (ok ? 1 : .5) + '" onclick="' + (ok ? 'go(\'vocabLevel\',' + l.n + ')' : 'toast(\'🔒 مستوى مغلق\')') + '"><div class="row between"><span style="font-size:30px">' + l.icon + '</span>' + (ok ? '<span class="chip ' + (m ? 'g' : '') + '">✓ ' + m + '</span>' : '🔒') + '</div><h3 style="margin-top:8px">المستوى ' + l.n + ' · ' + bd(l.cefr) + '</h3><p class="muted small">' + esc(l.ar) + ' · ' + cnt[l.n] + '+ كلمة</p><div style="margin-top:8px">' + bar(m / cnt[l.n] * 100, grad(l.color)) + '</div></div>'; }).join('') +
     '</div><div class="card hov" style="margin-top:18px" onclick="go(\'ieltsVocab\')"><div class="row"><span style="font-size:34px">🎓</span><div><h3>كلمات IELTS الأكاديمية</h3><p class="muted small">مفردات حسب المواضيع: البيئة، التكنولوجيا، التعليم، الصحة…</p></div></div></div>';
@@ -1077,6 +1157,16 @@ AFTER.vtopic = function (arg) {
     draw();
   }).catch(function (e) { failBox('vtBox', e); });
 };
+function startReview() {
+  var lv = []; for (var n = 0; n <= 12; n++) if (Object.keys(memSet(n)).length) lv.push(n);
+  if (!lv.length) { toast('علّم على كلمات بـ ✓ "حفظتها" الأول، وبعدين راجعها هنا 😉'); return; }
+  toast('⏳ بجهز المراجعة…');
+  Promise.all(lv.map(function (n) { return loadData('vocab-L' + n); })).then(function (ds) {
+    var words = [], pool = [];
+    ds.forEach(function (d, k) { var m = memSet(lv[k]); d.topics.forEach(function (t) { t.words.forEach(function (w) { pool.push(w); if (m[w[0]]) words.push(w); }); }); });
+    practiceQuiz('🔁 مراجعة كلماتي', wordQuizItems(shuffle(words).slice(0, 20), pool, 'mix'), 'review', 'R' + new Date().toISOString().slice(0, 10), ['vocab']);
+  }).catch(function (e) { toast(e.message, 'no'); });
+}
 function startFlash(n, T, arg) {
   S.fl = { n: n, words: shuffle(T.words), i: 0, T: T, arg: arg };
   S.view = 'flash';
