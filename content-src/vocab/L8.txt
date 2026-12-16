@@ -1,0 +1,526 @@
+## awl1 | Academic Words (1) | الكلمات الأكاديمية (1) | 🎓
+analyse data | يحلل البيانات | Researchers analyse data.
+approach (method) | منهج | A new approach.
+area (field) | مجال | An area of research.
+assess (evaluate) | يقيّم | Assess the risk.
+available | متاح | Available resources.
+benefit (n.) | منفعة | Economic benefits.
+concept (idea) | مفهوم | A key concept.
+consistent | متسق | Consistent results.
+constitute | يشكّل | Women constitute half the workforce.
+context (setting) | سياق | In this context.
+contract (legal) | عقد | Sign a contract.
+create | يُنشئ | Create jobs.
+data set | مجموعة بيانات | A large data set.
+define | يعرّف | Define the term.
+derive | يشتق / يستمد | Derived from Latin.
+distribute | يوزع | Distribute food.
+economy-wide | على مستوى الاقتصاد | Economy-wide reforms.
+environment (context) | بيئة (محيط) | A learning environment.
+establish (prove) | يثبت | Establish the facts.
+estimate (n.) | تقدير | A rough estimate.
+evident | واضح | It's evident that...
+export (n.) | صادرات | Exports increased.
+factor | عامل | A key factor.
+finance | تمويل | Public finance.
+formula | صيغة / معادلة | A mathematical formula.
+function | وظيفة / يعمل | The function of the heart.
+identify (find) | يحدد | Identify the cause.
+income level | مستوى الدخل | Low income level.
+indicate (suggest) | يشير | Data indicate a rise.
+individual | فرد / فردي | Individual rights.
+interpret | يفسر | Interpret the results.
+involve (include) | يشمل | The study involved 500 people.
+issue (problem) | مسألة | A complex issue.
+labour | العمل / العمالة | Cheap labour.
+legal framework | إطار قانوني | A clear legal framework.
+legislate | يشرّع | Legislate against smoking.
+major (main) | رئيسي | A major cause.
+method (technique) | أسلوب | Research methods.
+occur (happen) | يحدث | Changes occur slowly.
+percent | بالمائة | Ten percent.
+period (era) | حقبة | The Islamic period.
+policy (plan) | سياسة | Education policy.
+principle | مبدأ | Basic principles.
+proceed | يمضي | Proceed with caution.
+process | عملية | A long process.
+require (need) | يستلزم | It requires effort.
+research (v.) | يبحث | Research the topic.
+respond (reply) | يستجيب | Respond to change.
+role | دور | Play a key role.
+section | قسم | Section two.
+sector (part) | قطاع | The health sector.
+significant (important) | ملحوظ | A significant change.
+similar | مماثل | Similar results.
+source (origin) | مصدر | Sources of energy.
+specific | محدد | Specific details.
+structure | بنية / هيكل | The structure of the essay.
+theory (idea) | نظرية | Test a theory.
+vary | يتفاوت | Prices vary.
+
+## awl2 | Academic Words (2) | الكلمات الأكاديمية (2) | 📐
+achieve (attain) | يحقق | Achieve a goal.
+acquisition | اكتساب / استحواذ | Language acquisition.
+administration | إدارة | Hospital administration.
+affect (influence) | يؤثر | It affects everyone.
+appropriate | مناسب | Appropriate behaviour.
+aspect | جانب | Every aspect of life.
+assistance | مساعدة | Financial assistance.
+category | فئة | Age category.
+chapter (section) | فصل | Chapter three.
+commission (n.) | لجنة | A government commission.
+community (group) | مجتمع | The scientific community.
+complex | معقد | A complex problem.
+compute | يحسب | Compute the total.
+conclude | يستنتج | We conclude that...
+conduct | يجري | Conduct research.
+consequent | ناتج | Consequent problems.
+construct | يبني | Construct a model.
+consume (use) | يستهلك | Consume energy.
+credit | ائتمان / فضل | Give credit to others.
+culture (way of life) | ثقافة | Youth culture.
+design (plan) | يصمم | Design a study.
+distinct | متميز / مختلف | Two distinct groups.
+element (part) | عنصر | A key element.
+equation | معادلة | Solve the equation.
+evaluate (judge) | يقيّم | Evaluate the evidence.
+feature | سمة | A key feature.
+final | نهائي | Final results.
+focus (centre) | محور | The focus of the study.
+impact | تأثير | A huge impact.
+injure | يصيب | Injure your back.
+institute | معهد | A research institute.
+invest (put money) | يستثمر | Invest in education.
+item | بند / عنصر | List the items.
+journal (academic) | دورية | Published in a journal.
+maintenance | صيانة | Car maintenance.
+normal | طبيعي / عادي | Normal conditions.
+obtain (get) | يحصل | Obtain data.
+participate (join) | يشارك | Participate actively.
+perceive | يدرك | How we perceive risk.
+positive | إيجابي | A positive effect.
+potential | إمكانات / محتمل | Great potential.
+previous | سابق | Previous studies.
+primary | أساسي / ابتدائي | The primary reason.
+purchase (n.) | شراء | Online purchases.
+range | نطاق | A wide range.
+region | منطقة / إقليم | The Middle East region.
+regulate (control) | ينظم | Regulate markets.
+relevant | ذو صلة | Relevant information.
+reside (live) | يقطن | Reside abroad.
+resource (supply) | مورد | Human resources.
+restrict | يقيّد | Restrict access.
+secure | آمن / يؤمّن | Secure a job.
+seek (look for) | ينشد | Seek help.
+select | يختار | Select a sample.
+site | موقع | A building site.
+strategy (plan) | استراتيجية | A long-term strategy.
+survey (v.) | يستطلع | Survey 1,000 people.
+text | نص | Read the text.
+tradition (custom) | تقليد | Break with tradition.
+transfer | ينقل | Transfer money.
+
+## trends | Describing Trends & Graphs | وصف الاتجاهات والرسوم البيانية | 📈
+rise sharply | يرتفع بحدة | Sales rose sharply.
+increase steadily | يزيد باطراد | Prices increased steadily.
+grow gradually | ينمو تدريجياً | The population grew gradually.
+soar | يرتفع بشدة / يحلّق | Prices soared.
+rocket | يقفز بسرعة | Profits rocketed.
+climb | يصعد | Numbers climbed to 50.
+peak | يبلغ الذروة | It peaked in 2010.
+reach a peak | يصل إلى الذروة | It reached a peak of 80%.
+fall dramatically | ينخفض بشكل كبير | Sales fell dramatically.
+drop slightly | ينخفض قليلاً | It dropped slightly.
+decline gradually | يتراجع تدريجياً | The rate declined gradually.
+plummet | يهوي | Prices plummeted.
+plunge | يهبط فجأة | Shares plunged.
+dip | انخفاض بسيط | A small dip in sales.
+hit a low | يصل إلى أدنى مستوى | It hit a low in May.
+bottom out | يصل للقاع ويستقر | Prices bottomed out.
+level off | يستقر | Growth levelled off.
+remain stable | يظل مستقراً | It remained stable.
+stay constant | يبقى ثابتاً | The rate stayed constant.
+fluctuate | يتذبذب | Prices fluctuated.
+fluctuation | تذبذب | Wild fluctuations.
+recover (graph) | يتعافى | Sales recovered in June.
+double | يتضاعف | The number doubled.
+triple | يتضاعف ثلاث مرات | It tripled.
+halve | ينخفض للنصف | Costs halved.
+significant increase | زيادة ملحوظة | A significant increase.
+marginal | هامشي | A marginal rise.
+substantial | كبير / جوهري | A substantial drop.
+moderate | معتدل | A moderate increase.
+considerably | بشكل كبير | Considerably higher.
+respectively | على التوالي | 20% and 30% respectively.
+account for (share) | يمثّل | Cars account for 60%.
+the vast majority | الغالبية العظمى | The vast majority agreed.
+a quarter | ربع | A quarter of people.
+a third | ثلث | A third of the total.
+twofold | ضعفان | A twofold increase.
+proportion of | نسبة من | The proportion of women.
+over the period | على مدار الفترة | Over the period shown.
+overall trend | الاتجاه العام | The overall trend was upward.
+in contrast (graph) | في المقابل | In contrast, sales fell.
+
+## causeeffect | Cause & Effect | السبب والنتيجة | 🔁
+lead to | يؤدي إلى | Stress leads to illness.
+result in | ينتج عنه | It resulted in chaos.
+result from | ينتج عن | Floods result from heavy rain.
+give rise to | يؤدي إلى ظهور | It gave rise to protests.
+bring on | يسبب (عادة مرض) | Stress can bring on headaches.
+trigger | يُطلق / يثير | It triggered a crisis.
+contribute to | يسهم في | Smoking contributes to cancer.
+be responsible for | يكون مسؤولاً عن | Cars are responsible for pollution.
+be attributed to | يُعزى إلى | It's attributed to stress.
+stem from (cause) | ينبع من | Problems stem from poverty.
+arise from | ينشأ عن | Conflicts arise from misunderstandings.
+be due to | يرجع إلى | The delay was due to fog.
+owing to | بسبب | Owing to bad weather.
+on account of | بسبب | On account of illness.
+consequence (result) | عاقبة | The consequence was terrible.
+outcome | نتيجة نهائية | A positive outcome.
+effect (n.) | أثر | Side effects.
+side-effect (consequence) | أثر جانبي | An unexpected side-effect.
+knock-on effect | تأثير متسلسل | A knock-on effect on prices.
+chain reaction | تفاعل متسلسل | It started a chain reaction.
+root cause | السبب الجذري | Find the root cause.
+underlying cause | السبب الكامن | The underlying cause of the war.
+motive | دافع | The motive for the crime.
+impact on | يؤثر على | It impacts health.
+influence on | تأثير على | A strong influence on kids.
+provoke | يستفز / يثير | Provoke anger.
+generate (cause) | يولّد | Generate interest.
+spark | يشعل | Spark a debate.
+hence | ومن ثَم | Hence the delay.
+thereby | وبذلك | Thereby saving time.
+
+## history | History & Civilisation | التاريخ والحضارة | 🏺
+civilisation | حضارة | Ancient Egyptian civilisation.
+empire | إمبراطورية | The Roman Empire.
+dynasty | أسرة حاكمة | The Fatimid dynasty.
+pharaoh | فرعون | The pharaoh's tomb.
+tomb | مقبرة | Tutankhamun's tomb.
+temple | معبد | Karnak Temple.
+pyramid | هرم | The Great Pyramid.
+hieroglyphics | الهيروغليفية | Read hieroglyphics.
+papyrus | ورق البردي | Written on papyrus.
+archaeologist | عالم آثار | A famous archaeologist.
+archaeology | علم الآثار | Study archaeology.
+excavation | تنقيب | Excavation work.
+artefact | قطعة أثرية | Ancient artefacts.
+ruins | أطلال | Roman ruins.
+conquer | يغزو / يفتح | Alexander conquered Egypt.
+invasion | غزو | The French invasion.
+colony | مستعمرة | A British colony.
+colonial | استعماري | The colonial period.
+revolution | ثورة | The 1919 revolution.
+era | عصر | A new era.
+medieval | من العصور الوسطى | Medieval history.
+prehistoric | ما قبل التاريخ | Prehistoric times.
+the Stone Age | العصر الحجري | People in the Stone Age.
+the Middle Ages | العصور الوسطى | Life in the Middle Ages.
+the Renaissance | عصر النهضة | Art of the Renaissance.
+Industrial Revolution | الثورة الصناعية | The Industrial Revolution.
+monarch | ملك | An absolute monarch.
+reign | يحكم / فترة حكم | During his reign.
+throne | عرش | The heir to the throne.
+historian | مؤرخ | A famous historian.
+historic | تاريخي (مهم) | A historic day.
+historical | تاريخي (متعلق بالتاريخ) | Historical records.
+chronicle | تاريخ مدوّن / يؤرخ | A chronicle of events.
+legacy | إرث | A lasting legacy.
+decline (empire) | اضمحلال | The decline of Rome.
+mummy | مومياء | An ancient mummy.
+sarcophagus | تابوت حجري | A stone sarcophagus.
+obelisk | مسلّة | An ancient obelisk.
+scribe | كاتب (قديم) | An Egyptian scribe.
+ancient world | العالم القديم | Wonders of the ancient world.
+
+## psychology2 | Behaviour & Psychology (B2+) | السلوك وعلم النفس | 🧠
+cognitive | معرفي / إدراكي | Cognitive skills.
+emotional intelligence | الذكاء العاطفي | High emotional intelligence.
+empathy | تعاطف (تقمص وجداني) | Show empathy.
+empathise | يتعاطف | Empathise with others.
+trauma | صدمة نفسية | Childhood trauma.
+resilience | المرونة النفسية | Build resilience.
+coping mechanism | آلية تكيف | A healthy coping mechanism.
+self-awareness | الوعي الذاتي | Develop self-awareness.
+introvert | شخص انطوائي | Introverts need quiet time.
+extrovert | شخص اجتماعي | Extroverts love parties.
+temperament | مزاج / طبع | A calm temperament.
+trait | سمة | Personality traits.
+conformity | الامتثال | Social conformity.
+obedience | الطاعة | Blind obedience.
+peer influence | تأثير الأقران | Strong peer influence.
+cognitive bias | تحيز معرفي | Everyone has cognitive biases.
+rational | عقلاني | A rational decision.
+irrational | غير عقلاني | An irrational fear.
+impulse | دافع مفاجئ | Buy on impulse.
+gratification | إشباع | Instant gratification.
+delayed gratification | تأجيل الإشباع | Learn delayed gratification.
+reinforcement | تعزيز | Positive reinforcement.
+nurture | التنشئة / يرعى | Nature versus nurture.
+innate | فطري | An innate ability.
+mindset | عقلية | A growth mindset.
+procrastination | التسويف | Beat procrastination.
+burnout (mental) | احتراق نفسي | Signs of burnout.
+well-adjusted | متوازن نفسياً | A well-adjusted child.
+insecure | غير واثق / قلق | He feels insecure.
+self-conscious | خجول من نفسه | Self-conscious about her looks.
+denial | إنكار | He's in denial.
+projection | إسقاط | Psychological projection.
+attention span | مدى الانتباه | A short attention span.
+memory loss | فقدان الذاكرة | Short-term memory loss.
+stimulus | منبّه / حافز | Respond to a stimulus.
+perceive (see) | يرى / يدرك | How others perceive you.
+mental well-being | الصحة النفسية | Protect your mental well-being.
+counselling | استشارة نفسية | Seek counselling.
+placebo effect | تأثير الدواء الوهمي | The placebo effect.
+subconsciously | لا شعورياً | We subconsciously copy others.
+
+## architecture | Architecture & Design | العمارة والتصميم | 🏗️
+skyline | أفق المدينة | The Cairo skyline.
+facade | واجهة المبنى | A beautiful facade.
+dome | قبة | The mosque's dome.
+minaret | مئذنة | A tall minaret.
+arch | قوس | A stone arch.
+column | عمود | Marble columns.
+courtyard | فناء | An inner courtyard.
+blueprint | مخطط | The building's blueprint.
+construction | البناء / الإنشاء | Under construction.
+concrete | خرسانة | Concrete buildings.
+steel | صلب / فولاذ | A steel bridge.
+brick | طوب | Red brick houses.
+glass facade | واجهة زجاجية | A modern glass facade.
+interior | داخلي | Interior design.
+exterior | خارجي | The exterior walls.
+layout | تخطيط / تصميم | The office layout.
+spacious (design) | فسيح | A spacious lobby.
+cramped | ضيق | A cramped office.
+functional | عملي | Functional design.
+aesthetic | جمالي | Aesthetic value.
+minimalist | بسيط (أسلوب) | Minimalist style.
+ornate | مزخرف | Ornate decoration.
+landmark building | مبنى مميز | A landmark building.
+eco-building | مبنى صديق للبيئة | Eco-buildings save energy.
+renovation | تجديد | Renovation of old buildings.
+demolish | يهدم | Demolish the old factory.
+preserve heritage | يحافظ على التراث | Preserve architectural heritage.
+urban design | التصميم الحضري | Good urban design.
+public space | فضاء عام | Create public spaces.
+symmetry | تماثل | Perfect symmetry.
+foundation | أساس | Strong foundations.
+storey | طابق | A ten-storey building.
+contractor | مقاول | A building contractor.
+civil engineer | مهندس مدني | A civil engineer.
+landscape architect | مهندس مناظر طبيعية | A landscape architect.
+
+## identity | Globalisation & Identity | العولمة والهوية | 🌍
+cultural identity | الهوية الثقافية | Preserve cultural identity.
+national identity | الهوية الوطنية | A strong national identity.
+homogenisation | التجانس / توحيد الأنماط | Cultural homogenisation.
+westernisation | التغريب | The westernisation of youth.
+global village | القرية العالمية | We live in a global village.
+interconnected | مترابط | An interconnected world.
+outsourcing | الاستعانة بمصادر خارجية | Outsourcing jobs abroad.
+cross-cultural | بين الثقافات | Cross-cultural communication.
+intercultural | متعدد الثقافات | Intercultural skills.
+minority language | لغة أقلية | Protect minority languages.
+lingua franca | لغة مشتركة | English is a lingua franca.
+assimilation | الاندماج / الذوبان | Assimilation of immigrants.
+emigrate | يهاجر (من بلده) | Emigrate to Canada.
+immigrate | يهاجر (إلى بلد) | Immigrate to the UK.
+expatriate | مغترب | Expatriates in the Gulf.
+brain drain | هجرة العقول | Egypt suffers a brain drain.
+diaspora | الشتات / الجاليات | The Egyptian diaspora.
+heritage (cultural) | الموروث | Our cultural heritage.
+local traditions | التقاليد المحلية | Respect local traditions.
+global brand | علامة عالمية | Global brands everywhere.
+cultural imperialism | الإمبريالية الثقافية | Fear of cultural imperialism.
+open borders | حدود مفتوحة | A debate over open borders.
+global citizen | مواطن عالمي | Think like a global citizen.
+nationalism | القومية | Rising nationalism.
+patriotism | الوطنية | Patriotism and pride.
+tolerance (culture) | التسامح | Cultural tolerance.
+xenophobia | كراهية الأجانب | Fight xenophobia.
+cosmopolitan outlook | نظرة منفتحة على العالم | A cosmopolitan outlook.
+sense of belonging | الشعور بالانتماء | A sense of belonging.
+roots | الجذور | Remember your roots.
+
+## emotions3 | Nuanced Feelings (B2+) | مشاعر دقيقة | 🎭
+apprehensive | متوجس | Apprehensive about the future.
+bewildered | حائر جداً | Bewildered by the news.
+content | راضٍ / قانع | Content with life.
+devastated | محطم | Devastated by the loss.
+ecstatic | في قمة النشوة | Ecstatic about winning.
+elated | مبتهج جداً | Elated after the exam.
+exasperated | ساخط / نافد الصبر | Exasperated by delays.
+frustrated | محبط | Frustrated with the traffic.
+heartbroken | مكسور القلب | Heartbroken after the breakup.
+indifferent | لا مبالٍ | Indifferent to politics.
+intimidated | مرهوب | Intimidated by the boss.
+nostalgic | حنيني للماضي | Nostalgic about childhood.
+overwhelmed | غارق / مُثقل | Overwhelmed with work.
+reluctant | متردد / غير راغب | Reluctant to help.
+resentful | ممتعض | Resentful of his success.
+sceptical | متشكك | Sceptical about the claims.
+sentimental | عاطفي (مفرط) | A sentimental song.
+startled | مفزوع (فجأة) | Startled by the noise.
+uneasy | قلق / غير مرتاح | An uneasy feeling.
+wary | حذر | Wary of strangers.
+appalled | مذعور / مستاء جداً | Appalled by the cruelty.
+astonished | مذهول | Astonished by her talent.
+baffled | محتار | Baffled by the question.
+complacent | راضٍ عن نفسه (بتهاون) | Don't get complacent.
+dejected | مكتئب | He looked dejected.
+enthusiastic | متحمس | An enthusiastic learner.
+gloomy | كئيب | A gloomy mood.
+humiliated | مُهان | Humiliated in public.
+indignant | ساخط | Indignant at the unfair treatment.
+jubilant | مبتهج (بالنصر) | Jubilant fans.
+melancholy | حزن عميق | A feeling of melancholy.
+petrified | متجمد من الخوف | Petrified of flying.
+remorseful | نادم | Remorseful about his actions.
+smug | متعجرف (راضٍ عن نفسه) | A smug smile.
+thrilled to bits | سعيد جداً | I'm thrilled to bits.
+torn | ممزق (بين خيارين) | Torn between two jobs.
+vulnerable (emotional) | هش عاطفياً | Feeling vulnerable.
+weary | متعب / سئم | Weary of the war.
+wistful | حزين ومشتاق | A wistful smile.
+yearning | توق / اشتياق | A yearning for home.
+
+## idioms3 | Idioms (B2+) | تعابير اصطلاحية (3) | 🗝️
+a double-edged sword | سلاح ذو حدين | Technology is a double-edged sword.
+a level playing field | فرص متكافئة | Create a level playing field.
+across the board | على كل المستويات | Prices rose across the board.
+behind the scenes | خلف الكواليس | Work behind the scenes.
+bite the bullet | يتحمل الأمر الصعب | Bite the bullet and do it.
+break new ground | يفتح آفاقاً جديدة | The study broke new ground.
+come to terms with | يتقبل | Come to terms with the loss.
+cut both ways | له وجهان | The argument cuts both ways.
+fall on deaf ears | لا يجد آذاناً صاغية | His advice fell on deaf ears.
+get to the bottom of | يصل لجذور | Get to the bottom of the problem.
+hit home | يُدرك تماماً | The reality hit home.
+in the pipeline | قيد التحضير | New projects are in the pipeline.
+keep a low profile | يبتعد عن الأضواء | He kept a low profile.
+leave no stone unturned | لا يترك حجراً إلا قلبه | Police left no stone unturned.
+make headway | يحرز تقدماً | We're making headway.
+off the top of my head | على السريع / دون تفكير | Off the top of my head, 50.
+on the verge of | على وشك | On the verge of tears.
+pay lip service to | يقول دون فعل | They pay lip service to equality.
+put a damper on | يفسد / يعكّر | The rain put a damper on the trip.
+see the bigger picture | يرى الصورة الكاملة | Try to see the bigger picture.
+stand the test of time | يصمد مع الزمن | The design stood the test of time.
+the tip of the iceberg | قمة جبل الجليد | That's just the tip of the iceberg.
+think outside the box | يفكر خارج الصندوق | Think outside the box.
+turn a blind eye | يغض الطرف | Don't turn a blind eye.
+up and running | يعمل بالكامل | The system is up and running.
+vicious circle | حلقة مفرغة | A vicious circle of debt.
+weather the storm | يتجاوز الأزمة | We weathered the storm.
+with flying colours | بتفوق | She passed with flying colours.
+a bone of contention | موضوع خلاف | Money is a bone of contention.
+a wake-up call | جرس إنذار | The crisis was a wake-up call.
+
+## medicine2 | Medicine & Research (B2+) | الطب والأبحاث | 💉
+pharmaceutical | دوائي | Pharmaceutical companies.
+dosage | الجرعة | The correct dosage.
+immunity | مناعة | Natural immunity.
+antibody | جسم مضاد | Produce antibodies.
+pathogen | عامل ممرض | A dangerous pathogen.
+bacteria | بكتيريا | Harmful bacteria.
+inflammation | التهاب | Reduce inflammation.
+tumour | ورم | A brain tumour.
+benign | حميد | A benign tumour.
+malignant | خبيث | A malignant tumour.
+terminal illness | مرض عضال | Diagnosed with a terminal illness.
+transplant | زراعة (عضو) | A kidney transplant.
+surgeon's knife | مشرط الجراح | Under the surgeon's knife.
+anaesthetic | مخدر | A local anaesthetic.
+rehabilitation (medical) | التأهيل | Physical rehabilitation.
+prognosis | توقع مسار المرض | A good prognosis.
+relapse | انتكاسة | Suffer a relapse.
+epidemic outbreak | تفشي وباء | An epidemic outbreak.
+quarantine | حجر صحي | Under quarantine.
+immunisation | تحصين | Childhood immunisation.
+public health | الصحة العامة | A public health campaign.
+life-saving | منقذ للحياة | Life-saving treatment.
+medical breakthrough | إنجاز طبي | A major medical breakthrough.
+genome | الجينوم | The human genome.
+mutation | طفرة | A genetic mutation.
+resistance (drug) | مقاومة | Antibiotic resistance.
+side effects (drug) | أعراض جانبية | Serious side effects.
+over-the-counter | يصرف بدون روشتة | Over-the-counter medicine.
+health authorities | السلطات الصحية | Health authorities warned.
+mortality rate | معدل الوفيات | A low mortality rate.
+
+## collocations3 | Advanced Collocations | تلازمات لفظية متقدمة | 🔗
+pose a threat | يشكل تهديداً | Pollution poses a threat.
+pose a question | يطرح سؤالاً | It poses a question.
+exert pressure | يمارس ضغطاً | Exert pressure on the government.
+exert influence | يمارس نفوذاً | Exert influence over policy.
+draw a conclusion | يستخلص نتيجة | Draw a conclusion from data.
+draw a distinction | يميّز | Draw a distinction between them.
+bear responsibility | يتحمل المسؤولية | Bear full responsibility.
+shoulder the blame | يتحمل اللوم | He shouldered the blame.
+meet the needs | يلبي الاحتياجات | Meet the needs of students.
+fulfil a dream | يحقق حلماً | Fulfil your dream.
+address an issue | يعالج قضية | Address the issue directly.
+raise awareness | يرفع الوعي | Raise awareness of cancer.
+undergo changes | يمر بتغييرات | Undergo major changes.
+conduct a survey | يجري استطلاعاً | Conduct a survey.
+pursue a career | يسعى لمسيرة مهنية | Pursue a career in law.
+reach a consensus | يصل لإجماع | Reach a consensus.
+voice concerns | يعبّر عن مخاوف | Voice your concerns.
+cast doubt on | يثير الشك حول | It casts doubt on the results.
+shed light on | يلقي الضوء على | Shed light on the problem.
+take into account | يأخذ في الاعتبار | Take costs into account.
+come into effect | يدخل حيز التنفيذ | The law comes into effect today.
+lay the foundations | يضع الأسس | Lay the foundations for success.
+bridge the gap | يسد الفجوة | Bridge the gap between rich and poor.
+widen the gap | يوسع الفجوة | Widen the gap.
+run the risk | يخاطر بـ | Run the risk of failure.
+strike a balance | يحقق توازناً | Strike a balance between work and life.
+hold a view | يتبنى رأياً | Many hold this view.
+gain momentum | يكتسب زخماً | The campaign gained momentum.
+make a contribution | يقدم إسهاماً | Make a valuable contribution.
+place emphasis on | يركز على | Place emphasis on quality.
+
+## hedging | Hedging & Academic Caution | لغة التحفظ الأكاديمي | 🧐
+arguably | يمكن القول إن | Arguably, it's the best book.
+apparently | على ما يبدو | Apparently, he left.
+presumably | على الأرجح / يُفترض | Presumably, he knows.
+seemingly | ظاهرياً | A seemingly simple task.
+potentially | من المحتمل | Potentially dangerous.
+likely | مرجّح | It's likely to rain.
+unlikely | غير مرجح | It's unlikely to succeed.
+tend to | يميل إلى | People tend to forget.
+appear to | يبدو أن | Prices appear to be rising.
+it is possible that | من الممكن أن | It is possible that he lied.
+there is evidence that | هناك دليل على أن | There is evidence that it works.
+to a certain extent | إلى حد معين | True to a certain extent.
+in most cases | في أغلب الحالات | In most cases, it works.
+generally speaking | بشكل عام | Generally speaking, it's safe.
+broadly | بشكل عام | Broadly similar.
+relatively | نسبياً | Relatively cheap.
+somewhat | نوعاً ما | Somewhat difficult.
+predominantly | في الغالب | Predominantly young people.
+largely | إلى حد كبير | Largely due to stress.
+virtually | تقريباً / عملياً | Virtually impossible.
+supposedly | من المفترض | Supposedly safe.
+allegedly | يُزعم | He allegedly stole it.
+conceivably | من المعقول تصوره | It could conceivably happen.
+it could be argued | يمكن الجدال بأن | It could be argued that...
+suggest (hedge) | يوحي / يشير | The data suggest a link.
+may well | من المحتمل جداً | It may well be true.
+in theory | نظرياً | In theory, it works.
+in practice | عملياً | In practice, it's hard.
+as a rule | كقاعدة عامة | As a rule, I sleep early.
+by and large | على العموم | By and large, it was good.
+for the most part | في معظمه | For the most part, yes.
+to my knowledge | على حد علمي | To my knowledge, no.
+assuming that | بافتراض أن | Assuming that you're right.
+provided that | بشرط أن | Provided that it's safe.
+in all likelihood | على الأرجح | In all likelihood, he'll win.
+on the whole | إجمالاً | On the whole, I agree.
+it remains to be seen | يبقى أن نرى | It remains to be seen if it works.
+there is a tendency to | هناك ميل إلى | There is a tendency to exaggerate.

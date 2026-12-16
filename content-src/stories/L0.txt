@@ -1,0 +1,59 @@
+### My Family | عائلتي | 👨‍👩‍👧
+Hello! My name is Omar. I am ten years old. I live in Cairo with my family.
+My father is a doctor. He is tall and kind. My mother is a teacher. She is very nice.
+I have one sister. Her name is Mona. She is six. We have a small cat. Its name is Bosy. It is white.
+I love my family very much.
+Q: How old is Omar? | six | *ten | twelve
+Q: What is Omar's father's job? | teacher | *doctor | driver
+Q: What colour is the cat? | black | brown | *white
+Q: Who is Mona? | his mother | *his sister | his friend
+
+### At School | في المدرسة | 🏫
+This is my school. It is big and clean. My classroom is on the first floor.
+There are twenty students in my class. My teacher is Miss Sara. She teaches English.
+I sit next to my friend Ali. We read books and write in our notebooks. At ten o'clock we have a break. We play football in the playground.
+I like my school.
+Q: How many students are in the class? | ten | *twenty | thirty
+Q: What does Miss Sara teach? | maths | *English | art
+Q: What do they play in the break? | tennis | *football | chess
+Q: Where is the classroom? | *on the first floor | on the second floor | in the garden
+
+### A Day at the Zoo | يوم في حديقة الحيوان | 🦁
+On Friday, I go to the zoo with my dad. The weather is sunny and hot.
+First, we see the lions. They are big and yellow. Then we see the monkeys. They are funny! They eat bananas.
+The elephant is very big. It has big ears. The giraffe is very tall.
+We eat ice cream and go home. It is a happy day.
+Q: When do they go to the zoo? | Monday | *Friday | Sunday
+Q: What do the monkeys eat? | apples | *bananas | bread
+Q: Which animal is very tall? | the lion | the monkey | *the giraffe
+Q: How is the weather? | rainy | cold | *sunny and hot
+
+### My Breakfast | فطوري | 🍳
+I get up at seven o'clock. I wash my face and brush my teeth.
+Then I eat breakfast with my mum. I eat eggs, cheese and bread. I drink a glass of milk.
+My mum drinks tea. She doesn't like milk. My little brother eats beans.
+After breakfast, I take my bag and go to school by bus.
+Q: What time does he get up? | six | *seven | eight
+Q: What does he drink? | tea | juice | *milk
+Q: What does his brother eat? | eggs | *beans | cake
+Q: How does he go to school? | by car | on foot | *by bus
+
+### My Room | غرفتي | 🛏️
+This is my room. It is small but beautiful. The walls are blue.
+There is a bed, a desk and a chair. My books are on the shelf. My computer is on the desk.
+There is a big window. I can see the garden from my window. There is a red lamp next to my bed.
+I read stories in my room every night.
+Q: What colour are the walls? | green | *blue | white
+Q: Where are the books? | on the bed | *on the shelf | on the desk
+Q: What can he see from the window? | the sea | the street | *the garden
+Q: What colour is the lamp? | blue | *red | yellow
+
+### The Birthday Party | حفلة عيد الميلاد | 🎂
+Today is Sara's birthday. She is eight years old. Her friends come to her house.
+There is a big chocolate cake. There are balloons: red, green and pink. Everyone sings "Happy Birthday!"
+Sara's grandmother gives her a doll. Her friend Nour gives her a book. Sara is very happy. She says "Thank you!"
+They eat cake, play games and dance.
+Q: How old is Sara? | six | *eight | ten
+Q: What kind of cake is it? | apple | *chocolate | lemon
+Q: What does Grandmother give her? | a book | a ball | *a doll
+Q: What does Nour give her? | *a book | a doll | a bag

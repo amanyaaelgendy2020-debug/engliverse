@@ -1,0 +1,527 @@
+## politics | Government & Politics | الحكومة والسياسة | 🏛️
+politics | السياسة | Interested in politics.
+political | سياسي | A political party.
+politician | سياسي (شخص) | An honest politician.
+democracy | ديمقراطية | Democracy and freedom.
+parliament | البرلمان | Members of parliament.
+constitution | الدستور | Change the constitution.
+policy | سياسة (خطة) | Government policy.
+legislation | تشريع | New legislation.
+authority | سلطة | Local authorities.
+regime | نظام حكم | A military regime.
+candidate (election) | مرشح | Presidential candidate.
+campaign (political) | حملة انتخابية | An election campaign.
+ballot | اقتراع / ورقة تصويت | A secret ballot.
+majority vote | أغلبية الأصوات | Win by majority vote.
+opposition | المعارضة | The opposition party.
+reform | إصلاح | Political reform.
+protest | احتجاج / يحتج | A peaceful protest.
+demonstration | مظاهرة | A street demonstration.
+citizen rights | حقوق المواطنين | Protect citizen rights.
+diplomat | دبلوماسي | A senior diplomat.
+diplomacy | دبلوماسية | Use diplomacy.
+treaty | معاهدة | A peace treaty.
+negotiation | مفاوضات | Peace negotiations.
+sanction | عقوبة (دولية) | Economic sanctions.
+ally | حليف | A close ally.
+sovereignty | السيادة | National sovereignty.
+independence (nation) | الاستقلال | Independence day.
+public sector | القطاع العام | Jobs in the public sector.
+private sector | القطاع الخاص | Growth in the private sector.
+bureaucracy | البيروقراطية | Too much bureaucracy.
+taxpayer | دافع الضرائب | Taxpayers' money.
+budget deficit | عجز الموازنة | A large budget deficit.
+civil servant | موظف حكومي | A civil servant.
+ministry | وزارة | The Ministry of Health.
+mayor | عمدة / محافظ | The city mayor.
+governor | محافظ | The governor of Cairo.
+term of office | فترة الولاية | A four-year term of office.
+elect | ينتخب | Elect a president.
+resign from office | يستقيل من منصبه | The minister resigned from office.
+policymaker | صانع السياسات | Policymakers must act.
+
+## economy2 | Economy (B2) | الاقتصاد (فوق المتوسط) | 💹
+recession | ركود | An economic recession.
+boom | ازدهار | An economic boom.
+GDP | الناتج المحلي الإجمالي | GDP grew by 3%.
+currency devaluation | تخفيض العملة | The currency devaluation.
+exchange market | سوق الصرف | The exchange market.
+stock market | البورصة | The stock market crashed.
+shares | أسهم | Buy shares.
+investor | مستثمر | Foreign investors.
+subsidy | دعم (حكومي) | Fuel subsidies.
+privatise | يخصخص | Privatise industry.
+interest rate | سعر الفائدة | Raise interest rates.
+consumer spending | الإنفاق الاستهلاكي | Consumer spending fell.
+purchasing power | القوة الشرائية | Low purchasing power.
+wage gap | فجوة الأجور | The gender wage gap.
+economic growth | النمو الاقتصادي | Strong economic growth.
+fiscal | مالي (حكومي) | Fiscal policy.
+monetary | نقدي | Monetary policy.
+trade deficit | العجز التجاري | A large trade deficit.
+tariff | تعريفة جمركية | Import tariffs.
+free trade | التجارة الحرة | A free trade agreement.
+monopoly | احتكار | A state monopoly.
+black market | السوق السوداء | Dollars on the black market.
+debt crisis | أزمة الديون | A national debt crisis.
+austerity | التقشف | Austerity measures.
+financial crisis | أزمة مالية | The 2008 financial crisis.
+asset | أصل (مالي) | Company assets.
+capital | رأس المال | Raise capital.
+dividend | أرباح الأسهم | Pay a dividend.
+economic sector | قطاع اقتصادي | The tourism sector.
+remittance | تحويلات مالية | Remittances from abroad.
+foreign investment | الاستثمار الأجنبي | Attract foreign investment.
+tax revenue | الإيرادات الضريبية | Increase tax revenue.
+cost-effective | فعال من حيث التكلفة | A cost-effective solution.
+affordable | في المتناول | Affordable housing.
+lucrative | مربح | A lucrative business.
+inflation rate | معدل التضخم | The inflation rate is 30%.
+poverty line | خط الفقر | Below the poverty line.
+income tax | ضريبة الدخل | Pay income tax.
+consumer goods | السلع الاستهلاكية | Cheap consumer goods.
+economic downturn | تراجع اقتصادي | During the economic downturn.
+
+## urban | Urban vs Rural Life | الحياة في المدينة والريف | 🏙️
+urban sprawl | الزحف العمراني | Urban sprawl destroys farmland.
+metropolis | حاضرة / مدينة كبرى | A huge metropolis.
+densely populated | مكتظ بالسكان | A densely populated area.
+sparsely populated | قليل السكان | Sparsely populated deserts.
+amenities | وسائل الراحة / المرافق | Local amenities.
+cost of housing | تكلفة السكن | The high cost of housing.
+rural exodus | الهجرة من الريف | The rural exodus to cities.
+agriculture | الزراعة | Egyptian agriculture.
+agricultural | زراعي | Agricultural land.
+livestock | الماشية | Raise livestock.
+crop | محصول | A good crop.
+harvest | حصاد | The wheat harvest.
+cultivate | يزرع | Cultivate the land.
+peasant | فلاح | Hard-working peasants.
+tranquil | هادئ / ساكن | A tranquil village.
+hectic | محموم | A hectic city life.
+fast-paced | سريع الإيقاع | A fast-paced life.
+anonymity | المجهولية | City anonymity.
+close-knit | مترابط | A close-knit village.
+isolation | العزلة | Rural isolation.
+commute (long) | تنقل طويل | A long commute.
+job opportunities | فرص العمل | More job opportunities.
+access to services | الوصول للخدمات | Better access to services.
+high-rise | برج سكني | High-rise buildings.
+shanty town | مدينة صفيح | A shanty town on the edge.
+gentrification | تحسين الأحياء (وارتفاع أسعارها) | Gentrification of old areas.
+regeneration | إعادة إحياء | Urban regeneration.
+pedestrianised | مخصص للمشاة | A pedestrianised street.
+nightlife | الحياة الليلية | Cairo's nightlife.
+crime-ridden | تعج بالجريمة | Crime-ridden areas.
+greenery | خضرة | Lots of greenery.
+fresh produce | منتجات طازجة | Fresh produce from farms.
+self-sufficient | مكتفٍ ذاتياً | A self-sufficient farm.
+irrigation canal | ترعة | An irrigation canal.
+countryside life | حياة الريف | Peaceful countryside life.
+quality of life | جودة الحياة | A better quality of life.
+overpopulated | مكتظ | An overpopulated city.
+air quality | جودة الهواء | Poor air quality.
+noise pollution | التلوث السمعي | Noise pollution in Cairo.
+urban planning | التخطيط العمراني | Good urban planning.
+
+## tourism | Tourism & its Impact | السياحة وتأثيرها | 🏖️
+tourism industry | صناعة السياحة | The tourism industry employs millions.
+mass tourism | السياحة الجماعية | Mass tourism damages sites.
+sustainable tourism | السياحة المستدامة | Promote sustainable tourism.
+cultural tourism | السياحة الثقافية | Cultural tourism in Luxor.
+medical tourism | السياحة العلاجية | Medical tourism is growing.
+foreign currency earnings | عائدات العملة الصعبة | Tourism brings foreign currency earnings.
+seasonal work | عمل موسمي | Seasonal work in resorts.
+preserve | يحافظ على | Preserve historic sites.
+restoration | ترميم | Restoration of temples.
+overcrowding | الاكتظاظ | Overcrowding at the pyramids.
+commercialisation | التسليع / الاستغلال التجاري | Commercialisation of culture.
+authentic | أصيل | An authentic experience.
+souvenir seller | بائع التذكارات | Pushy souvenir sellers.
+tour operator | شركة سياحة | A tour operator.
+travel agency | وكالة سفر | Book through a travel agency.
+all-inclusive | شامل كل شيء | An all-inclusive resort.
+boost the economy | ينعش الاقتصاد | Tourism boosts the economy.
+local community | المجتمع المحلي | Benefit the local community.
+erosion of culture | تآكل الثقافة | Erosion of local culture.
+infrastructure development | تطوير البنية التحتية | Tourism drives infrastructure development.
+coral reef | شعاب مرجانية | Protect the coral reefs.
+marine life | الحياة البحرية | Rich marine life.
+snorkelling | الغطس السطحي | Snorkelling in Dahab.
+safari | رحلة سفاري | A desert safari.
+hospitality industry | قطاع الضيافة | Jobs in the hospitality industry.
+peak season | موسم الذروة | Prices rise in peak season.
+off-season | خارج الموسم | Cheaper in the off-season.
+visitor numbers | أعداد الزوار | Record visitor numbers.
+cultural exchange | تبادل ثقافي | Tourism encourages cultural exchange.
+carrying capacity | القدرة الاستيعابية | The site's carrying capacity.
+
+## ethics | Science, Ethics & Society | العلم والأخلاق والمجتمع | 🧬
+genetic engineering | الهندسة الوراثية | The ethics of genetic engineering.
+cloning | الاستنساخ | Human cloning is banned.
+genetically modified | معدل وراثياً | Genetically modified crops.
+animal testing | التجارب على الحيوانات | Ban animal testing.
+organ donation | التبرع بالأعضاء | Support organ donation.
+euthanasia | القتل الرحيم | The euthanasia debate.
+stem cell | الخلايا الجذعية | Stem cell research.
+moral | أخلاقي | A moral question.
+morality | الأخلاق | Questions of morality.
+dilemma | معضلة | A moral dilemma.
+controversy | جدل | Much controversy.
+consent | موافقة | Informed consent.
+exploitation | استغلال | Exploitation of workers.
+ethical concerns | مخاوف أخلاقية | Raise ethical concerns.
+playing God | التدخل في الخلق | Is it playing God?
+regulate | ينظم | Regulate new technology.
+misuse | سوء استخدام | The misuse of data.
+safeguard | ضمانة / يحمي | Safeguard privacy.
+responsibility | مسؤولية | Social responsibility.
+accountable | مسؤول (يُحاسب) | Scientists must be accountable.
+consequence | عاقبة | Serious consequences.
+unforeseen | غير متوقع | Unforeseen problems.
+long-term effects | آثار طويلة المدى | Unknown long-term effects.
+benefit humanity | يفيد البشرية | Research that benefits humanity.
+justify the means | يبرر الوسيلة | Does the end justify the means?
+artificial | اصطناعي | Artificial organs.
+surveillance state | دولة المراقبة | Fear of a surveillance state.
+data protection | حماية البيانات | Data protection laws.
+human dignity | الكرامة الإنسانية | Respect human dignity.
+informed decision | قرار مستنير | Make an informed decision.
+
+## literature | Literature & Writing | الأدب والكتابة | 📖
+genre | نوع أدبي | A popular genre.
+fiction | خيال (أدب) | Science fiction.
+non-fiction | غير خيالي | Non-fiction books.
+biography | سيرة ذاتية (لشخص آخر) | A biography of Nasser.
+autobiography | سيرة ذاتية (يكتبها صاحبها) | His autobiography.
+narrator | الراوي | The narrator is a child.
+protagonist | البطل | The protagonist dies.
+villain | الشرير | A scary villain.
+setting | زمان ومكان القصة | The setting is Cairo.
+theme | موضوع رئيسي | The theme of love.
+climax | ذروة | The climax of the story.
+twist | مفاجأة (في الحبكة) | A surprising twist.
+chapter | فصل | Chapter one.
+sequel | جزء ثانٍ | The sequel was better.
+bestseller | الأكثر مبيعاً | A bestseller list.
+publisher | ناشر | A famous publisher.
+manuscript | مخطوطة | An old manuscript.
+draft | مسودة | The first draft.
+edit | يحرر | Edit your essay.
+metaphor | استعارة | A beautiful metaphor.
+simile | تشبيه | "As brave as a lion" is a simile.
+symbol | رمز | The rose is a symbol of love.
+tragedy | مأساة | A Shakespeare tragedy.
+satire | هجاء ساخر | Political satire.
+fable | حكاية رمزية | Aesop's fables.
+myth | أسطورة | Greek myths.
+legend | أسطورة / خرافة | A local legend.
+anthology | مختارات أدبية | A poetry anthology.
+page-turner | كتاب مشوق | A real page-turner.
+plot summary | ملخص الحبكة | Write a plot summary.
+
+## formal | Formal vs Informal Words | كلمات رسمية مقابل عادية | 🎩
+purchase | يشتري (رسمي = buy) | Purchase a ticket.
+obtain (formal get) | يحصل (رسمي = get) | Obtain permission.
+assist | يساعد (رسمي = help) | Assist customers.
+commence | يبدأ (رسمي = start) | The meeting will commence.
+terminate | ينهي (رسمي = end) | Terminate the contract.
+inquire | يستفسر (رسمي = ask) | Inquire about prices.
+reside | يقيم (رسمي = live) | Reside in Cairo.
+inform | يُعلم (رسمي = tell) | Inform the manager.
+request (formal) | يطلب (رسمي = ask for) | Request a refund.
+require (formal need) | يحتاج (رسمي = need) | Do you require help?
+sufficient | كافٍ (رسمي = enough) | Sufficient time.
+numerous | عديد (رسمي = many) | Numerous problems.
+approximately | تقريباً (رسمي = about) | Approximately 50 people.
+subsequently | لاحقاً (رسمي = later) | He subsequently left.
+prior to | قبل (رسمي = before) | Prior to the meeting.
+regarding | بخصوص (رسمي = about) | Regarding your email.
+apologise (formal sorry) | يعتذر | We apologise for the delay.
+receive | يستلم (رسمي = get) | Receive a letter.
+demonstrate (show) | يبرهن (رسمي = show) | Demonstrate your skills.
+attempt (try) | يحاول (رسمي = try) | Attempt the question.
+indicate (show) | يدل (رسمي = show) | Signs indicate danger.
+enquiry | استفسار | Thank you for your enquiry.
+accommodate | يستوعب / يسكّن | The hotel accommodates 200.
+facilitate | ييسّر | Facilitate learning.
+endeavour | يسعى / مسعى | We endeavour to help.
+convey | ينقل / يوصل | Convey a message.
+ascertain | يتأكد من | Ascertain the facts.
+in addition | بالإضافة (رسمي = also) | In addition, we offer...
+nevertheless | ومع ذلك (رسمي = but) | Nevertheless, we continued.
+consequently | وبالتالي (رسمي = so) | Consequently, prices rose.
+
+## idioms2 | Idioms (B2) | تعابير اصطلاحية (فوق المتوسط) | 💬
+a drop in the ocean | نقطة في بحر | Our donation is a drop in the ocean.
+add fuel to the fire | يصب الزيت على النار | Don't add fuel to the fire.
+at the drop of a hat | فوراً وبدون تردد | He'd help at the drop of a hat.
+beat around the bush | يلف ويدور | Stop beating around the bush.
+by the skin of your teeth | بأعجوبة | I passed by the skin of my teeth.
+cut corners | يختصر (على حساب الجودة) | Don't cut corners.
+go the extra mile | يبذل جهداً إضافياً | She always goes the extra mile.
+in the long run | على المدى البعيد | It pays off in the long run.
+keep your chin up | ارفع رأسك / لا تحزن | Keep your chin up!
+let sleeping dogs lie | لا تنبش في الماضي | Let sleeping dogs lie.
+miss the boat | يفوته القطار | Hurry or you'll miss the boat.
+on the ball | منتبه وسريع | She's really on the ball.
+out of the blue | فجأة ودون توقع | He called out of the blue.
+pull yourself together | تمالك نفسك | Pull yourself together!
+rule of thumb | قاعدة عامة | As a rule of thumb...
+the last straw | القشة التي قصمت ظهر البعير | That was the last straw.
+throw in the towel | يستسلم | Don't throw in the towel.
+up in the air | غير محسوم | Our plans are up in the air.
+word of mouth | بالتناقل الشفهي | We grew by word of mouth.
+a far cry from | بعيد كل البعد عن | It's a far cry from perfect.
+back to square one | العودة لنقطة الصفر | We're back to square one.
+cry over spilt milk | يبكي على اللبن المسكوب | No use crying over spilt milk.
+face the music | يواجه العواقب | Time to face the music.
+get the ball rolling | يبدأ الأمر | Let's get the ball rolling.
+hit the road | ينطلق | Time to hit the road.
+in a nutshell | باختصار | In a nutshell, it failed.
+jump on the bandwagon | يركب الموجة | Everyone jumped on the bandwagon.
+learn the ropes | يتعلم أساسيات العمل | It takes time to learn the ropes.
+make ends meet | يغطي احتياجاته بالكاد | They struggle to make ends meet.
+on thin ice | في موقف خطر | You're on thin ice.
+play it by ear | يتصرف حسب الموقف | Let's play it by ear.
+put all your eggs in one basket | يضع كل البيض في سلة واحدة | Don't put all your eggs in one basket.
+take it with a pinch of salt | لا تصدقه كلياً | Take his advice with a pinch of salt.
+the ball is in your court | القرار الآن بيدك | The ball is in your court.
+under the table | من تحت الترابيزة | Paid under the table.
+burn the midnight oil | يسهر للعمل | I burnt the midnight oil.
+a storm in a teacup | زوبعة في فنجان | It's a storm in a teacup.
+cross that bridge when you come to it | لكل حادث حديث | We'll cross that bridge when we come to it.
+every cloud has a silver lining | رب ضارة نافعة | Every cloud has a silver lining.
+actions speak louder than words | الأفعال أبلغ من الأقوال | Actions speak louder than words.
+
+## phrasal4 | Phrasal Verbs (4) | أفعال مركبة (4) | 🔗
+account for | يفسر / يشكّل | Women account for 50%.
+boil down to | يتلخص في | It boils down to money.
+bring forward | يقدّم موعداً | Bring the meeting forward.
+brush aside | يتجاهل | He brushed aside my concerns.
+call for | يتطلب / يطالب | This calls for action.
+catch on | يصبح رائجاً / يفهم | The idea caught on.
+come up | يطرأ | Something came up.
+crack down on | يشن حملة على | Crack down on crime.
+die out | ينقرض / يتلاشى | The tradition died out.
+draw up | يصيغ (وثيقة) | Draw up a contract.
+drop by | يمر لزيارة قصيرة | Drop by anytime.
+fall through | يفشل (خطة) | The deal fell through.
+fill out | يملأ (استمارة) | Fill out the form.
+get by | يتدبر أموره | I get by with little money.
+go along with | يوافق على | I'll go along with it.
+hold back | يكبح / يتردد | Don't hold back.
+iron out | يحل (مشاكل صغيرة) | Iron out the problems.
+kick off | يبدأ | The match kicks off at 8.
+live up to | يرقى إلى (التوقعات) | It didn't live up to expectations.
+mess up | يفسد | I messed up the exam.
+narrow down | يضيّق (الخيارات) | Narrow down the options.
+opt out | ينسحب / يختار عدم المشاركة | Opt out of the scheme.
+pass up | يضيّع (فرصة) | Don't pass up this chance.
+phase out | يلغي تدريجياً | Phase out plastic bags.
+pull off | ينجح في (أمر صعب) | He pulled it off.
+run over | يدهس | The car ran over a cat.
+settle down | يستقر | Settle down and marry.
+sign up | يسجل / يشترك | Sign up for the course.
+step down | يتنحى | The CEO stepped down.
+take on | يتولى / يوظف | Take on more work.
+talk into | يقنع بـ | He talked me into it.
+tie in with | يرتبط بـ | It ties in with my research.
+touch on | يتطرق إلى | He touched on the topic.
+weigh up | يوازن | Weigh up the options.
+wind down | يسترخي / ينهي تدريجياً | Wind down after work.
+wipe out | يمحو / يقضي على | The disease wiped out the village.
+zoom in | يقرّب | Zoom in on the picture.
+fend off | يصد | Fend off an attack.
+gloss over | يتجاهل / يمر سريعاً على | He glossed over the problems.
+stem from | ينبع من | The problem stems from poverty.
+
+## wordform | Word Formation | تكوين الكلمات | 🔤
+unbelievable | لا يُصدق | An unbelievable story.
+impossible | مستحيل | Nothing is impossible.
+irresponsible | غير مسؤول | Irresponsible behaviour.
+illegal (il-) | غير قانوني | Illegal parking.
+dishonest | غير أمين | A dishonest seller.
+misunderstand (mis-) | يسيء الفهم | I misunderstood you.
+overestimate | يبالغ في التقدير | Don't overestimate him.
+underestimate | يستهين بـ | Never underestimate her.
+rewrite | يعيد الكتابة | Rewrite the essay.
+predetermined | محدد مسبقاً | A predetermined plan.
+international (inter-) | دولي | International law.
+multinational (multi-) | متعدد الجنسيات | A multinational firm.
+anti-social | معادٍ للمجتمع | Anti-social behaviour.
+co-worker | زميل عمل | My co-worker.
+ex-president | الرئيس السابق | The ex-president spoke.
+self-employed (self-) | يعمل لحسابه | She's self-employed.
+happiness (-ness) | السعادة | The secret of happiness.
+development (-ment) | التنمية | Economic development.
+education (-tion) | التعليم | Free education.
+ability (-ity) | قدرة | The ability to learn.
+leadership (-ship) | القيادة | Strong leadership.
+childhood (-hood) | الطفولة | A happy childhood.
+freedom (-dom) | الحرية | Freedom of speech.
+employee (-ee) | موظف | A new employee.
+employer (-er) | صاحب العمل | A good employer.
+careful (-ful) | حريص | Be careful.
+careless (-less) | مهمل | A careless mistake.
+comfortable (-able) | مريح | A comfortable chair.
+dangerous (-ous) | خطير | A dangerous road.
+creative (-ive) | مبدع | A creative mind.
+economic (-ic) | اقتصادي | Economic problems.
+natural (-al) | طبيعي | Natural resources.
+childish (-ish) | طفولي | Childish behaviour.
+modernise (-ise) | يحدّث | Modernise the system.
+simplify (-ify) | يبسّط | Simplify the rules.
+widen (-en) | يوسّع | Widen the road.
+beautifully (-ly) | بشكل جميل | She sings beautifully.
+homeward (-ward) | نحو البيت | Homeward journey.
+weekly (-ly adj) | أسبوعي | A weekly meeting.
+enable (en-) | يُمكّن | Enable users to log in.
+
+## abstract | Abstract Nouns | أسماء معنوية | 💭
+awareness | الوعي | Raise awareness.
+behaviour pattern | نمط السلوك | A strange behaviour pattern.
+capacity | سعة / قدرة | Full capacity.
+circumstance | ظرف | Under these circumstances.
+commitment | التزام | A long-term commitment.
+concept | مفهوم | A new concept.
+confidence | ثقة | Lack of confidence.
+courage | شجاعة | It takes courage.
+curiosity | فضول | Out of curiosity.
+dedication | تفانٍ | Dedication to work.
+dignity | كرامة | Live with dignity.
+diversity (variety) | تنوع | Value diversity.
+efficiency | كفاءة | Energy efficiency.
+existence | وجود | The existence of God.
+failure | فشل | Learn from failure.
+fortune | ثروة / حظ | Make a fortune.
+generosity | كرم | Thank you for your generosity.
+gratitude | امتنان | Show gratitude.
+honour | شرف | It's an honour.
+identity | هوية | National identity.
+ignorance | جهل | Ignorance is dangerous.
+integrity | النزاهة | A man of integrity.
+justice (fairness) | الإنصاف | Fight for justice.
+loyalty | الولاء | Loyalty to friends.
+patience | الصبر | Patience is a virtue.
+poverty (state) | الفقر | Live in poverty.
+prejudice | تحيّز / تعصب | Racial prejudice.
+pride | فخر / كبرياء | National pride.
+prosperity | الرخاء | Peace and prosperity.
+reliability | الموثوقية | Reliability is key.
+reputation | سمعة | A good reputation.
+security (safety) | الأمن | Food security.
+significance | أهمية / دلالة | Historical significance.
+strength | قوة | Inner strength.
+success | نجاح | The key to success.
+sympathy | تعاطف | Deep sympathy.
+tendency | ميل / نزعة | A tendency to exaggerate.
+tolerance | التسامح | Religious tolerance.
+wisdom | الحكمة | Words of wisdom.
+youthfulness | الشباب / الحيوية | The youthfulness of her face.
+
+## negotiation | Persuasion & Negotiation | الإقناع والتفاوض | 🤝
+compromise | حل وسط / يتنازل | Reach a compromise.
+concession | تنازل | Make concessions.
+counter-offer | عرض مضاد | Make a counter-offer.
+bargaining power | القدرة التفاوضية | Strong bargaining power.
+win-win | مكسب للطرفين | A win-win situation.
+deadlock | طريق مسدود | The talks reached deadlock.
+mediate | يتوسط | Mediate between them.
+mediator | وسيط | A neutral mediator.
+proposal | اقتراح / عرض | A business proposal.
+terms | شروط | The terms of the deal.
+agreement | اتفاق | Sign an agreement.
+breakthrough (talks) | انفراجة | A breakthrough in the talks.
+common ground | أرضية مشتركة | Find common ground.
+stance (position) | موقف | A tough stance.
+flexible approach | نهج مرن | Take a flexible approach.
+leverage | نفوذ / يستغل | Use your leverage.
+ultimatum | إنذار نهائي | Give an ultimatum.
+reach an agreement | يتوصل لاتفاق | They reached an agreement.
+back down | يتراجع | He refused to back down.
+meet halfway | يلتقي في منتصف الطريق | Let's meet halfway.
+persuasion | إقناع | The art of persuasion.
+convincing | مقنع | A convincing argument.
+appeal to | يستميل / يناشد | Appeal to emotions.
+emphasise | يؤكد | Emphasise the benefits.
+counter-argument | حجة مضادة | Consider the counter-argument.
+rebut | يفنّد | Rebut his claims.
+concede | يعترف / يُقر | I concede that you're right.
+reconcile | يوفّق / يصالح | Reconcile differences.
+stalemate | جمود | A political stalemate.
+bottom line | الخلاصة / الحد الأدنى | What's your bottom line?
+
+## energy | Energy & Resources | الطاقة والموارد | ⚡
+power station | محطة كهرباء | A coal power station.
+power cut | انقطاع الكهرباء | Another power cut!
+grid | الشبكة (الكهربائية) | The national grid.
+consumption | استهلاك | Energy consumption.
+consume | يستهلك | Cars consume fuel.
+generate | يولّد | Generate electricity.
+hydroelectric | كهرومائي | Hydroelectric power.
+nuclear power | الطاقة النووية | Nuclear power plants.
+natural gas | الغاز الطبيعي | Egypt exports natural gas.
+crude oil | النفط الخام | The price of crude oil.
+pipeline | خط أنابيب | A gas pipeline.
+reserves | احتياطيات | Oil reserves.
+deplete | يستنزف | Deplete resources.
+finite | محدود | Finite resources.
+abundant | وفير | Abundant sunshine.
+scarce | نادر | Scarce water.
+energy-efficient | موفر للطاقة | Energy-efficient bulbs.
+insulation | عزل | Home insulation.
+carbon neutral | محايد كربونياً | A carbon-neutral city.
+battery storage | تخزين البطاريات | Battery storage technology.
+electric grid failure | انهيار الشبكة | An electric grid failure.
+blackout | انقطاع شامل | A city-wide blackout.
+mining | التعدين | Gold mining.
+extraction | استخراج | Oil extraction.
+refinery | معمل تكرير | An oil refinery.
+energy security | أمن الطاقة | National energy security.
+alternative energy | الطاقة البديلة | Invest in alternative energy.
+geothermal | حراري أرضي | Geothermal energy.
+biofuel | وقود حيوي | Biofuel from plants.
+energy crisis | أزمة طاقة | A global energy crisis.
+renewables | الطاقات المتجددة | Renewables are cheaper now.
+utility company | شركة مرافق | The utility company.
+meter | عداد | Read the meter.
+kilowatt | كيلووات | 100 kilowatts.
+power consumption | استهلاك الكهرباء | Reduce power consumption.
+off-grid | خارج الشبكة | An off-grid house.
+fuel price | سعر الوقود | Fuel prices rose.
+petrol | بنزين | The price of petrol.
+diesel | سولار / ديزل | A diesel engine.
+
+## discourse | Discussion Phrases | عبارات النقاش | 🎙️
+that's a fair point | هذه نقطة منطقية | That's a fair point, but...
+I see what you mean | أفهم ما تقصده | I see what you mean.
+I take your point | أتفهم وجهة نظرك | I take your point, however...
+not necessarily | ليس بالضرورة | Not necessarily.
+it depends | يعتمد على | It depends on the price.
+I couldn't agree more | أتفق تماماً | I couldn't agree more.
+I'm not so sure | لست متأكداً تماماً | I'm not so sure about that.
+let me put it another way | دعني أقولها بطريقة أخرى | Let me put it another way.
+what I mean is | ما أقصده هو | What I mean is this.
+to put it simply | ببساطة | To put it simply, it's too expensive.
+the thing is | المسألة هي | The thing is, I'm busy.
+having said that | ومع ذلك | Having said that, it's fun.
+by the way | بالمناسبة | By the way, I saw Ali.
+speaking of | بالحديث عن | Speaking of food, I'm hungry.
+as I was saying | كما كنت أقول | As I was saying...
+to sum up | باختصار / للتلخيص | To sum up, we need more time.
+going back to | بالعودة إلى | Going back to your question.
+in other words | بعبارة أخرى | In other words, no.
+correct me if I'm wrong | صححني إن كنت مخطئاً | Correct me if I'm wrong.
+fair enough | معك حق / مقبول | Fair enough.
+that's beside the point | هذا خارج الموضوع | That's beside the point.
+the point is | الفكرة هي | The point is, we're late.
+on balance | بعد الموازنة | On balance, I agree.
+all things considered | مع أخذ كل شيء بعين الاعتبار | All things considered, it's good.
+to some extent | إلى حد ما | I agree to some extent.
+up to a point | إلى حد معين | True up to a point.
+absolutely | بالتأكيد | Absolutely!
+exactly | بالضبط | Exactly!
+no way | مستحيل / لا يمكن | No way!
+if you ask me | لو سألتني | If you ask me, it's a mistake.
+it goes without saying | غني عن القول | It goes without saying that safety comes first.

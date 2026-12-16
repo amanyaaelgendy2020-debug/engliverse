@@ -1,0 +1,2531 @@
+{
+"groups": [
+{
+"id": "add",
+"name": "Addition",
+"ar": "الإضافة",
+"icon": "➕",
+"desc": "تُستخدم لإضافة فكرة أو معلومة جديدة لنفس الاتجاه.",
+"items": [
+{
+"w": "and",
+"ar": "و",
+"use": "تربط كلمتين أو جملتين داخل نفس الجملة",
+"ex": "I like tea and coffee.",
+"reg": "n"
+},
+{
+"w": "also",
+"ar": "أيضاً",
+"use": "تأتي قبل الفعل الأساسي أو بعد verb to be",
+"ex": "She also speaks French.",
+"reg": "n"
+},
+{
+"w": "too",
+"ar": "أيضاً",
+"use": "تأتي في آخر الجملة (في الإثبات)",
+"ex": "I like football too.",
+"reg": "i"
+},
+{
+"w": "as well",
+"ar": "كذلك",
+"use": "آخر الجملة — أقل رسمية",
+"ex": "He plays the piano as well.",
+"reg": "i"
+},
+{
+"w": "either",
+"ar": "أيضاً (نفي)",
+"use": "آخر جملة منفية",
+"ex": "I don't like it either.",
+"reg": "n"
+},
+{
+"w": "as well as",
+"ar": "بالإضافة إلى",
+"use": "يتبعها اسم أو فعل + ing",
+"ex": "She speaks Arabic as well as English.",
+"reg": "n"
+},
+{
+"w": "in addition",
+"ar": "بالإضافة إلى ذلك",
+"use": "أول الجملة + فاصلة",
+"ex": "In addition, the hotel has a pool.",
+"reg": "f"
+},
+{
+"w": "in addition to",
+"ar": "بالإضافة إلى",
+"use": "يتبعها اسم أو V-ing",
+"ex": "In addition to studying, he works.",
+"reg": "f"
+},
+{
+"w": "furthermore",
+"ar": "علاوة على ذلك",
+"use": "أول الجملة + فاصلة — رسمية",
+"ex": "Furthermore, the plan is cheap.",
+"reg": "f"
+},
+{
+"w": "moreover",
+"ar": "فضلاً عن ذلك",
+"use": "أول الجملة + فاصلة — لإضافة حجة أقوى",
+"ex": "Moreover, it saves time.",
+"reg": "f"
+},
+{
+"w": "besides",
+"ar": "إلى جانب ذلك",
+"use": "أول الجملة (حجة إضافية) أو + اسم",
+"ex": "Besides, it's too late now.",
+"reg": "i"
+},
+{
+"w": "what is more",
+"ar": "والأهم من ذلك",
+"use": "لإضافة نقطة أقوى",
+"ex": "What is more, it's free.",
+"reg": "n"
+},
+{
+"w": "not only ... but also",
+"ar": "ليس فقط ... بل أيضاً",
+"use": "لو بدأت بها الجملة: قلب (Not only did he...)",
+"ex": "She is not only clever but also kind.",
+"reg": "n"
+},
+{
+"w": "both ... and",
+"ar": "كلٌ من ... و",
+"use": "لربط شيئين",
+"ex": "Both Ali and Omar passed.",
+"reg": "n"
+},
+{
+"w": "additionally",
+"ar": "بالإضافة",
+"use": "أول الجملة — رسمية",
+"ex": "Additionally, we offer free delivery.",
+"reg": "f"
+},
+{
+"w": "likewise",
+"ar": "وبالمثل",
+"use": "لإضافة فكرة مشابهة",
+"ex": "Likewise, the second test was easy.",
+"reg": "f"
+}
+]
+},
+{
+"id": "contrast",
+"name": "Contrast",
+"ar": "التضاد والمقارنة",
+"icon": "↔️",
+"desc": "تُستخدم لعرض فكرة عكس الفكرة السابقة.",
+"items": [
+{
+"w": "but",
+"ar": "لكن",
+"use": "وسط الجملة تربط جملتين",
+"ex": "It's cheap but good.",
+"reg": "n"
+},
+{
+"w": "however",
+"ar": "ومع ذلك / لكن",
+"use": "أول جملة جديدة + فاصلة، أو بين فاصلتين",
+"ex": "It's cheap. However, it's slow.",
+"reg": "n"
+},
+{
+"w": "although",
+"ar": "على الرغم من أن",
+"use": "يتبعها جملة كاملة (فاعل + فعل)",
+"ex": "Although it rained, we went out.",
+"reg": "n"
+},
+{
+"w": "even though",
+"ar": "حتى ولو / رغم أن",
+"use": "أقوى من although + جملة كاملة",
+"ex": "Even though he was ill, he came.",
+"reg": "n"
+},
+{
+"w": "though",
+"ar": "رغم أن / مع ذلك",
+"use": "مثل although، أو آخر الجملة في الكلام",
+"ex": "It was hard. I enjoyed it, though.",
+"reg": "i"
+},
+{
+"w": "despite",
+"ar": "بالرغم من",
+"use": "يتبعها اسم أو V-ing (بدون of!)",
+"ex": "Despite the rain, we went out.",
+"reg": "n"
+},
+{
+"w": "in spite of",
+"ar": "على الرغم من",
+"use": "نفس despite لكن معها of",
+"ex": "In spite of being tired, she worked.",
+"reg": "n"
+},
+{
+"w": "whereas",
+"ar": "في حين أن",
+"use": "لمقارنة حقيقتين متعاكستين",
+"ex": "I like tea, whereas my sister likes coffee.",
+"reg": "f"
+},
+{
+"w": "while",
+"ar": "بينما",
+"use": "لمقارنة شيئين (أو زمن متزامن)",
+"ex": "While Ali is tall, his brother is short.",
+"reg": "n"
+},
+{
+"w": "on the other hand",
+"ar": "من ناحية أخرى",
+"use": "لعرض الجانب الآخر — غالباً بعد on the one hand",
+"ex": "On the other hand, it is expensive.",
+"reg": "n"
+},
+{
+"w": "on the contrary",
+"ar": "على العكس تماماً",
+"use": "لنفي ما قبلها وقول العكس",
+"ex": "It isn't boring. On the contrary, it's exciting.",
+"reg": "n"
+},
+{
+"w": "nevertheless",
+"ar": "ومع ذلك",
+"use": "أول الجملة — رسمية",
+"ex": "Nevertheless, we continued.",
+"reg": "f"
+},
+{
+"w": "nonetheless",
+"ar": "رغم ذلك",
+"use": "مثل nevertheless",
+"ex": "The task was hard; nonetheless, we finished.",
+"reg": "f"
+},
+{
+"w": "yet",
+"ar": "ومع ذلك / لكن",
+"use": "مثل but لكن فيها مفاجأة",
+"ex": "He's rich, yet he's unhappy.",
+"reg": "n"
+},
+{
+"w": "still",
+"ar": "رغم ذلك",
+"use": "أول الجملة في الكلام",
+"ex": "Still, I think you should try.",
+"reg": "i"
+},
+{
+"w": "in contrast",
+"ar": "على النقيض",
+"use": "لمقارنة واضحة بين شيئين",
+"ex": "In contrast, sales in the south fell.",
+"reg": "f"
+},
+{
+"w": "conversely",
+"ar": "بالعكس",
+"use": "رسمية جداً",
+"ex": "Conversely, prices fell.",
+"reg": "f"
+},
+{
+"w": "unlike",
+"ar": "على عكس",
+"use": "يتبعها اسم",
+"ex": "Unlike his brother, Omar is quiet.",
+"reg": "n"
+},
+{
+"w": "instead",
+"ar": "بدلاً من ذلك",
+"use": "آخر الجملة أو أولها",
+"ex": "We didn't go out. We stayed home instead.",
+"reg": "n"
+},
+{
+"w": "instead of",
+"ar": "بدلاً من",
+"use": "يتبعها اسم أو V-ing",
+"ex": "Instead of driving, walk.",
+"reg": "n"
+},
+{
+"w": "rather than",
+"ar": "بدلاً من",
+"use": "لتفضيل شيء على شيء",
+"ex": "I prefer to walk rather than drive.",
+"reg": "n"
+}
+]
+},
+{
+"id": "concession",
+"name": "Concession",
+"ar": "الاعتراف / التنازل",
+"icon": "🤝",
+"desc": "للاعتراف بنقطة صحيحة قبل عرض رأيك.",
+"items": [
+{
+"w": "admittedly",
+"ar": "لا ننكر أن",
+"use": "أول الجملة",
+"ex": "Admittedly, it's expensive, but it's worth it.",
+"reg": "f"
+},
+{
+"w": "granted",
+"ar": "مسلّم بأن",
+"use": "أول الجملة",
+"ex": "Granted, he made a mistake, but he apologised.",
+"reg": "n"
+},
+{
+"w": "even so",
+"ar": "ومع ذلك",
+"use": "بعد الاعتراف بالنقطة",
+"ex": "It's risky. Even so, we should try.",
+"reg": "n"
+},
+{
+"w": "all the same",
+"ar": "رغم كل شيء",
+"use": "آخر الجملة أو أولها",
+"ex": "Thanks all the same.",
+"reg": "i"
+},
+{
+"w": "that said",
+"ar": "ومع ذلك",
+"use": "بعد قول نقطة",
+"ex": "That said, I enjoyed it.",
+"reg": "n"
+},
+{
+"w": "having said that",
+"ar": "بعد ما قلت ذلك / ومع ذلك",
+"use": "بعد قول نقطة",
+"ex": "Having said that, it isn't perfect.",
+"reg": "n"
+},
+{
+"w": "it is true that ... but",
+"ar": "صحيح أن ... لكن",
+"use": "تركيب للجدال في المقالات",
+"ex": "It is true that cars are useful, but they pollute.",
+"reg": "f"
+},
+{
+"w": "while it is true that",
+"ar": "في حين أنه صحيح أن",
+"use": "أول الجملة في المقال",
+"ex": "While it is true that exams are stressful, they are necessary.",
+"reg": "f"
+},
+{
+"w": "regardless of",
+"ar": "بغض النظر عن",
+"use": "يتبعها اسم",
+"ex": "Regardless of the cost, we will do it.",
+"reg": "n"
+},
+{
+"w": "no matter how/what",
+"ar": "مهما",
+"use": "يتبعها جملة",
+"ex": "No matter how hard it is, keep going.",
+"reg": "n"
+}
+]
+},
+{
+"id": "cause",
+"name": "Cause / Reason",
+"ar": "السبب",
+"icon": "❓",
+"desc": "لتوضيح سبب حدوث الشيء.",
+"items": [
+{
+"w": "because",
+"ar": "لأن",
+"use": "يتبعها جملة كاملة",
+"ex": "I stayed home because I was ill.",
+"reg": "n"
+},
+{
+"w": "because of",
+"ar": "بسبب",
+"use": "يتبعها اسم",
+"ex": "I stayed home because of the rain.",
+"reg": "n"
+},
+{
+"w": "as",
+"ar": "بما أن / لأن",
+"use": "غالباً أول الجملة — السبب معروف",
+"ex": "As it was late, we took a taxi.",
+"reg": "n"
+},
+{
+"w": "since",
+"ar": "بما أن",
+"use": "مثل as",
+"ex": "Since you are here, help me.",
+"reg": "n"
+},
+{
+"w": "due to",
+"ar": "بسبب / نتيجة لـ",
+"use": "يتبعها اسم — أرسمية، وتأتي بعد be",
+"ex": "The delay was due to fog.",
+"reg": "f"
+},
+{
+"w": "owing to",
+"ar": "بسبب",
+"use": "يتبعها اسم — رسمية",
+"ex": "Owing to bad weather, the match was cancelled.",
+"reg": "f"
+},
+{
+"w": "on account of",
+"ar": "بسبب",
+"use": "يتبعها اسم — رسمية",
+"ex": "He retired on account of ill health.",
+"reg": "f"
+},
+{
+"w": "thanks to",
+"ar": "بفضل",
+"use": "سبب إيجابي غالباً + اسم",
+"ex": "Thanks to your help, we finished.",
+"reg": "n"
+},
+{
+"w": "for",
+"ar": "لأن (أدبية)",
+"use": "وسط الجملة بعد فاصلة — قديمة/أدبية",
+"ex": "He was tired, for he had worked all night.",
+"reg": "f"
+},
+{
+"w": "in view of",
+"ar": "في ضوء / نظراً لـ",
+"use": "يتبعها اسم",
+"ex": "In view of the facts, we agree.",
+"reg": "f"
+},
+{
+"w": "seeing that",
+"ar": "بما أن",
+"use": "كلامية",
+"ex": "Seeing that you're busy, I'll go.",
+"reg": "i"
+},
+{
+"w": "the reason why",
+"ar": "السبب في",
+"use": "The reason why ... is that",
+"ex": "The reason why I left is that I was bored.",
+"reg": "n"
+}
+]
+},
+{
+"id": "result",
+"name": "Result / Consequence",
+"ar": "النتيجة",
+"icon": "➡️",
+"desc": "لتوضيح النتيجة التي حدثت بسبب ما قبلها.",
+"items": [
+{
+"w": "so",
+"ar": "لذلك / فـ",
+"use": "وسط الجملة بعد فاصلة",
+"ex": "It was raining, so we stayed in.",
+"reg": "n"
+},
+{
+"w": "therefore",
+"ar": "لذلك / وبالتالي",
+"use": "أول الجملة + فاصلة أو وسطها — رسمية",
+"ex": "He was ill. Therefore, he missed the exam.",
+"reg": "f"
+},
+{
+"w": "consequently",
+"ar": "ونتيجة لذلك",
+"use": "أول الجملة — رسمية",
+"ex": "Consequently, prices rose.",
+"reg": "f"
+},
+{
+"w": "as a result",
+"ar": "كنتيجة",
+"use": "أول الجملة + فاصلة",
+"ex": "As a result, many people lost their jobs.",
+"reg": "n"
+},
+{
+"w": "as a result of",
+"ar": "نتيجة لـ",
+"use": "يتبعها اسم",
+"ex": "As a result of the storm, trees fell.",
+"reg": "n"
+},
+{
+"w": "thus",
+"ar": "وهكذا / بالتالي",
+"use": "رسمية جداً",
+"ex": "Thus, we conclude that...",
+"reg": "f"
+},
+{
+"w": "hence",
+"ar": "ومن هنا",
+"use": "رسمية جداً، أحياناً بدون فعل",
+"ex": "He is from Paris, hence his accent.",
+"reg": "f"
+},
+{
+"w": "accordingly",
+"ar": "وفقاً لذلك",
+"use": "رسمية",
+"ex": "The rules changed; accordingly, we adapted.",
+"reg": "f"
+},
+{
+"w": "so ... that",
+"ar": "جداً لدرجة أن",
+"use": "so + صفة/ظرف + that",
+"ex": "It was so hot that we swam.",
+"reg": "n"
+},
+{
+"w": "such ... that",
+"ar": "لدرجة أن",
+"use": "such + (a) + صفة + اسم + that",
+"ex": "It was such a hot day that we swam.",
+"reg": "n"
+},
+{
+"w": "that is why",
+"ar": "لهذا السبب",
+"use": "أول الجملة",
+"ex": "That is why I'm late.",
+"reg": "n"
+},
+{
+"w": "for this reason",
+"ar": "لهذا السبب",
+"use": "أول الجملة",
+"ex": "For this reason, we must act now.",
+"reg": "f"
+}
+]
+},
+{
+"id": "purpose",
+"name": "Purpose",
+"ar": "الغرض / الهدف",
+"icon": "🎯",
+"desc": "لتوضيح الهدف من الفعل.",
+"items": [
+{
+"w": "to",
+"ar": "لكي",
+"use": "to + فعل مصدر",
+"ex": "I went to the shop to buy bread.",
+"reg": "n"
+},
+{
+"w": "in order to",
+"ar": "من أجل أن",
+"use": "in order to + مصدر — أرسمية",
+"ex": "He studies hard in order to pass.",
+"reg": "f"
+},
+{
+"w": "so as to",
+"ar": "لكي",
+"use": "so as to + مصدر",
+"ex": "Leave early so as to avoid traffic.",
+"reg": "f"
+},
+{
+"w": "in order not to / so as not to",
+"ar": "لكي لا",
+"use": "نفي الغرض",
+"ex": "Speak quietly so as not to wake her.",
+"reg": "f"
+},
+{
+"w": "so that",
+"ar": "لكي / حتى",
+"use": "يتبعها جملة غالباً بها can/could/will/would",
+"ex": "I saved money so that I could travel.",
+"reg": "n"
+},
+{
+"w": "in order that",
+"ar": "لكي",
+"use": "مثل so that — رسمية",
+"ex": "We left early in order that we might arrive on time.",
+"reg": "f"
+},
+{
+"w": "for",
+"ar": "لـ / من أجل",
+"use": "for + اسم (وليس فعل!)",
+"ex": "I went to the shop for some bread.",
+"reg": "n"
+},
+{
+"w": "in case",
+"ar": "تحسباً لـ / احتياطاً",
+"use": "يتبعها جملة مضارع — احتياط وليس شرط",
+"ex": "Take an umbrella in case it rains.",
+"reg": "n"
+},
+{
+"w": "for fear that / lest",
+"ar": "خشية أن",
+"use": "رسمية/أدبية",
+"ex": "He whispered lest she hear him.",
+"reg": "f"
+},
+{
+"w": "with a view to",
+"ar": "بهدف",
+"use": "يتبعها V-ing — رسمية",
+"ex": "He bought land with a view to building a house.",
+"reg": "f"
+}
+]
+},
+{
+"id": "example",
+"name": "Giving Examples",
+"ar": "إعطاء أمثلة",
+"icon": "💡",
+"desc": "لتقديم مثال يوضح الفكرة.",
+"items": [
+{
+"w": "for example",
+"ar": "على سبيل المثال",
+"use": "أول أو وسط الجملة بين فواصل",
+"ex": "Some fruits, for example oranges, are rich in vitamin C.",
+"reg": "n"
+},
+{
+"w": "for instance",
+"ar": "على سبيل المثال",
+"use": "مثل for example",
+"ex": "For instance, Japan has an ageing population.",
+"reg": "n"
+},
+{
+"w": "such as",
+"ar": "مثل",
+"use": "يتبعها اسم (أمثلة داخل الجملة)",
+"ex": "Sports such as tennis are popular.",
+"reg": "n"
+},
+{
+"w": "like",
+"ar": "مثل",
+"use": "كلامية — مثل such as",
+"ex": "I love fruits like mango.",
+"reg": "i"
+},
+{
+"w": "e.g.",
+"ar": "مثلاً",
+"use": "اختصار مكتوب",
+"ex": "Citrus fruits (e.g. lemons).",
+"reg": "f"
+},
+{
+"w": "namely",
+"ar": "وهي / أي",
+"use": "لتحديد الأشياء بالضبط",
+"ex": "Two students, namely Ali and Sara, won.",
+"reg": "f"
+},
+{
+"w": "to illustrate",
+"ar": "للتوضيح",
+"use": "أول الجملة",
+"ex": "To illustrate, consider this case.",
+"reg": "f"
+},
+{
+"w": "a case in point",
+"ar": "خير مثال",
+"use": "Japan is a case in point.",
+"ex": "Japan is a case in point.",
+"reg": "f"
+},
+{
+"w": "particularly / in particular",
+"ar": "خصوصاً / بالأخص",
+"use": "للتركيز على مثال",
+"ex": "I love sport, in particular football.",
+"reg": "n"
+},
+{
+"w": "especially",
+"ar": "خاصةً",
+"use": "قبل الكلمة المقصودة",
+"ex": "I like fruit, especially mango.",
+"reg": "n"
+},
+{
+"w": "including",
+"ar": "بما في ذلك",
+"use": "يتبعها اسم",
+"ex": "Ten people, including two children, were hurt.",
+"reg": "n"
+}
+]
+},
+{
+"id": "sequence",
+"name": "Sequence / Order",
+"ar": "الترتيب والتسلسل",
+"icon": "🔢",
+"desc": "لترتيب الأفكار أو الخطوات.",
+"items": [
+{
+"w": "first / firstly",
+"ar": "أولاً",
+"use": "أول الجملة",
+"ex": "First, wash your hands.",
+"reg": "n"
+},
+{
+"w": "first of all",
+"ar": "أولاً وقبل كل شيء",
+"use": "أول نقطة",
+"ex": "First of all, thank you for coming.",
+"reg": "n"
+},
+{
+"w": "to begin with",
+"ar": "في البداية / بادئ ذي بدء",
+"use": "أول نقطة",
+"ex": "To begin with, it is too expensive.",
+"reg": "n"
+},
+{
+"w": "second / secondly",
+"ar": "ثانياً",
+"use": "النقطة الثانية",
+"ex": "Secondly, it is too far.",
+"reg": "n"
+},
+{
+"w": "third / thirdly",
+"ar": "ثالثاً",
+"use": "النقطة الثالثة",
+"ex": "Thirdly, it is dangerous.",
+"reg": "n"
+},
+{
+"w": "next",
+"ar": "بعد ذلك / التالي",
+"use": "في الخطوات",
+"ex": "Next, add the eggs.",
+"reg": "n"
+},
+{
+"w": "then",
+"ar": "ثم",
+"use": "في الخطوات والقصص",
+"ex": "Then, mix well.",
+"reg": "n"
+},
+{
+"w": "after that",
+"ar": "بعد ذلك",
+"use": "أول الجملة",
+"ex": "After that, we went home.",
+"reg": "n"
+},
+{
+"w": "finally",
+"ar": "أخيراً",
+"use": "آخر خطوة أو آخر نقطة",
+"ex": "Finally, serve hot.",
+"reg": "n"
+},
+{
+"w": "lastly",
+"ar": "أخيراً",
+"use": "آخر نقطة في قائمة",
+"ex": "Lastly, I would like to thank my parents.",
+"reg": "n"
+},
+{
+"w": "last but not least",
+"ar": "وأخيراً وليس آخراً",
+"use": "آخر نقطة مهمة",
+"ex": "Last but not least, thanks to my team.",
+"reg": "n"
+},
+{
+"w": "in the first place",
+"ar": "في المقام الأول",
+"use": "أول حجة",
+"ex": "In the first place, we can't afford it.",
+"reg": "n"
+},
+{
+"w": "subsequently",
+"ar": "لاحقاً / فيما بعد",
+"use": "رسمية",
+"ex": "He was subsequently promoted.",
+"reg": "f"
+},
+{
+"w": "previously",
+"ar": "سابقاً",
+"use": "للإشارة لما قبل",
+"ex": "Previously, he worked in a bank.",
+"reg": "n"
+}
+]
+},
+{
+"id": "time",
+"name": "Time",
+"ar": "الزمن",
+"icon": "⏱️",
+"desc": "لربط الأحداث زمنياً.",
+"items": [
+{
+"w": "when",
+"ar": "عندما",
+"use": "يتبعها جملة",
+"ex": "When I arrived, he left.",
+"reg": "n"
+},
+{
+"w": "while",
+"ar": "بينما / أثناء ما",
+"use": "غالباً مع المستمر",
+"ex": "While I was cooking, the phone rang.",
+"reg": "n"
+},
+{
+"w": "as",
+"ar": "بينما / في أثناء",
+"use": "حدثان في نفس الوقت",
+"ex": "As I was leaving, it started to rain.",
+"reg": "n"
+},
+{
+"w": "during",
+"ar": "أثناء / خلال",
+"use": "يتبعها اسم (وليس جملة)",
+"ex": "I slept during the film.",
+"reg": "n"
+},
+{
+"w": "meanwhile",
+"ar": "في هذه الأثناء",
+"use": "أول الجملة",
+"ex": "Meanwhile, Sara was cooking.",
+"reg": "n"
+},
+{
+"w": "before",
+"ar": "قبل",
+"use": "اسم أو جملة أو V-ing",
+"ex": "Before leaving, lock the door.",
+"reg": "n"
+},
+{
+"w": "after",
+"ar": "بعد",
+"use": "اسم أو جملة أو V-ing",
+"ex": "After eating, we walked.",
+"reg": "n"
+},
+{
+"w": "afterwards",
+"ar": "بعدها",
+"use": "ظرف — آخر أو أول الجملة (بدون مفعول)",
+"ex": "We ate and walked afterwards.",
+"reg": "n"
+},
+{
+"w": "as soon as",
+"ar": "بمجرد أن",
+"use": "مضارع بسيط للمستقبل",
+"ex": "Call me as soon as you arrive.",
+"reg": "n"
+},
+{
+"w": "until / till",
+"ar": "حتى",
+"use": "حتى نقطة زمنية",
+"ex": "Wait until I come.",
+"reg": "n"
+},
+{
+"w": "by the time",
+"ar": "بحلول الوقت الذي",
+"use": "غالباً مع التام",
+"ex": "By the time we arrived, the film had started.",
+"reg": "n"
+},
+{
+"w": "once",
+"ar": "بمجرد أن",
+"use": "مثل as soon as",
+"ex": "Once you finish, you can go.",
+"reg": "n"
+},
+{
+"w": "since",
+"ar": "منذ",
+"use": "نقطة بداية + المضارع التام",
+"ex": "I've lived here since 2010.",
+"reg": "n"
+},
+{
+"w": "whenever",
+"ar": "كلما / في أي وقت",
+"use": "يتبعها جملة",
+"ex": "Call me whenever you need help.",
+"reg": "n"
+},
+{
+"w": "eventually",
+"ar": "في النهاية (بعد وقت/صعوبة)",
+"use": "ظرف",
+"ex": "He eventually agreed.",
+"reg": "n"
+},
+{
+"w": "at last",
+"ar": "أخيراً (بعد طول انتظار)",
+"use": "تعبير عن الارتياح",
+"ex": "At last, the bus came!",
+"reg": "n"
+},
+{
+"w": "in the meantime",
+"ar": "في غضون ذلك",
+"use": "بين حدثين",
+"ex": "In the meantime, wait here.",
+"reg": "n"
+},
+{
+"w": "simultaneously",
+"ar": "في الوقت نفسه",
+"use": "رسمية",
+"ex": "Both events happened simultaneously.",
+"reg": "f"
+}
+]
+},
+{
+"id": "condition",
+"name": "Condition",
+"ar": "الشرط",
+"icon": "🔀",
+"desc": "لربط شرط بنتيجته.",
+"items": [
+{
+"w": "if",
+"ar": "إذا / لو",
+"use": "جملة الشرط",
+"ex": "If it rains, we will stay home.",
+"reg": "n"
+},
+{
+"w": "unless",
+"ar": "إلا إذا / ما لم",
+"use": "= if not (لا تستخدم not معها)",
+"ex": "You won't pass unless you study.",
+"reg": "n"
+},
+{
+"w": "provided (that) / providing",
+"ar": "بشرط أن",
+"use": "شرط قوي",
+"ex": "You can go provided that you finish first.",
+"reg": "n"
+},
+{
+"w": "as long as",
+"ar": "طالما / بشرط",
+"use": "شرط",
+"ex": "You can stay as long as you're quiet.",
+"reg": "n"
+},
+{
+"w": "on condition that",
+"ar": "على شرط أن",
+"use": "رسمية",
+"ex": "He agreed on condition that he was paid.",
+"reg": "f"
+},
+{
+"w": "in case of",
+"ar": "في حالة",
+"use": "يتبعها اسم",
+"ex": "In case of fire, use the stairs.",
+"reg": "f"
+},
+{
+"w": "otherwise",
+"ar": "وإلا",
+"use": "نتيجة عدم تنفيذ الشرط",
+"ex": "Hurry, otherwise we will be late.",
+"reg": "n"
+},
+{
+"w": "or else",
+"ar": "وإلا",
+"use": "كلامية",
+"ex": "Be quiet, or else!",
+"reg": "i"
+},
+{
+"w": "even if",
+"ar": "حتى لو",
+"use": "الشرط لن يغير النتيجة",
+"ex": "I'll go even if it rains.",
+"reg": "n"
+},
+{
+"w": "whether ... or not",
+"ar": "سواء ... أم لا",
+"use": "الاحتمالين",
+"ex": "I'll go whether it rains or not.",
+"reg": "n"
+},
+{
+"w": "suppose / supposing",
+"ar": "افترض أن",
+"use": "افتراض",
+"ex": "Suppose you won the lottery, what would you do?",
+"reg": "n"
+},
+{
+"w": "assuming that",
+"ar": "بافتراض أن",
+"use": "افتراض منطقي",
+"ex": "Assuming that he agrees, we start Monday.",
+"reg": "f"
+}
+]
+},
+{
+"id": "compare",
+"name": "Similarity",
+"ar": "التشابه",
+"icon": "🟰",
+"desc": "لتوضيح أن شيئين متشابهين.",
+"items": [
+{
+"w": "similarly",
+"ar": "بالمثل",
+"use": "أول الجملة",
+"ex": "Similarly, prices in Alex rose.",
+"reg": "f"
+},
+{
+"w": "likewise",
+"ar": "وكذلك",
+"use": "أول الجملة",
+"ex": "Likewise, the students agreed.",
+"reg": "f"
+},
+{
+"w": "in the same way",
+"ar": "بنفس الطريقة",
+"use": "أول الجملة",
+"ex": "In the same way, plants need light.",
+"reg": "n"
+},
+{
+"w": "equally",
+"ar": "بالمثل / بالقدر نفسه",
+"use": "أول الجملة",
+"ex": "Equally, we must consider the costs.",
+"reg": "f"
+},
+{
+"w": "just as",
+"ar": "تماماً كما",
+"use": "يتبعها جملة",
+"ex": "Just as plants need water, children need love.",
+"reg": "n"
+},
+{
+"w": "as ... as",
+"ar": "بنفس درجة",
+"use": "as + صفة + as",
+"ex": "He is as tall as his father.",
+"reg": "n"
+},
+{
+"w": "like",
+"ar": "مثل",
+"use": "يتبعها اسم",
+"ex": "She sings like a bird.",
+"reg": "n"
+},
+{
+"w": "as",
+"ar": "كـ / بصفته / كما",
+"use": "as + وظيفة، أو as + جملة",
+"ex": "Do as I say. He works as a doctor.",
+"reg": "n"
+},
+{
+"w": "correspondingly",
+"ar": "وبالتوافق",
+"use": "رسمية جداً",
+"ex": "Costs rose and prices rose correspondingly.",
+"reg": "f"
+}
+]
+},
+{
+"id": "emphasis",
+"name": "Emphasis",
+"ar": "التأكيد",
+"icon": "❗",
+"desc": "للتأكيد على فكرة.",
+"items": [
+{
+"w": "indeed",
+"ar": "في الواقع / حقاً",
+"use": "للتأكيد وتقوية ما سبق",
+"ex": "It was, indeed, a great success.",
+"reg": "f"
+},
+{
+"w": "in fact",
+"ar": "في الحقيقة",
+"use": "لتقديم معلومة أقوى أو مفاجئة",
+"ex": "In fact, he's the best player.",
+"reg": "n"
+},
+{
+"w": "actually",
+"ar": "في الواقع",
+"use": "لتصحيح أو لمعلومة مفاجئة",
+"ex": "Actually, I'm not a teacher.",
+"reg": "i"
+},
+{
+"w": "above all",
+"ar": "وفوق كل شيء",
+"use": "لأهم نقطة",
+"ex": "Above all, be honest.",
+"reg": "n"
+},
+{
+"w": "especially",
+"ar": "خاصةً",
+"use": "تأكيد على عنصر",
+"ex": "Especially in summer.",
+"reg": "n"
+},
+{
+"w": "clearly / obviously",
+"ar": "من الواضح",
+"use": "تأكيد",
+"ex": "Clearly, we need more time.",
+"reg": "n"
+},
+{
+"w": "undoubtedly",
+"ar": "بلا شك",
+"use": "تأكيد قوي",
+"ex": "This is undoubtedly the best way.",
+"reg": "f"
+},
+{
+"w": "certainly",
+"ar": "بالتأكيد",
+"use": "تأكيد",
+"ex": "She certainly knows a lot.",
+"reg": "n"
+},
+{
+"w": "it should be noted that",
+"ar": "تجدر الإشارة إلى أن",
+"use": "كتابة أكاديمية",
+"ex": "It should be noted that the data is old.",
+"reg": "f"
+},
+{
+"w": "notably",
+"ar": "ولا سيما",
+"use": "لإبراز مثال",
+"ex": "Many countries, notably Japan, agreed.",
+"reg": "f"
+},
+{
+"w": "significantly",
+"ar": "والأهم",
+"use": "لتأكيد أهمية نقطة",
+"ex": "Significantly, nobody objected.",
+"reg": "f"
+}
+]
+},
+{
+"id": "clarify",
+"name": "Clarifying / Rephrasing",
+"ar": "التوضيح وإعادة الصياغة",
+"icon": "🔍",
+"desc": "لشرح الفكرة بطريقة أخرى.",
+"items": [
+{
+"w": "in other words",
+"ar": "بعبارة أخرى",
+"use": "إعادة صياغة",
+"ex": "In other words, we failed.",
+"reg": "n"
+},
+{
+"w": "that is (i.e.)",
+"ar": "أي / يعني",
+"use": "توضيح دقيق",
+"ex": "Children, that is people under 18, pay less.",
+"reg": "f"
+},
+{
+"w": "to put it another way",
+"ar": "بطريقة أخرى",
+"use": "إعادة صياغة",
+"ex": "To put it another way, it is too risky.",
+"reg": "n"
+},
+{
+"w": "to put it simply",
+"ar": "ببساطة",
+"use": "تبسيط",
+"ex": "To put it simply, we have no money.",
+"reg": "n"
+},
+{
+"w": "namely",
+"ar": "أي / وهو",
+"use": "تحديد",
+"ex": "One problem, namely cost, remains.",
+"reg": "f"
+},
+{
+"w": "this means that",
+"ar": "هذا يعني أن",
+"use": "شرح النتيجة",
+"ex": "This means that prices will rise.",
+"reg": "n"
+},
+{
+"w": "or rather",
+"ar": "أو بالأحرى",
+"use": "تصحيح ذاتي",
+"ex": "He's French, or rather Belgian.",
+"reg": "n"
+}
+]
+},
+{
+"id": "summary",
+"name": "Summary / Conclusion",
+"ar": "التلخيص والختام",
+"icon": "🏁",
+"desc": "لتلخيص الأفكار أو إنهاء الكلام/المقال.",
+"items": [
+{
+"w": "in conclusion",
+"ar": "في الختام",
+"use": "أول فقرة الخاتمة",
+"ex": "In conclusion, both views have merit.",
+"reg": "f"
+},
+{
+"w": "to conclude",
+"ar": "ختاماً",
+"use": "أول الخاتمة",
+"ex": "To conclude, I believe it is beneficial.",
+"reg": "f"
+},
+{
+"w": "to sum up",
+"ar": "باختصار / للتلخيص",
+"use": "تلخيص",
+"ex": "To sum up, there are three main causes.",
+"reg": "n"
+},
+{
+"w": "in summary",
+"ar": "باختصار",
+"use": "تلخيص رسمي",
+"ex": "In summary, the results were positive.",
+"reg": "f"
+},
+{
+"w": "in short",
+"ar": "باختصار",
+"use": "جملة قصيرة تلخص",
+"ex": "In short, it's a disaster.",
+"reg": "n"
+},
+{
+"w": "in brief",
+"ar": "باختصار",
+"use": "تلخيص",
+"ex": "In brief, we need more staff.",
+"reg": "n"
+},
+{
+"w": "all in all",
+"ar": "إجمالاً",
+"use": "تقييم عام",
+"ex": "All in all, it was a good day.",
+"reg": "n"
+},
+{
+"w": "overall",
+"ar": "بشكل عام",
+"use": "تقييم عام",
+"ex": "Overall, the trend is upward.",
+"reg": "n"
+},
+{
+"w": "on the whole",
+"ar": "إجمالاً",
+"use": "تقييم عام",
+"ex": "On the whole, I agree.",
+"reg": "n"
+},
+{
+"w": "to summarise",
+"ar": "للتلخيص",
+"use": "تلخيص",
+"ex": "To summarise, ...",
+"reg": "f"
+},
+{
+"w": "in a nutshell",
+"ar": "باختصار شديد",
+"use": "كلامية",
+"ex": "In a nutshell, it's too expensive.",
+"reg": "i"
+},
+{
+"w": "all things considered",
+"ar": "مع أخذ كل شيء في الاعتبار",
+"use": "حكم نهائي",
+"ex": "All things considered, it was worth it.",
+"reg": "n"
+}
+]
+},
+{
+"id": "opinion",
+"name": "Giving Opinions",
+"ar": "التعبير عن الرأي",
+"icon": "🗨️",
+"desc": "لتقديم رأيك في الكلام أو المقال.",
+"items": [
+{
+"w": "in my opinion",
+"ar": "في رأيي",
+"use": "أول الجملة",
+"ex": "In my opinion, school uniforms are useful.",
+"reg": "n"
+},
+{
+"w": "in my view",
+"ar": "من وجهة نظري",
+"use": "أول الجملة",
+"ex": "In my view, it is unfair.",
+"reg": "f"
+},
+{
+"w": "personally",
+"ar": "شخصياً",
+"use": "أول الجملة",
+"ex": "Personally, I prefer tea.",
+"reg": "n"
+},
+{
+"w": "I believe / I think",
+"ar": "أعتقد",
+"use": "أول الجملة",
+"ex": "I believe that education is key.",
+"reg": "n"
+},
+{
+"w": "from my point of view",
+"ar": "من وجهة نظري",
+"use": "أول الجملة",
+"ex": "From my point of view, it is a mistake.",
+"reg": "n"
+},
+{
+"w": "as far as I am concerned",
+"ar": "فيما يخصني",
+"use": "أول الجملة",
+"ex": "As far as I am concerned, it is fine.",
+"reg": "n"
+},
+{
+"w": "it seems to me that",
+"ar": "يبدو لي أن",
+"use": "رأي مهذب",
+"ex": "It seems to me that he is right.",
+"reg": "n"
+},
+{
+"w": "I am convinced that",
+"ar": "أنا مقتنع بأن",
+"use": "رأي قوي",
+"ex": "I am convinced that we can win.",
+"reg": "n"
+},
+{
+"w": "it is my belief that",
+"ar": "أعتقد بأن",
+"use": "رسمية",
+"ex": "It is my belief that change is needed.",
+"reg": "f"
+},
+{
+"w": "to my mind",
+"ar": "في رأيي",
+"use": "أول الجملة",
+"ex": "To my mind, it is the best option.",
+"reg": "n"
+}
+]
+},
+{
+"id": "place",
+"name": "Place / Reference",
+"ar": "المكان والإشارة",
+"icon": "📍",
+"desc": "لربط الأفكار بمكان أو موضوع.",
+"items": [
+{
+"w": "where",
+"ar": "حيث",
+"use": "مكان",
+"ex": "This is the house where I was born.",
+"reg": "n"
+},
+{
+"w": "wherever",
+"ar": "أينما",
+"use": "أي مكان",
+"ex": "Sit wherever you like.",
+"reg": "n"
+},
+{
+"w": "regarding",
+"ar": "بخصوص",
+"use": "يتبعها اسم",
+"ex": "Regarding your question, ...",
+"reg": "f"
+},
+{
+"w": "with regard to",
+"ar": "فيما يتعلق بـ",
+"use": "يتبعها اسم",
+"ex": "With regard to cost, it is cheap.",
+"reg": "f"
+},
+{
+"w": "as for",
+"ar": "أما بالنسبة لـ",
+"use": "تحويل الموضوع",
+"ex": "As for me, I'm staying.",
+"reg": "n"
+},
+{
+"w": "concerning",
+"ar": "بشأن",
+"use": "يتبعها اسم",
+"ex": "I have a question concerning the exam.",
+"reg": "f"
+},
+{
+"w": "in terms of",
+"ar": "من حيث",
+"use": "يتبعها اسم",
+"ex": "In terms of price, it is the best.",
+"reg": "n"
+},
+{
+"w": "in relation to",
+"ar": "فيما يتعلق بـ",
+"use": "رسمية",
+"ex": "In relation to health, ...",
+"reg": "f"
+}
+]
+}
+],
+"compare": [
+{
+"id": "although-despite",
+"title": "although / even though vs despite / in spite of vs however",
+"items": [
+{
+"w": "although / even though",
+"rule": "يتبعها جملة كاملة (فاعل + فعل). even though أقوى.",
+"ex": "Although it was cold, we swam."
+},
+{
+"w": "despite / in spite of",
+"rule": "يتبعها اسم أو V-ing أو the fact that + جملة. لا تقل despite of ❌",
+"ex": "Despite the cold, we swam. / Despite being cold, ..."
+},
+{
+"w": "however",
+"rule": "ظرف ربط: في أول جملة جديدة بعده فاصلة، ويربط جملتين منفصلتين.",
+"ex": "It was cold. However, we swam."
+},
+{
+"w": "but",
+"rule": "أداة ربط وسط جملة واحدة.",
+"ex": "It was cold, but we swam."
+}
+],
+"tip": "السر: بعدها جملة؟ although. بعدها اسم؟ despite. بداية جملة جديدة؟ however.",
+"quiz": [
+{
+"q": "___ the rain, the match continued.",
+"o": [
+"Although",
+"Despite",
+"However"
+],
+"a": 1,
+"why": "the rain اسم ← despite"
+},
+{
+"q": "___ it was raining, the match continued.",
+"o": [
+"Although",
+"Despite",
+"In spite of"
+],
+"a": 0,
+"why": "بعدها جملة كاملة ← although"
+},
+{
+"q": "The car is old. ___, it runs well.",
+"o": [
+"Although",
+"Despite",
+"However"
+],
+"a": 2,
+"why": "بداية جملة جديدة + فاصلة ← however"
+},
+{
+"q": "In spite ___ being tired, he worked.",
+"o": [
+"of",
+"that",
+"to"
+],
+"a": 0,
+"why": "in spite of + V-ing"
+},
+{
+"q": "Despite ___ he was ill, he came.",
+"o": [
+"of",
+"the fact that",
+"that"
+],
+"a": 1,
+"why": "despite the fact that + جملة"
+},
+{
+"q": "He failed, ___ he studied hard.",
+"o": [
+"despite",
+"even though",
+"however"
+],
+"a": 1,
+"why": "جملة كاملة + معنى قوي ← even though"
+}
+]
+},
+{
+"id": "because-due",
+"title": "because vs because of vs due to vs owing to vs as/since",
+"items": [
+{
+"w": "because",
+"rule": "+ جملة كاملة",
+"ex": "I was late because the bus broke down."
+},
+{
+"w": "because of",
+"rule": "+ اسم",
+"ex": "I was late because of the traffic."
+},
+{
+"w": "due to",
+"rule": "+ اسم. تأتي غالباً بعد be: The delay was due to... (أرسمية)",
+"ex": "The delay was due to bad weather."
+},
+{
+"w": "owing to",
+"rule": "+ اسم — رسمية، غالباً أول الجملة",
+"ex": "Owing to the strike, flights were cancelled."
+},
+{
+"w": "as / since",
+"rule": "+ جملة، غالباً في أول الجملة، والسبب معروف للمستمع",
+"ex": "As it was late, we went home."
+}
+],
+"tip": "لو بعدها فعل وفاعل ← because / as / since. لو بعدها اسم ← because of / due to / owing to.",
+"quiz": [
+{
+"q": "We stayed in ___ the storm.",
+"o": [
+"because",
+"because of",
+"since"
+],
+"a": 1,
+"why": "the storm اسم"
+},
+{
+"q": "We stayed in ___ it was stormy.",
+"o": [
+"because",
+"because of",
+"due to"
+],
+"a": 0,
+"why": "جملة كاملة"
+},
+{
+"q": "The cancellation was ___ a technical fault.",
+"o": [
+"because",
+"due to",
+"as"
+],
+"a": 1,
+"why": "be + due to + اسم"
+},
+{
+"q": "___ you are here, can you help me?",
+"o": [
+"Because of",
+"Since",
+"Due to"
+],
+"a": 1,
+"why": "أول الجملة + جملة + سبب معروف"
+},
+{
+"q": "___ heavy snow, the school was closed.",
+"o": [
+"Owing to",
+"Because",
+"As"
+],
+"a": 0,
+"why": "اسم + رسمية"
+}
+]
+},
+{
+"id": "so-therefore",
+"title": "so vs therefore vs so that vs such ... that",
+"items": [
+{
+"w": "so (نتيجة)",
+"rule": "وسط الجملة تربط سبب بنتيجة",
+"ex": "I was hungry, so I ate."
+},
+{
+"w": "therefore / consequently",
+"rule": "نتيجة — أرسمية، بداية جملة أو بعد فاصلة منقوطة",
+"ex": "He was ill; therefore, he stayed home."
+},
+{
+"w": "so that (غرض)",
+"rule": "هدف وليس نتيجة! غالباً + can/could/will",
+"ex": "I left early so that I could catch the bus."
+},
+{
+"w": "so + adj + that",
+"rule": "درجة: جداً لدرجة",
+"ex": "It was so hot that I couldn't sleep."
+},
+{
+"w": "such (a) + adj + noun + that",
+"rule": "درجة مع اسم",
+"ex": "It was such a hot night that I couldn't sleep."
+}
+],
+"tip": "so = النتيجة | so that = الهدف | so + صفة | such + اسم.",
+"quiz": [
+{
+"q": "I was tired, ___ I went to bed.",
+"o": [
+"so",
+"so that",
+"such"
+],
+"a": 0,
+"why": "نتيجة ← so"
+},
+{
+"q": "I went to bed early ___ I could wake up early.",
+"o": [
+"so",
+"so that",
+"therefore"
+],
+"a": 1,
+"why": "هدف ← so that"
+},
+{
+"q": "It was ___ a good film that I watched it twice.",
+"o": [
+"so",
+"such",
+"very"
+],
+"a": 1,
+"why": "a good film اسم ← such"
+},
+{
+"q": "The film was ___ good that I watched it twice.",
+"o": [
+"so",
+"such",
+"such a"
+],
+"a": 0,
+"why": "صفة فقط ← so"
+},
+{
+"q": "Prices rose. ___, sales fell.",
+"o": [
+"So that",
+"Consequently",
+"Such"
+],
+"a": 1,
+"why": "نتيجة رسمية بداية جملة"
+}
+]
+},
+{
+"id": "while-whereas",
+"title": "while vs whereas vs during vs meanwhile",
+"items": [
+{
+"w": "while (زمن)",
+"rule": "أثناء ما — يتبعها جملة غالباً بالمستمر",
+"ex": "While I was reading, she called."
+},
+{
+"w": "while (تضاد)",
+"rule": "بينما — مقارنة",
+"ex": "While I like tea, she likes coffee."
+},
+{
+"w": "whereas",
+"rule": "تضاد فقط (مش زمن) — أرسمية",
+"ex": "Ali is tall, whereas Omar is short."
+},
+{
+"w": "during",
+"rule": "أثناء + اسم (مش جملة)",
+"ex": "I slept during the lesson."
+},
+{
+"w": "meanwhile",
+"rule": "في نفس الوقت — ظرف أول الجملة",
+"ex": "I cooked. Meanwhile, she cleaned."
+}
+],
+"tip": "during + اسم ، while + جملة ، whereas للمقارنة فقط.",
+"quiz": [
+{
+"q": "I fell asleep ___ the film.",
+"o": [
+"while",
+"during",
+"whereas"
+],
+"a": 1,
+"why": "the film اسم"
+},
+{
+"q": "I fell asleep ___ I was watching the film.",
+"o": [
+"during",
+"while",
+"meanwhile"
+],
+"a": 1,
+"why": "جملة + زمن"
+},
+{
+"q": "Egypt is hot, ___ Norway is cold.",
+"o": [
+"during",
+"whereas",
+"meanwhile"
+],
+"a": 1,
+"why": "مقارنة"
+},
+{
+"q": "Mum was cooking. ___, Dad was cleaning.",
+"o": [
+"During",
+"Whereas",
+"Meanwhile"
+],
+"a": 2,
+"why": "نفس الوقت + بداية جملة"
+}
+]
+},
+{
+"id": "then-after",
+"title": "then vs after vs afterwards vs after that",
+"items": [
+{
+"w": "then",
+"rule": "ثم — للخطوات المتتالية",
+"ex": "I ate, then I slept."
+},
+{
+"w": "after",
+"rule": "حرف جر/أداة: بعدها اسم أو جملة أو V-ing",
+"ex": "After lunch, I slept. / After I ate, I slept."
+},
+{
+"w": "afterwards",
+"rule": "ظرف (بعدها) — مفيش بعده حاجة",
+"ex": "We ate and went for a walk afterwards."
+},
+{
+"w": "after that",
+"rule": "بعد ذلك — بداية جملة",
+"ex": "We ate. After that, we walked."
+}
+],
+"tip": "لا تقل: After, we walked ❌ — قل: Afterwards / After that, we walked ✅",
+"quiz": [
+{
+"q": "We had dinner. ___, we watched TV.",
+"o": [
+"After",
+"Afterwards",
+"During"
+],
+"a": 1,
+"why": "after وحدها لا تأتي ظرفاً في بداية الجملة"
+},
+{
+"q": "___ finishing work, he went home.",
+"o": [
+"After",
+"Afterwards",
+"Then"
+],
+"a": 0,
+"why": "after + V-ing"
+},
+{
+"q": "Mix the flour, ___ add the eggs.",
+"o": [
+"after",
+"then",
+"afterwards that"
+],
+"a": 1,
+"why": "خطوات متتالية"
+}
+]
+},
+{
+"id": "also-too",
+"title": "also vs too vs as well vs either",
+"items": [
+{
+"w": "also",
+"rule": "قبل الفعل الأساسي / بعد be — أكثر رسمية",
+"ex": "She also plays the piano."
+},
+{
+"w": "too / as well",
+"rule": "آخر الجملة — كلامية",
+"ex": "She plays the piano too."
+},
+{
+"w": "either",
+"rule": "أيضاً في النفي — آخر الجملة",
+"ex": "I don't like it either."
+},
+{
+"w": "neither / nor",
+"rule": "ولا أنا — للرد على نفي: Neither do I / Nor can I",
+"ex": "\"I can't swim.\" \"Neither can I.\""
+}
+],
+"tip": "في النفي لا تستخدم too — استخدم either.",
+"quiz": [
+{
+"q": "I don't eat meat ___.",
+"o": [
+"too",
+"also",
+"either"
+],
+"a": 2,
+"why": "نفي ← either"
+},
+{
+"q": "She ___ speaks German.",
+"o": [
+"also",
+"too",
+"either"
+],
+"a": 0,
+"why": "قبل الفعل ← also"
+},
+{
+"q": "\"I love pizza.\" \"Me ___!\"",
+"o": [
+"too",
+"either",
+"neither"
+],
+"a": 0,
+"why": "إثبات كلامي"
+},
+{
+"q": "\"I don't like exams.\" \"___ do I.\"",
+"o": [
+"So",
+"Neither",
+"Too"
+],
+"a": 1,
+"why": "رد على نفي"
+}
+]
+},
+{
+"id": "if-unless",
+"title": "if vs unless vs in case vs as long as",
+"items": [
+{
+"w": "if",
+"rule": "شرط",
+"ex": "If you study, you will pass."
+},
+{
+"w": "unless",
+"rule": "= if ... not — لا تضع not بعدها",
+"ex": "You will fail unless you study."
+},
+{
+"w": "in case",
+"rule": "احتياطاً — نفعل الشيء الآن قبل أن يحدث",
+"ex": "Take a coat in case it gets cold."
+},
+{
+"w": "as long as / provided that",
+"rule": "بشرط أن",
+"ex": "You can borrow it as long as you return it."
+}
+],
+"tip": "if it rains, take an umbrella = خده لما تمطر. in case it rains = خده دلوقتي احتياطي.",
+"quiz": [
+{
+"q": "We'll go to the beach ___ it rains.",
+"o": [
+"if",
+"unless",
+"in case"
+],
+"a": 1,
+"why": "= if it doesn't rain"
+},
+{
+"q": "Take some money ___ you need a taxi.",
+"o": [
+"unless",
+"in case",
+"as long as"
+],
+"a": 1,
+"why": "احتياط"
+},
+{
+"q": "You can go out ___ you're home by 10.",
+"o": [
+"unless",
+"in case",
+"as long as"
+],
+"a": 2,
+"why": "شرط"
+},
+{
+"q": "___ you don't hurry, you'll miss the bus.",
+"o": [
+"If",
+"Unless",
+"In case"
+],
+"a": 0,
+"why": "فيها not بالفعل ← if"
+}
+]
+},
+{
+"id": "for-since-ago",
+"title": "for vs since vs ago vs during",
+"items": [
+{
+"w": "for",
+"rule": "مدة زمنية",
+"ex": "I've lived here for ten years."
+},
+{
+"w": "since",
+"rule": "نقطة البداية",
+"ex": "I've lived here since 2015."
+},
+{
+"w": "ago",
+"rule": "منذ (من الآن للخلف) مع الماضي البسيط",
+"ex": "I moved here ten years ago."
+},
+{
+"w": "during",
+"rule": "خلال فترة (متى؟)",
+"ex": "I visited Rome during the summer."
+}
+],
+"tip": "for + مدة | since + بداية | ago + ماضي بسيط.",
+"quiz": [
+{
+"q": "I've known her ___ 2019.",
+"o": [
+"for",
+"since",
+"ago"
+],
+"a": 1,
+"why": "نقطة بداية"
+},
+{
+"q": "I've known her ___ five years.",
+"o": [
+"for",
+"since",
+"ago"
+],
+"a": 0,
+"why": "مدة"
+},
+{
+"q": "I met her five years ___.",
+"o": [
+"for",
+"since",
+"ago"
+],
+"a": 2,
+"why": "ماضي بسيط"
+}
+]
+},
+{
+"id": "example",
+"title": "for example vs such as vs like vs e.g. vs namely",
+"items": [
+{
+"w": "for example / for instance",
+"rule": "جملة كاملة بعدها غالباً — أول الجملة أو بين فاصلتين",
+"ex": "Many sports are popular. For example, football is loved worldwide."
+},
+{
+"w": "such as",
+"rule": "قائمة أسماء داخل الجملة",
+"ex": "I like sports such as football and tennis."
+},
+{
+"w": "like",
+"rule": "زي such as — كلامية",
+"ex": "Sports like football are fun."
+},
+{
+"w": "namely",
+"rule": "تحديد كل العناصر بالضبط (مش أمثلة)",
+"ex": "Two countries, namely Egypt and Jordan, signed."
+}
+],
+"tip": "such as أمثلة (القائمة ناقصة) — namely تحديد (القائمة كاملة).",
+"quiz": [
+{
+"q": "I enjoy water sports, ___ swimming and diving.",
+"o": [
+"for example",
+"such as",
+"namely"
+],
+"a": 1,
+"why": "قائمة أسماء داخل الجملة"
+},
+{
+"q": "There are three primary colours, ___ red, blue and yellow.",
+"o": [
+"such as",
+"namely",
+"like"
+],
+"a": 1,
+"why": "كل العناصر بالضبط"
+},
+{
+"q": "Some animals are endangered. ___, the panda is at risk.",
+"o": [
+"Such as",
+"For example",
+"Namely"
+],
+"a": 1,
+"why": "جملة جديدة"
+}
+]
+},
+{
+"id": "purpose",
+"title": "to vs in order to vs so that vs for",
+"items": [
+{
+"w": "to / in order to / so as to",
+"rule": "+ مصدر (فعل)",
+"ex": "I went to Cairo to see my friend."
+},
+{
+"w": "so that",
+"rule": "+ جملة (غالباً مع can/could)",
+"ex": "I went early so that I could get a seat."
+},
+{
+"w": "for",
+"rule": "+ اسم فقط — لا تقل for to ❌ أو for + فعل ❌",
+"ex": "I went to the shop for milk."
+}
+],
+"tip": "خطأ شائع: I came here for study ❌ → I came here to study ✅",
+"quiz": [
+{
+"q": "I came to Egypt ___ study Arabic.",
+"o": [
+"for",
+"to",
+"so that"
+],
+"a": 1,
+"why": "فعل ← to"
+},
+{
+"q": "I went to the bakery ___ some bread.",
+"o": [
+"for",
+"to",
+"so that"
+],
+"a": 0,
+"why": "اسم ← for"
+},
+{
+"q": "Speak slowly ___ everyone can understand.",
+"o": [
+"to",
+"for",
+"so that"
+],
+"a": 2,
+"why": "جملة ← so that"
+}
+]
+},
+{
+"id": "besides-except",
+"title": "besides vs except vs apart from",
+"items": [
+{
+"w": "besides",
+"rule": "بالإضافة إلى (يضيف)",
+"ex": "Besides English, he speaks French. (يتكلم الاثنين)"
+},
+{
+"w": "except (for)",
+"rule": "ما عدا (يستثني)",
+"ex": "Everyone came except Ali. (علي لم يأتِ)"
+},
+{
+"w": "apart from",
+"rule": "تحمل المعنيين حسب السياق",
+"ex": "Apart from Ali, everyone came. / Apart from English, he speaks French."
+}
+],
+"tip": "besides = + ، except = − .",
+"quiz": [
+{
+"q": "___ maths, I also study physics.",
+"o": [
+"Besides",
+"Except",
+"Instead"
+],
+"a": 0,
+"why": "إضافة"
+},
+{
+"q": "I like all vegetables ___ onions.",
+"o": [
+"besides",
+"except",
+"as well as"
+],
+"a": 1,
+"why": "استثناء"
+}
+]
+},
+{
+"id": "in-the-end",
+"title": "in the end vs at the end vs finally vs at last",
+"items": [
+{
+"w": "in the end",
+"rule": "في النهاية = بعد كل الأحداث/التردد",
+"ex": "In the end, we decided to stay."
+},
+{
+"w": "at the end (of)",
+"rule": "عند نهاية شيء محدد (مكان/زمان)",
+"ex": "At the end of the film, she cries."
+},
+{
+"w": "finally",
+"rule": "أخيراً — آخر خطوة أو بعد انتظار",
+"ex": "Finally, add salt."
+},
+{
+"w": "at last",
+"rule": "أخيراً! (ارتياح بعد انتظار طويل)",
+"ex": "At last, you're here!"
+}
+],
+"tip": "at the end + of + شيء — in the end وحدها.",
+"quiz": [
+{
+"q": "Turn left ___ the street.",
+"o": [
+"in the end of",
+"at the end of",
+"at last"
+],
+"a": 1,
+"why": "نهاية شيء محدد"
+},
+{
+"q": "We argued for hours, but ___ we agreed.",
+"o": [
+"at the end",
+"in the end",
+"at last of"
+],
+"a": 1,
+"why": "بعد كل الأحداث"
+},
+{
+"q": "___! The exams are over!",
+"o": [
+"At last",
+"In the end",
+"At the end"
+],
+"a": 0,
+"why": "ارتياح"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "She is rich. ___, she is not happy.",
+"o": [
+"However",
+"Although",
+"Despite"
+],
+"a": 0
+},
+{
+"q": "___ his age, he runs every day.",
+"o": [
+"Although",
+"Despite",
+"However"
+],
+"a": 1
+},
+{
+"q": "I studied hard; ___, I passed easily.",
+"o": [
+"however",
+"therefore",
+"although"
+],
+"a": 1
+},
+{
+"q": "The flight was cancelled ___ fog.",
+"o": [
+"because",
+"due to",
+"so"
+],
+"a": 1
+},
+{
+"q": "I will help you ___ you help me.",
+"o": [
+"provided that",
+"in case",
+"unless"
+],
+"a": 0
+},
+{
+"q": "___, I would like to thank my parents.",
+"o": [
+"In addition to",
+"Last but not least",
+"Despite"
+],
+"a": 1
+},
+{
+"q": "Some countries, ___ Japan, have an ageing population.",
+"o": [
+"such as",
+"namely of",
+"for"
+],
+"a": 0
+},
+{
+"q": "He saved money ___ he could buy a car.",
+"o": [
+"so that",
+"so",
+"such"
+],
+"a": 0
+},
+{
+"q": "I like tea, ___ my sister prefers coffee.",
+"o": [
+"whereas",
+"during",
+"because"
+],
+"a": 0
+},
+{
+"q": "___ I was walking home, I saw an accident.",
+"o": [
+"During",
+"While",
+"Meanwhile"
+],
+"a": 1
+},
+{
+"q": "___ conclusion, technology has more benefits than drawbacks.",
+"o": [
+"At",
+"In",
+"On"
+],
+"a": 1
+},
+{
+"q": "The film was boring. ___, the acting was excellent.",
+"o": [
+"Moreover",
+"On the other hand",
+"Therefore"
+],
+"a": 1
+},
+{
+"q": "He is not only clever ___ hard-working.",
+"o": [
+"and also",
+"but also",
+"as well"
+],
+"a": 1
+},
+{
+"q": "Take your phone ___ you get lost.",
+"o": [
+"if",
+"in case",
+"unless"
+],
+"a": 1
+},
+{
+"q": "The company lost money. ___, many workers were fired.",
+"o": [
+"As a result",
+"Despite",
+"Whereas"
+],
+"a": 0
+},
+{
+"q": "Exercise is good for your body. ___, it improves your mood.",
+"o": [
+"However",
+"Furthermore",
+"Instead"
+],
+"a": 1
+},
+{
+"q": "You can't enter ___ you have a ticket.",
+"o": [
+"if",
+"unless",
+"as long as"
+],
+"a": 1
+},
+{
+"q": "___ being late, he was not punished.",
+"o": [
+"Although",
+"In spite of",
+"Because"
+],
+"a": 1
+},
+{
+"q": "It was ___ an interesting book that I read it in one day.",
+"o": [
+"so",
+"such",
+"too"
+],
+"a": 1
+},
+{
+"q": "She did not call. ___, she sent a message.",
+"o": [
+"Instead",
+"Instead of",
+"Rather"
+],
+"a": 0
+},
+{
+"q": "___ it is true that cars are convenient, they cause pollution.",
+"o": [
+"While",
+"During",
+"Despite"
+],
+"a": 0
+},
+{
+"q": "First, boil the water. ___, add the pasta.",
+"o": [
+"After",
+"Next",
+"Afterwards that"
+],
+"a": 1
+},
+{
+"q": "He was born in Paris, ___ his excellent French.",
+"o": [
+"hence",
+"despite",
+"whereas"
+],
+"a": 0
+},
+{
+"q": "I agree with you to some extent. ___, I think there are other factors.",
+"o": [
+"That said",
+"In addition",
+"Hence"
+],
+"a": 0
+},
+{
+"q": "___ my opinion, homework should be limited.",
+"o": [
+"On",
+"In",
+"At"
+],
+"a": 1
+}
+]
+}

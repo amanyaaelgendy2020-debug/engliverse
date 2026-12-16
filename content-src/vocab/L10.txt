@@ -1,0 +1,525 @@
+## awl4 | Academic Words (4) | الكلمات الأكاديمية (4) | 🎓
+access (n.) | وصول / إتاحة | Access to education.
+adequate | كافٍ / ملائم | Adequate housing.
+annual | سنوي | Annual report.
+apparent | ظاهر | For no apparent reason.
+approximate | تقريبي | An approximate figure.
+attitude (stance) | موقف | A change in attitude.
+attribute | يعزو / سمة | Attribute success to hard work.
+civil | مدني | Civil war.
+code | قانون / رمز | A dress code.
+commit | يلتزم / يرتكب | Commit to a plan.
+communicate (convey) | يوصل | Communicate ideas.
+concentrate (focus) | يركّز | Concentrate resources.
+confer | يمنح / يتشاور | Confer a degree.
+contrast (n.) | تباين | In stark contrast.
+cycle | دورة | The life cycle.
+debate (v.) | يتناظر | Debate the issue.
+despite | على الرغم من | Despite the rain.
+dimension | بُعد | A new dimension.
+domestic (national) | محلي (داخلي) | Domestic market.
+emerge (appear) | يبرز | Leaders emerge.
+error | خطأ | Human error.
+ethnic | عرقي | Ethnic groups.
+goal (aim) | غاية | Long-term goals.
+grant | منحة / يمنح | A research grant.
+hence (therefore) | ومن هنا | Hence the name.
+hypothesis (theory) | فرضية | Support the hypothesis.
+implement (carry out) | يطبّق | Implement changes.
+implicate | يورّط | Implicated in the scandal.
+impose (force) | يفرض | Impose limits.
+integrate (combine) | يدمج | Integrate technology.
+internal | داخلي | Internal affairs.
+investigate (study) | يتحرى | Investigate the cause.
+job market | سوق العمل | A competitive job market.
+label (v.) | يصنّف | Labelled as lazy.
+mechanism | آلية | A defence mechanism.
+obvious (clear) | جلي | An obvious choice.
+occupy | يشغل / يحتل | Occupy a position.
+option | خيار | Consider all options.
+output | ناتج / إنتاج | Industrial output.
+overall | إجمالي | Overall performance.
+parallel | موازٍ | A parallel study.
+parameter | معيار / حد | Within these parameters.
+phase | مرحلة | The first phase.
+predict (forecast) | يتنبأ | Predict outcomes.
+principal | رئيسي | The principal reason.
+prior | سابق | Prior experience.
+professional (expert) | متخصص | Professional advice.
+project (v.) | يتوقع / يُسقط | Projected growth.
+promote (encourage) | يعزز | Promote health.
+regime (system) | نظام | A tax regime.
+resolve (decide) | يعقد العزم | Resolve to improve.
+retain (keep) | يحافظ على | Retain information.
+series | سلسلة | A series of events.
+statistic | إحصائية | A shocking statistic.
+status | وضع / مكانة | Social status.
+stress (emphasise) | يؤكد | Stress the importance.
+subsequent | لاحق | Subsequent studies.
+sum | مجموع / مبلغ | A large sum.
+summary | ملخص | A brief summary.
+undertake | يضطلع بـ | Undertake research.
+
+## synonyms | Better Words (Synonyms) | كلمات أرقى بديلة | ✨
+crucial (important) | حاسم (بدل important) | A crucial factor.
+paramount | ذو أهمية قصوى | Safety is paramount.
+pivotal | محوري | A pivotal role.
+exceptional (good) | استثنائي (بدل very good) | Exceptional service.
+commendable | جدير بالثناء | A commendable effort.
+exemplary | نموذجي / مثالي | Exemplary behaviour.
+dire | وخيم (بدل very bad) | Dire consequences.
+appalling | مروّع | Appalling conditions.
+abysmal | سيئ للغاية | Abysmal results.
+immense (big) | هائل | Immense pressure.
+colossal | ضخم جداً | A colossal mistake.
+substantial (big) | معتبر | A substantial amount.
+minuscule | ضئيل جداً | A minuscule chance.
+negligible | لا يُذكر | A negligible effect.
+paltry | زهيد | A paltry sum.
+numerous (many) | عديد | Numerous studies.
+myriad | عدد لا يحصى | A myriad of options.
+plethora | وفرة | A plethora of choices.
+scant | ضئيل / شحيح | Scant attention.
+alter (change) | يعدّل | Alter the course.
+transform | يحوّل | Transform society.
+modify | يعدّل | Modify the design.
+illustrate (show) | يوضح | This illustrates the point.
+highlight | يسلط الضوء على | Highlight the problem.
+underscore | يؤكد / يبرز | Underscore the need.
+consequently (so) | ونتيجة لذلك | Consequently, sales fell.
+thus | وهكذا | Thus, we conclude...
+furthermore (also) | علاوة على ذلك | Furthermore, it's cheap.
+moreover | فضلاً عن ذلك | Moreover, it's safe.
+nonetheless (but) | ومع ذلك | Nonetheless, we tried.
+notwithstanding | بغض النظر عن | Notwithstanding the costs.
+commence (start) | يبدأ | Work will commence soon.
+conclude (end) | يختتم | Conclude the meeting.
+ascertain (find out) | يتحقق | Ascertain the truth.
+endeavour (try) | يسعى | Endeavour to succeed.
+eminent | بارز / مرموق | An eminent professor.
+renowned | ذائع الصيت | A renowned chef.
+ubiquitous | منتشر في كل مكان | Smartphones are ubiquitous.
+prevalent | سائد | A prevalent belief.
+rampant | متفشٍ | Rampant inflation.
+detrimental (harmful) | مضر | Detrimental effects.
+beneficial | مفيد | Beneficial results.
+advantageous | مفيد / مواتٍ | An advantageous position.
+optimal | أمثل | Optimal conditions.
+inadequate | غير كافٍ | Inadequate funding.
+excessive | مفرط | Excessive use.
+meagre | هزيل | A meagre salary.
+lavish | مسرف / فخم | A lavish party.
+frugal | مقتصد | A frugal lifestyle.
+vital (essential) | ضروري جداً | Vital for survival.
+
+## societyC1 | Social Issues (C1) | قضايا اجتماعية (متقدم) | 🏙️
+social mobility | الحراك الاجتماعي | Low social mobility.
+social cohesion | التماسك الاجتماعي | Strengthen social cohesion.
+social exclusion | الإقصاء الاجتماعي | Fight social exclusion.
+underprivileged | محروم | Underprivileged children.
+deprived area | منطقة محرومة | A deprived area.
+welfare state | دولة الرعاية | The welfare state.
+safety net | شبكة أمان | A social safety net.
+income disparity | تفاوت الدخل | Growing income disparity.
+wealth gap | فجوة الثروة | The wealth gap is widening.
+meritocracy | الجدارة (نظام) | A true meritocracy.
+elite | النخبة | The ruling elite.
+working class | الطبقة العاملة | Working-class families.
+middle class | الطبقة الوسطى | The shrinking middle class.
+gentrify | يُحسّن حياً (ويرفع أسعاره) | The area was gentrified.
+ageing population | شيخوخة السكان | Japan's ageing population.
+demographic | ديموغرافي | Demographic changes.
+census | تعداد | The national census.
+literacy rate | معدل القراءة والكتابة | Raise the literacy rate.
+juvenile delinquency | جنوح الأحداث | Juvenile delinquency rose.
+substance misuse | سوء استخدام المواد | Substance misuse among teens.
+homelessness | التشرد | Tackle homelessness.
+affordable housing | الإسكان الميسّر | Build affordable housing.
+grassroots | قاعدي / شعبي | A grassroots movement.
+civil society | المجتمع المدني | Civil society groups.
+activism | النشاط (الحقوقي) | Online activism.
+activist | ناشط | A human rights activist.
+social media activism | النشاط عبر وسائل التواصل | The power of social media activism.
+stigma | وصمة | The stigma of mental illness.
+taboo | محرم / تابو | A taboo subject.
+norm | عُرف / قاعدة | Social norms.
+conform | يمتثل | Pressure to conform.
+alienation | اغتراب | Alienation of youth.
+upward mobility | الصعود الاجتماعي | Hopes of upward mobility.
+inclusivity | الشمول | Promote inclusivity.
+philanthropy | العمل الخيري | Philanthropy helps.
+philanthropist | محسن | A generous philanthropist.
+NGO | منظمة غير حكومية | Work for an NGO.
+community cohesion | تماسك المجتمع | Build community cohesion.
+public discourse | الخطاب العام | Shape public discourse.
+social fabric | النسيج الاجتماعي | Damage the social fabric.
+
+## cosmos | Science & the Universe (C1) | العلوم والكون | 🌌
+astronomy | علم الفلك | Study astronomy.
+astrophysics | الفيزياء الفلكية | A degree in astrophysics.
+black hole | ثقب أسود | Inside a black hole.
+big bang | الانفجار العظيم | The Big Bang theory.
+light year | سنة ضوئية | Ten light years away.
+celestial | سماوي | Celestial bodies.
+constellation | كوكبة نجمية | Orion is a constellation.
+comet | مذنب | Halley's comet.
+asteroid | كويكب | An asteroid hit Earth.
+meteor | شهاب | A meteor shower.
+eclipse | كسوف / خسوف | A solar eclipse.
+atmosphere | الغلاف الجوي | Earth's atmosphere.
+extraterrestrial | فضائي | Extraterrestrial life.
+habitable | صالح للسكن | A habitable planet.
+quantum | كمّي | Quantum physics.
+relativity | النسبية | Einstein's theory of relativity.
+particle | جسيم | Subatomic particles.
+velocity | سرعة متجهة | High velocity.
+magnetic field | مجال مغناطيسي | Earth's magnetic field.
+spectrum | طيف | The colour spectrum.
+wavelength | طول موجي | Different wavelengths.
+thermodynamics | الديناميكا الحرارية | Laws of thermodynamics.
+empirical | تجريبي | Empirical evidence.
+replicate | يكرر (تجربة) | Replicate the results.
+anomaly | شذوذ / انحراف | A strange anomaly.
+causal | سببي | A causal link.
+correlation | ارتباط | Correlation is not causation.
+quantitative | كمّي | Quantitative data.
+qualitative | نوعي | Qualitative research.
+paradigm | نموذج فكري | A paradigm shift.
+theorem | نظرية (رياضية) | Pythagoras' theorem.
+equation (math) | معادلة | A complex equation.
+probability | احتمالية | Low probability.
+infinite | لا نهائي | Infinite space.
+microscopic | مجهري | Microscopic organisms.
+organism | كائن حي | Living organisms.
+photosynthesis | التمثيل الضوئي | Plants use photosynthesis.
+ecosystem balance | توازن النظام البيئي | Preserve ecosystem balance.
+biochemistry | الكيمياء الحيوية | Study biochemistry.
+neuroscience | علم الأعصاب | Advances in neuroscience.
+
+## leadership | Leadership & Workplace (C1) | القيادة وبيئة العمل | 🧭
+visionary | صاحب رؤية | A visionary leader.
+charismatic | جذاب / كاريزمي | A charismatic CEO.
+autocratic | استبدادي | An autocratic manager.
+hands-on | عملي / مشارك بنفسه | A hands-on boss.
+micromanage | يدير بتفاصيل مفرطة | Don't micromanage your team.
+empower | يمكّن | Empower employees.
+morale | الروح المعنوية | Staff morale is low.
+cohesive | متماسك | A cohesive team.
+conflict resolution | حل النزاعات | Conflict resolution skills.
+decision-making | اتخاذ القرار | Fast decision-making.
+accountability culture | ثقافة المساءلة | Build an accountability culture.
+constructive criticism | نقد بنّاء | Give constructive criticism.
+track record | سجل حافل | A strong track record.
+headhunter | صائد الكفاءات | A headhunter called me.
+succession planning | تخطيط التعاقب | Good succession planning.
+glass ceiling | السقف الزجاجي | Break the glass ceiling.
+nepotism | المحسوبية | Nepotism in hiring.
+work ethic | أخلاقيات العمل | A strong work ethic.
+initiative (drive) | روح المبادرة | Show initiative.
+proactive | استباقي | A proactive approach.
+reactive | ردّ فعلي | A reactive strategy.
+delegation | التفويض | Effective delegation.
+stakeholder buy-in | قبول أصحاب المصلحة | Get stakeholder buy-in.
+change management | إدارة التغيير | Expert in change management.
+team building | بناء الفريق | A team-building day.
+mission statement | بيان المهمة | The company's mission statement.
+core values | القيم الجوهرية | Our core values.
+corporate ladder | السلم الوظيفي | Climb the corporate ladder.
+executive decision | قرار تنفيذي | Make an executive decision.
+burn the candle at both ends | يرهق نفسه | Stop burning the candle at both ends.
+inspire | يلهم | Inspire your team.
+persuasive leader | قائد مقنع | A persuasive leader.
+command respect | يفرض الاحترام | She commands respect.
+lead by example | يقود بالقدوة | Lead by example.
+think strategically | يفكر استراتيجياً | Leaders think strategically.
+
+## binomials | Word Pairs (Binomials) | ثنائيات لفظية | 👯
+pros and cons (pair) | المزايا والعيوب | List the pros and cons.
+ups and downs | تقلبات | Life has ups and downs.
+odds and ends | أشياء متفرقة | A box of odds and ends.
+sooner or later | عاجلاً أم آجلاً | Sooner or later, you'll learn.
+more or less | تقريباً | More or less finished.
+by and by | بعد قليل | By and by, it got dark.
+safe and sound | سالم غانم | Home safe and sound.
+peace and quiet | هدوء وسكينة | I need peace and quiet.
+trial and error | التجربة والخطأ | Learn by trial and error.
+bits and pieces | أشياء صغيرة متفرقة | I bought bits and pieces.
+black and white | واضح تماماً | It's not black and white.
+give and take | أخذ وعطاء | Marriage is give and take.
+loud and clear | بوضوح تام | I hear you loud and clear.
+law and order | القانون والنظام | Maintain law and order.
+rules and regulations | القواعد واللوائح | Follow the rules and regulations.
+sick and tired | سئمان تماماً | I'm sick and tired of it.
+short and sweet | قصير ولطيف | Keep it short and sweet.
+time and again | مراراً وتكراراً | I've told you time and again.
+first and foremost | أولاً وقبل كل شيء | First and foremost, thank you.
+null and void | باطل ولاغٍ | The contract is null and void.
+over and above | فضلاً عن | Over and above his salary.
+far and wide | في كل مكان | People came from far and wide.
+now and then | من حين لآخر | I see him now and then.
+wear and tear | الاستهلاك والتلف | Normal wear and tear.
+touch and go | غير مضمون / حرج | It was touch and go.
+neck and neck | متقاربان جداً (سباق) | They're neck and neck.
+cut and dried | محسوم | The issue is cut and dried.
+heart and soul | بكل جوارحه | She put heart and soul into it.
+hustle and bustle | صخب وزحام | The hustle and bustle of Cairo.
+rise and fall | صعود وسقوط | The rise and fall of Rome.
+
+## proverbs | Proverbs | أمثال إنجليزية | 📜
+the early bird catches the worm | من جد وجد / البدري يكسب | Wake up early: the early bird catches the worm.
+don't judge a book by its cover | لا تحكم على الشيء من مظهره | Don't judge a book by its cover.
+where there's a will, there's a way | حيث توجد إرادة يوجد طريق | Where there's a will, there's a way.
+honesty is the best policy | الصدق منجاة | Honesty is the best policy.
+the grass is always greener on the other side | كل واحد شايف اللي عند غيره أحسن | The grass is always greener on the other side.
+two heads are better than one | رأيان أفضل من رأي واحد | Two heads are better than one.
+too many cooks spoil the broth | المركب اللي فيها ريسين تغرق | Too many cooks spoil the broth.
+a friend in need is a friend indeed | الصديق وقت الضيق | A friend in need is a friend indeed.
+when in Rome, do as the Romans do | يا غريب كن أديب | When in Rome, do as the Romans do.
+birds of a feather flock together | الطيور على أشكالها تقع | Birds of a feather flock together.
+an apple a day keeps the doctor away | الوقاية بالأكل الصحي | An apple a day keeps the doctor away.
+all that glitters is not gold | ليس كل ما يلمع ذهباً | All that glitters is not gold.
+look before you leap | فكر قبل أن تقدم | Look before you leap.
+out of sight, out of mind | البعيد عن العين بعيد عن القلب | Out of sight, out of mind.
+rome wasn't built in a day | النجاح يحتاج وقتاً | Rome wasn't built in a day.
+the pen is mightier than the sword | القلم أقوى من السيف | The pen is mightier than the sword.
+you can't have your cake and eat it | لا يمكن أن تحصل على كل شيء | You can't have your cake and eat it.
+don't count your chickens before they hatch | لا تفرح قبل الأوان | Don't count your chickens before they hatch.
+a bird in the hand is worth two in the bush | عصفور في اليد خير من عشرة على الشجرة | A bird in the hand is worth two in the bush.
+every cloud (proverb) | لكل سحابة جانب مشرق | Every cloud has a silver lining.
+haste makes waste | في العجلة الندامة | Slow down: haste makes waste.
+knowledge is power | المعرفة قوة | Read more: knowledge is power.
+necessity is the mother of invention | الحاجة أم الاختراع | Necessity is the mother of invention.
+where there's smoke, there's fire | لا دخان بلا نار | Where there's smoke, there's fire.
+you reap what you sow | كما تزرع تحصد | You reap what you sow.
+blood is thicker than water | الدم عمره ما يبقى مية | Blood is thicker than water.
+don't put off until tomorrow what you can do today | لا تؤجل عمل اليوم إلى الغد | Don't put off until tomorrow what you can do today.
+the squeaky wheel gets the grease | اللي ميعيطش ميخدش | The squeaky wheel gets the grease.
+it takes two to tango | الخطأ مشترك | It takes two to tango.
+silence is golden | السكوت من ذهب | Sometimes silence is golden.
+
+## attitude | Attitude Adverbs | ظروف تعبر عن الموقف | 🎚️
+admittedly | باعتراف الجميع / لا ننكر | Admittedly, it was expensive.
+undoubtedly | بلا شك | Undoubtedly the best.
+unquestionably | بما لا يدع مجالاً للشك | Unquestionably true.
+evidently | من الواضح | Evidently, he was lying.
+fortunately | لحسن الحظ | Fortunately, nobody was hurt.
+unfortunately | لسوء الحظ | Unfortunately, it rained.
+regrettably | للأسف | Regrettably, we must close.
+surprisingly | من المدهش | Surprisingly, she agreed.
+interestingly | من المثير للاهتمام | Interestingly, men scored higher.
+ironically | من سخرية القدر | Ironically, the fire station burnt down.
+understandably | من المفهوم | Understandably, he was upset.
+inevitably | حتماً | Inevitably, prices rose.
+essentially | في الأساس | Essentially, it's a game.
+fundamentally | جوهرياً | Fundamentally wrong.
+ultimately | في نهاية المطاف | Ultimately, it's your choice.
+predictably | كما هو متوقع | Predictably, he was late.
+remarkably | بشكل لافت | Remarkably, he survived.
+significantly | بشكل ملحوظ | Significantly, no one objected.
+notably | ولا سيما | Notably, the youth vote rose.
+frankly | بصراحة | Frankly, I don't care.
+candidly | بصراحة تامة | Speaking candidly...
+honestly | بصدق | Honestly, I tried.
+hopefully | من المأمول | Hopefully, it'll work.
+ideally | في الوضع المثالي | Ideally, we'd finish today.
+theoretically | نظرياً | Theoretically possible.
+practically | عملياً / تقريباً | Practically impossible.
+strictly speaking | بالمعنى الدقيق | Strictly speaking, it's illegal.
+paradoxically | على نحو متناقض | Paradoxically, less is more.
+conversely | على العكس | Conversely, prices fell.
+incidentally | بالمناسبة | Incidentally, I met your brother.
+mercifully | لحسن الحظ / رحمةً | Mercifully, it was short.
+curiously | بشكل غريب | Curiously, no one noticed.
+tellingly | بشكل كاشف | Tellingly, he didn't reply.
+reportedly | حسبما ورد | He reportedly resigned.
+ostensibly | ظاهرياً | Ostensibly for security.
+
+## peopleC1 | Describing People (C1) | وصف الأشخاص (متقدم) | 🧑‍🎓
+articulate (person) | فصيح | An articulate speaker.
+astute | فطن | An astute businessman.
+benevolent | خيّر | A benevolent ruler.
+callous | قاسي القلب | A callous act.
+cantankerous | مشاكس | A cantankerous old man.
+complacent (person) | متهاون | A complacent government.
+condescending | متعالٍ | A condescending tone.
+dogmatic | متصلب الرأي | A dogmatic teacher.
+earnest | جاد / مخلص | An earnest young man.
+eloquent (person) | بليغ | An eloquent writer.
+erratic | متقلب / غير منتظم | Erratic behaviour.
+fastidious | دقيق جداً / متطلب | A fastidious cleaner.
+gregarious | محب للمخالطة | A gregarious host.
+headstrong | عنيد | A headstrong teenager.
+impetuous | متسرّع | An impetuous decision.
+level-headed | رزين | A level-headed leader.
+magnanimous | كريم النفس | Magnanimous in victory.
+manipulative | متلاعب | A manipulative boss.
+meek | وديع / خانع | Meek and quiet.
+obstinate | عنيد | An obstinate child.
+opinionated | متعصب لرأيه | Very opinionated.
+perceptive | ثاقب البصيرة | A perceptive observer.
+quick-witted | سريع البديهة | A quick-witted reply.
+reserved | متحفظ | Shy and reserved.
+ruthless | لا يرحم | A ruthless dictator.
+scrupulous | ضميري / أمين جداً | Scrupulous honesty.
+shrewd | ذكي / داهية | A shrewd investor.
+steadfast | ثابت / وفيّ | Steadfast support.
+tactful | لبق | A tactful reply.
+tactless | عديم اللباقة | A tactless remark.
+unassuming | متواضع | An unassuming hero.
+vindictive | انتقامي | A vindictive ex.
+volatile (person) | سريع الانفعال | A volatile temper.
+zealous | متحمس جداً | A zealous supporter.
+sycophantic | متملق | Sycophantic staff.
+altruistic | إيثاري | An altruistic act.
+aloof | منعزل / متباعد | He seems aloof.
+amiable | ودود | An amiable man.
+brash | وقح / متهور | A brash young singer.
+pompous | متعجرف | A pompous speech.
+
+## verbs4 | Sophisticated Verbs (2) | أفعال راقية (2) | 🖋️
+ameliorate | يحسّن | Ameliorate conditions.
+bolster | يدعم / يعزز | Bolster confidence.
+circumvent | يتحايل على | Circumvent the rules.
+coerce | يُكره | Coerce someone into signing.
+condone | يتغاضى عن | We can't condone violence.
+corroborate | يؤكد (بدليل) | Corroborate the story.
+curtail | يقلّص | Curtail spending.
+debunk | يدحض / يفضح زيف | Debunk a myth.
+delineate | يحدد / يرسم | Delineate the borders.
+deplore | يستنكر | Deplore the attack.
+discern | يميّز / يدرك | Discern the truth.
+dispel | يبدد | Dispel rumours.
+elicit | يستخرج / يستنبط | Elicit a response.
+emulate | يحاكي | Emulate your heroes.
+encompass | يشمل | Encompass all areas.
+entail | يستلزم | What does the job entail?
+epitomise | يجسّد | She epitomises style.
+eradicate | يستأصل | Eradicate disease.
+exemplify | يمثّل / يضرب مثلاً | This exemplifies the problem.
+expedite | يعجّل | Expedite the process.
+fabricate | يلفّق / يصنع | Fabricate evidence.
+galvanise | يحفّز / يستنهض | Galvanise support.
+hamper | يعرقل | Hamper progress.
+instigate | يحرّض / يبدأ | Instigate change.
+jeopardise | يعرّض للخطر | Jeopardise your future.
+proliferate | يتكاثر / ينتشر | Weapons proliferate.
+rectify | يصحح | Rectify the error.
+reiterate | يكرر (للتأكيد) | Reiterate the point.
+relinquish | يتخلى عن | Relinquish control.
+replenish | يعيد ملء | Replenish stocks.
+repudiate | يرفض / يتبرأ | Repudiate the claim.
+squander | يبدد | Squander money.
+stifle | يخنق | Stifle creativity.
+substantiate (prove) | يدعم بالدليل | Substantiate the claim.
+surmount | يتغلب على | Surmount obstacles.
+thwart | يُحبط | Thwart a plan.
+underpin | يدعم / يشكل أساس | Ideas underpin the policy.
+vindicate | يبرّئ / يثبت صحة | The results vindicated him.
+waive | يتنازل عن | Waive the fee.
+wield | يمارس (سلطة) | Wield power.
+
+## letters | Formal Letters & Emails | الخطابات والإيميلات الرسمية | ✉️
+Dear Sir or Madam | السيد/السيدة المحترم/ة | Dear Sir or Madam, I am writing...
+I am writing to | أكتب إليكم بخصوص | I am writing to complain about...
+with reference to | بالإشارة إلى | With reference to your letter...
+further to | إلحاقاً بـ | Further to our conversation...
+I would be grateful if | سأكون ممتناً لو | I would be grateful if you could reply.
+please find attached | مرفق طيه | Please find attached my CV.
+enclosed | مرفق (في ظرف) | Enclosed is a cheque.
+at your earliest convenience | في أقرب وقت يناسبكم | Reply at your earliest convenience.
+I look forward to hearing from you | أتطلع لسماع ردكم | I look forward to hearing from you.
+Yours faithfully | وتفضلوا بقبول فائق الاحترام (لمجهول) | Yours faithfully, Ahmed.
+Yours sincerely | مع خالص التحية (لمعلوم) | Yours sincerely, Mona.
+Kind regards | مع أطيب التحيات | Kind regards, Sara.
+I regret to inform you | يؤسفني إبلاغكم | I regret to inform you that...
+we are pleased to inform you | يسعدنا إبلاغكم | We are pleased to inform you that you passed.
+do not hesitate to contact | لا تترددوا في التواصل | Do not hesitate to contact me.
+should you require | إذا احتجتم | Should you require further information...
+I would like to express | أود أن أعبّر عن | I would like to express my concern.
+dissatisfaction | عدم الرضا | I express my dissatisfaction.
+compensation (claim) | تعويض | I request compensation.
+on behalf of | نيابة عن | On behalf of the company.
+in response to | رداً على | In response to your advert.
+regarding the matter | بخصوص هذا الأمر | Regarding the matter of fees.
+apologies for any inconvenience | نعتذر عن أي إزعاج | Apologies for any inconvenience.
+I am afraid that | أخشى أن | I am afraid that we cannot help.
+as requested | حسب الطلب | As requested, I attach the file.
+for your information | للعلم | For your information, the office is closed.
+I would appreciate it if | أقدّر لو | I would appreciate it if you replied soon.
+confirm receipt | يؤكد الاستلام | Please confirm receipt.
+outstanding (payment) | مستحق / متأخر | An outstanding invoice.
+remittance (payment) | تحويل الدفع | Send the remittance.
+
+## mindC1 | Mind & Wellbeing (C1) | العقل والرفاهية (متقدم) | 🧘‍♀️
+cognition | الإدراك | Human cognition.
+neuroplasticity | المرونة العصبية | Neuroplasticity allows learning.
+dopamine | الدوبامين | Phones release dopamine.
+serotonin | السيروتونين | Low serotonin levels.
+compulsive | قهري | Compulsive shopping.
+obsessive | وسواسي | Obsessive behaviour.
+psychosomatic | نفسي جسدي | A psychosomatic illness.
+debilitating | منهك / مُضعف | A debilitating disease.
+chronic stress | ضغط مزمن | Chronic stress harms health.
+mental fatigue | الإرهاق الذهني | Signs of mental fatigue.
+emotional exhaustion | الإنهاك العاطفي | Emotional exhaustion at work.
+gratitude journal | دفتر الامتنان | Keep a gratitude journal.
+self-compassion | التعاطف مع الذات | Practise self-compassion.
+self-sabotage | تخريب الذات | Stop self-sabotage.
+imposter syndrome | متلازمة المحتال | Many experts suffer imposter syndrome.
+perfectionism | الكمالية | Perfectionism causes stress.
+rumination | الاجترار الفكري | Rumination worsens depression.
+catastrophising | التهويل | Stop catastrophising.
+emotional regulation | تنظيم المشاعر | Learn emotional regulation.
+mindful | يقظ ذهنياً | Be mindful of your thoughts.
+introspection | الاستبطان | A moment of introspection.
+self-reflection | التأمل الذاتي | Time for self-reflection.
+wellbeing initiatives | مبادرات الرفاهية | Workplace wellbeing initiatives.
+work-related stress | ضغط العمل | Reduce work-related stress.
+cognitive behavioural therapy | العلاج المعرفي السلوكي | Try cognitive behavioural therapy.
+sleep hygiene | عادات النوم الصحية | Improve your sleep hygiene.
+circadian rhythm | الساعة البيولوجية | Disrupted circadian rhythm.
+digital detox | التخلص من السموم الرقمية | Go on a digital detox.
+flow state | حالة التدفق | Reach a flow state.
+intrinsic motivation | الدافع الداخلي | Intrinsic motivation lasts longer.
+extrinsic motivation | الدافع الخارجي | Money is extrinsic motivation.
+burn out (v.) | ينهار من الإرهاق | Don't burn out.
+peace of mind | راحة البال | Insurance gives peace of mind.
+emotional baggage | أثقال عاطفية | Carry emotional baggage.
+headspace | الحالة الذهنية | I'm not in the right headspace.
+
+## langC1 | Language & Communication (C1) | اللغة والتواصل (متقدم) | 🗣️
+connotation | دلالة إيحائية | A negative connotation.
+denotation | المعنى الحرفي | The denotation of a word.
+nuance | فارق دقيق | Subtle nuances.
+register (language) | مستوى اللغة | Formal register.
+colloquial | عامي | Colloquial expressions.
+jargon | مصطلحات متخصصة | Legal jargon.
+euphemism | تلطيف لفظي | "Passed away" is a euphemism.
+cliché | عبارة مبتذلة | Avoid clichés.
+verbose | مُسهب | A verbose writer.
+concise | موجز | Be concise.
+succinct | مختصر ومركز | A succinct summary.
+eloquence | فصاحة | Speak with eloquence.
+articulate (v.) | يعبّر بوضوح | Articulate your thoughts.
+paraphrasing | إعادة الصياغة | Practise paraphrasing.
+intonation | التنغيم | Rising intonation.
+stress (word) | النبر | Word stress.
+etymology | أصل الكلمة | The etymology of "algebra".
+loanword | كلمة مستعارة | "Coffee" is a loanword from Arabic.
+vernacular | اللغة الدارجة | In the local vernacular.
+tongue-tied | معقود اللسان | I was tongue-tied.
+eloquent speech | خطاب بليغ | An eloquent speech.
+miscommunication | سوء تواصل | Avoid miscommunication.
+non-verbal | غير لفظي | Non-verbal signals.
+active listening | الاستماع الفعّال | Practise active listening.
+rapport | علاقة ودية / تفاهم | Build rapport.
+convey meaning | ينقل المعنى | Convey meaning clearly.
+ambiguity | غموض | Avoid ambiguity.
+coherence | الترابط | Coherence and cohesion.
+cohesion | التماسك النصي | Use linkers for cohesion.
+idiomatic | اصطلاحي | Idiomatic English.
+proficient | متمكّن | Proficient in English.
+proficiency | الكفاءة | English proficiency.
+bilingualism | الثنائية اللغوية | The benefits of bilingualism.
+monolingual | أحادي اللغة | Monolingual speakers.
+polyglot | متعدد اللغات | A polyglot speaks many languages.

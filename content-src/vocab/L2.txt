@@ -1,0 +1,531 @@
+## holidays | Holidays & Travel | الإجازات والسفر | ✈️
+destination | وجهة | Sharm is a popular destination.
+flight | رحلة طيران | The flight was long.
+book | يحجز | Book a room online.
+booking | حجز | I have a booking.
+reservation | حجز مسبق | A table reservation.
+check in | يسجل الوصول | Check in at the hotel.
+check out | يغادر الفندق | Check out at noon.
+luggage | أمتعة | Heavy luggage.
+backpack | حقيبة ظهر | A small backpack.
+guide | مرشد | The tour guide was funny.
+tour | جولة | A city tour.
+sightseeing | مشاهدة المعالم | We went sightseeing.
+souvenir | تذكار | A souvenir from Luxor.
+view | منظر | A sea view.
+resort | منتجع | A beach resort.
+coast | ساحل | The north coast.
+island | جزيرة | A small island.
+lake | بحيرة | A quiet lake.
+forest | غابة | A dark forest.
+hill | تل | Climb the hill.
+valley | وادٍ | The Valley of the Kings.
+abroad | خارج البلاد | Study abroad.
+visa | تأشيرة | I need a visa.
+border | حدود | Cross the border.
+customs | الجمارك | Go through customs.
+departure | مغادرة | Departure time is 6 pm.
+arrival | وصول | Arrival is at 9.
+delay | تأخير | A two-hour delay.
+cancel | يلغي | They cancelled the flight.
+gate | بوابة | Gate number 5.
+boarding pass | بطاقة صعود | Show your boarding pass.
+return ticket | تذكرة ذهاب وعودة | A return ticket to Aswan.
+single ticket | تذكرة ذهاب فقط | A single ticket, please.
+platform | رصيف القطار | Platform 3.
+pack | يحزم | Pack your bag.
+unpack | يفرغ الحقيبة | Unpack your clothes.
+sunbathe | يأخذ حمام شمس | We sunbathed on the beach.
+explore | يستكشف | Explore the old city.
+adventure | مغامرة | A desert adventure.
+crowded | مزدحم | The beach was crowded.
+peaceful | هادئ ومريح | A peaceful village.
+amazing | مذهل | The view was amazing.
+famous | مشهور | A famous place.
+ancient | قديم (أثري) | Ancient temples.
+local | محلي | Local food.
+
+## restaurant | Eating Out | الأكل في المطاعم | 🍽️
+menu | قائمة الطعام | Can I see the menu?
+waitress | نادلة | The waitress was kind.
+bill | فاتورة | Can we have the bill?
+tip | بقشيش | Leave a tip.
+starter | مقبلات | A soup as a starter.
+main course | الطبق الرئيسي | Fish for the main course.
+dessert | حلوى (تحلية) | Ice cream for dessert.
+dish | طبق (أكلة) | A traditional dish.
+grilled | مشوي | Grilled fish.
+fried | مقلي | Fried chicken.
+roasted | محمّر | Roasted meat.
+boiled | مسلوق | Boiled eggs.
+raw | نيء | Raw vegetables.
+vegetarian | نباتي | A vegetarian meal.
+portion | حصة | A big portion.
+takeaway | تيك أواي | Let's get a takeaway.
+order | طلب | Can I take your order?
+serve | يقدم | They serve breakfast.
+tasty | لذيذ | Tasty food.
+bitter | مر | Bitter coffee.
+sour | حامض | Sour lemon.
+fresh juice | عصير فريش | Fresh mango juice.
+steak | ستيك | A steak with chips.
+chips | بطاطس مقلية | Fish and chips.
+burger | برجر | A beef burger.
+noodles | نودلز | Chinese noodles.
+seafood | مأكولات بحرية | Seafood in Alex.
+prawns | جمبري | Grilled prawns.
+napkin | منديل | A paper napkin.
+straw | شفاطة | Juice with a straw.
+cutlery | أدوات المائدة | Clean cutlery.
+complain | يشتكي | He complained about the food.
+recommend | يوصي | What do you recommend?
+special | طبق اليوم / خاص | Today's special.
+fast food | الوجبات السريعة | Fast food is unhealthy.
+full up | شبعان | I'm full up.
+appetite | شهية | I have no appetite.
+cafeteria | كافيتريا | The school cafeteria.
+buffet | بوفيه | An open buffet.
+dinner party | حفلة عشاء | We had a dinner party.
+
+## city | City Life | الحياة في المدينة | 🌆
+centre | مركز / وسط | The city centre.
+square | ميدان | Tahrir Square.
+building | مبنى | A tall building.
+tower | برج | Cairo Tower.
+neighbourhood | حي | A quiet neighbourhood.
+area | منطقة | A busy area.
+suburb | ضاحية | We live in a suburb.
+pavement | رصيف | Walk on the pavement.
+crossing | معبر مشاة | Use the crossing.
+car park | موقف سيارات | The car park is full.
+petrol station | محطة بنزين | Stop at the petrol station.
+post office | مكتب البريد | Go to the post office.
+police station | قسم الشرطة | Near the police station.
+town hall | مبنى البلدية | The town hall.
+shopping centre | مركز تسوق | A new shopping centre.
+department store | متجر كبير متعدد الأقسام | A big department store.
+underground | مترو الأنفاق | Take the underground.
+noise | ضوضاء | Too much noise.
+pollution | تلوث | Air pollution.
+population | عدد السكان | A big population.
+resident | ساكن | Local residents.
+citizen | مواطن | A good citizen.
+crowd | حشد | A big crowd.
+rush hour | ساعة الذروة | Traffic at rush hour.
+traffic jam | زحمة مرور | We were stuck in a traffic jam.
+public | عام | Public transport.
+private | خاص | A private school.
+modern | حديث | Modern buildings.
+old-fashioned | قديم الطراز | An old-fashioned café.
+lively | حيوي / مفعم بالحياة | A lively street.
+convenient | مريح / مناسب | Very convenient.
+expensive area | منطقة غالية | Zamalek is an expensive area.
+rent | إيجار / يستأجر | Rent a flat.
+landlord | المالك (المؤجر) | Call the landlord.
+apartment | شقة | A two-bedroom apartment.
+lift | مصعد | Take the lift.
+floor | دور | We live on the third floor.
+downstairs | بالأسفل | He's downstairs.
+upstairs | بالأعلى | Go upstairs.
+countryside | الريف | Life in the countryside.
+
+## education | Education | التعليم | 🎓
+education | تعليم | Education is important.
+primary school | مدرسة ابتدائية | My son is in primary school.
+secondary school | مدرسة ثانوية | Secondary school students.
+university | جامعة | Cairo University.
+college | كلية | A college student.
+subject | مادة دراسية | My favourite subject.
+history | تاريخ | I love history.
+geography | جغرافيا | A geography lesson.
+physics | فيزياء | Physics is hard.
+chemistry | كيمياء | A chemistry lab.
+biology | أحياء | Biology class.
+term | فصل دراسي | The first term.
+timetable | جدول | The school timetable.
+break | فسحة / استراحة | A short break.
+uniform | زي مدرسي | A blue uniform.
+pupil | تلميذ | A clever pupil.
+headteacher | ناظر المدرسة | The headteacher is strict.
+grade | درجة / صف | Good grades.
+mark | درجة | Full marks.
+pass | ينجح | Pass the exam.
+fail | يرسب | Don't fail.
+revise | يراجع | Revise for the test.
+memorise | يحفظ | Memorise the words.
+practise | يتدرب | Practise speaking.
+mistake | خطأ | A small mistake.
+correct | يصحح / صحيح | Correct your mistakes.
+improve | يحسّن | Improve your English.
+knowledge | معرفة | General knowledge.
+skill | مهارة | A useful skill.
+course | دورة | An English course.
+certificate | شهادة | A certificate of attendance.
+degree | شهادة جامعية | A degree in medicine.
+graduate | يتخرج | Graduate from university.
+lecture | محاضرة | A long lecture.
+dictionary | قاموس | Use a dictionary.
+explain | يشرح | Explain the rule.
+attend | يحضر | Attend the class.
+absent | غائب | He was absent.
+present | حاضر | All students are present.
+project | مشروع | A science project.
+
+## work2 | At Work | في العمل | 💼
+employee | موظف | A new employee.
+employer | صاحب العمل | A good employer.
+colleague | زميل | My colleagues are friendly.
+staff | طاقم العمل | The hotel staff.
+meeting | اجتماع | A meeting at ten.
+interview | مقابلة | A job interview.
+apply | يتقدم لوظيفة | Apply for the job.
+application | طلب | Fill in the application.
+CV | سيرة ذاتية | Send your CV.
+experience | خبرة | Work experience.
+earn | يكسب | He earns a lot.
+wage | أجر | A low wage.
+full-time | دوام كامل | A full-time job.
+part-time | دوام جزئي | A part-time job.
+shift | وردية | The night shift.
+overtime | عمل إضافي | Work overtime.
+retire | يتقاعد | Retire at sixty.
+hire | يوظف | They hired me.
+fire | يفصل | He was fired.
+quit | يستقيل | She quit her job.
+promotion | ترقية | He got a promotion.
+career | مسيرة مهنية | A long career.
+task | مهمة | A difficult task.
+deadline | موعد نهائي | Meet the deadline.
+report | تقرير | Write a report.
+customer service | خدمة العملاء | Call customer service.
+uniform (work) | زي العمل | Nurses wear a uniform.
+skilled | ماهر | A skilled worker.
+unemployed | عاطل | He's unemployed.
+busy day | يوم مشغول | I had a busy day.
+responsible | مسؤول | Be responsible.
+organise | ينظم | Organise the files.
+manage | يدير | Manage a team.
+reception | الاستقبال | Ask at reception.
+printer | طابعة | The printer is broken.
+photocopy | نسخة / يصور | Photocopy the page.
+contract | عقد | Sign the contract.
+holiday leave | إجازة | Annual leave.
+sick leave | إجازة مرضية | He's on sick leave.
+commute | يتنقل للعمل | I commute by metro.
+
+## nature | Nature & Environment | الطبيعة والبيئة | 🌳
+nature | طبيعة | I love nature.
+environment | بيئة | Protect the environment.
+plant | نبات / يزرع | Plant a tree.
+grass | عشب | Green grass.
+leaf | ورقة شجر | A yellow leaf.
+leaves | أوراق الشجر | Leaves fall in autumn.
+branch | غصن | A tree branch.
+root | جذر | Deep roots.
+seed | بذرة | Plant the seeds.
+rock | صخرة | A big rock.
+stone | حجر | A small stone.
+earth | الأرض / التربة | The Earth is round.
+air | هواء | Fresh air.
+fire | نار | Don't play with fire.
+ocean | محيط | The Atlantic Ocean.
+wave | موجة | Big waves.
+oasis | واحة | Siwa Oasis.
+cave | كهف | A dark cave.
+field | حقل | A wheat field.
+wildlife | الحياة البرية | Protect wildlife.
+insect | حشرة | A small insect.
+recycle | يعيد التدوير | Recycle plastic.
+plastic | بلاستيك | Plastic bottles.
+waste | نفايات / يهدر | Don't waste water.
+litter | قمامة ملقاة | Don't drop litter.
+energy | طاقة | Solar energy.
+electricity | كهرباء | Save electricity.
+protect | يحمي | Protect animals.
+destroy | يدمر | Don't destroy nature.
+clean up | ينظف | Clean up the beach.
+planet | كوكب | Our planet.
+climate | مناخ | A hot climate.
+dry | جاف | A dry desert.
+heat | حرارة | The summer heat.
+natural | طبيعي | Natural beauty.
+sunrise | شروق | A beautiful sunrise.
+sunset | غروب | Watch the sunset.
+star | نجم | Bright stars.
+space | الفضاء | Travel to space.
+camp | مخيم / يخيم | Camp in the desert.
+
+## media | Entertainment & Media | الترفيه والإعلام | 🎬
+entertainment | ترفيه | Family entertainment.
+programme | برنامج | A TV programme.
+series | مسلسل | A Ramadan series.
+episode | حلقة | The last episode.
+channel | قناة | Change the channel.
+news | الأخبار | Watch the news.
+documentary | فيلم وثائقي | A documentary about animals.
+comedy | كوميدي | A funny comedy.
+horror film | فيلم رعب | I hate horror films.
+action film | فيلم أكشن | An action film.
+cartoon | كارتون | Kids watch cartoons.
+actress | ممثلة | A famous actress.
+star | نجم | A movie star.
+director | مخرج | The film director.
+audience | جمهور | The audience clapped.
+stage | خشبة المسرح | On stage.
+show | عرض | A great show.
+advert | إعلان | A TV advert.
+radio | راديو | Listen to the radio.
+podcast | بودكاست | A useful podcast.
+social media | وسائل التواصل | I use social media.
+post | منشور / ينشر | Post a photo.
+follower | متابع | He has many followers.
+like (social) | إعجاب | Give it a like.
+share | يشارك | Share the video.
+comment | تعليق | Write a comment.
+famous person | شخص مشهور | Meet a famous person.
+celebrity | مشهور / نجم | A celebrity wedding.
+band | فرقة موسيقية | A rock band.
+singer-songwriter | مغنٍ وكاتب أغانٍ | A talented singer-songwriter.
+album | ألبوم | A new album.
+ticket office | شباك التذاكر | Buy at the ticket office.
+exciting | مثير | An exciting match.
+scary | مخيف | A scary film.
+romantic | رومانسي | A romantic story.
+character (film) | شخصية | The main character.
+ending | نهاية | A happy ending.
+review | مراجعة / نقد | A good review.
+screen time | وقت الشاشة | Too much screen time.
+subscribe | يشترك | Subscribe to the channel.
+
+## past | Irregular Past Verbs | أفعال ماضية شاذة | ⏪
+went | ذهب (go) | I went to Alex yesterday.
+came | جاء (come) | She came late.
+saw | رأى (see) | I saw a film.
+ate | أكل (eat) | We ate fish.
+drank | شرب (drink) | He drank tea.
+had | كان لديه (have) | I had a cold.
+did | فعل (do) | I did my homework.
+made | صنع (make) | Mum made a cake.
+took | أخذ (take) | I took a photo.
+gave | أعطى (give) | He gave me a gift.
+got | حصل (get) | I got a new phone.
+bought | اشترى (buy) | I bought a shirt.
+brought | أحضر (bring) | She brought food.
+thought | فكّر (think) | I thought so.
+taught | درّس (teach) | He taught us maths.
+caught | أمسك (catch) | I caught the bus.
+found | وجد (find) | I found my key.
+lost | فقد (lose) | I lost my wallet.
+left | غادر / ترك (leave) | We left early.
+met | قابل (meet) | I met Ali.
+said | قال (say) | He said hello.
+told | أخبر (tell) | She told me a secret.
+knew | عرف (know) | I knew the answer.
+wrote | كتب (write) | I wrote a letter.
+read (past) | قرأ (read) | I read the book last week.
+spoke | تحدّث (speak) | We spoke English.
+sang | غنّى (sing) | They sang a song.
+swam | سبح (swim) | I swam in the sea.
+ran | جرى (run) | He ran fast.
+sat | جلس (sit) | I sat next to her.
+stood | وقف (stand) | We stood in line.
+slept | نام (sleep) | I slept well.
+woke | استيقظ (wake) | I woke at six.
+felt | شعر (feel) | I felt tired.
+heard | سمع (hear) | I heard a noise.
+paid | دفع (pay) | I paid ten pounds.
+sold | باع (sell) | He sold his car.
+sent | أرسل (send) | I sent an email.
+spent | أنفق / قضى (spend) | We spent a week there.
+began | بدأ (begin) | The film began at 8.
+broke | كسر (break) | I broke a glass.
+chose | اختار (choose) | She chose red.
+drove | قاد (drive) | Dad drove us.
+flew | طار (fly) | We flew to Dubai.
+forgot | نسي (forget) | I forgot my bag.
+grew | نما (grow) | The tree grew tall.
+won | فاز (win) | We won the match.
+understood | فهم (understand) | I understood everything.
+became | أصبح (become) | He became a doctor.
+fell | وقع (fall) | I fell down.
+put (past) | وضع (put) | I put it on the table.
+cost (past) | كلّف (cost) | It cost a lot.
+
+## phrasal1 | Easy Phrasal Verbs | أفعال مركبة سهلة | 🔗
+look for | يبحث عن | I'm looking for my keys.
+look after | يعتني بـ | Look after your sister.
+look at | ينظر إلى | Look at this picture.
+find out | يكتشف | Find out the answer.
+give up | يستسلم / يقلع | Don't give up.
+give back | يعيد | Give back my pen.
+come back | يعود | Come back soon.
+go out | يخرج | Let's go out tonight.
+go back | يرجع | Go back home.
+sit down | يجلس | Please sit down.
+stand up | يقف | Stand up, please.
+pick up | يلتقط / يُقِلّ | Pick me up at 5.
+put on (clothes) | يرتدي | Put on your coat.
+turn up | يرفع الصوت / يظهر | Turn up the music.
+turn down | يخفض / يرفض | Turn down the TV.
+fill in | يملأ (استمارة) | Fill in the form.
+write down | يدوّن | Write down the number.
+hurry up | يستعجل | Hurry up! We're late.
+grow up | يكبر | I grew up in Tanta.
+wake (someone) up | يوقظ | Wake me up at 7.
+get up early | يستيقظ مبكراً | I get up early.
+call back | يعاود الاتصال | I'll call you back.
+come in | يدخل | Come in, please.
+go on | يستمر | Go on, I'm listening.
+throw away | يرمي | Throw away the rubbish.
+try out | يجرب | Try out the new game.
+set off | ينطلق | We set off at dawn.
+run out of | ينفد منه | We ran out of milk.
+get on with | يتفاهم مع | I get on with my brother.
+break down | يتعطل | The car broke down.
+
+## adverbs | Adverbs & Linkers (A2) | الظروف وأدوات بسيطة | 🧩
+actually | في الواقع | Actually, I'm a teacher.
+almost | تقريباً | It's almost 5.
+already | بالفعل | I've already eaten.
+yet | بعد / حتى الآن | Not yet.
+just | للتو / فقط | I've just arrived.
+still | لا يزال | He's still asleep.
+soon | قريباً | See you soon.
+later | لاحقاً | Call me later.
+ago | منذ | Two years ago.
+recently | مؤخراً | I've been busy recently.
+suddenly | فجأة | Suddenly, it rained.
+finally | أخيراً | Finally, we arrived.
+probably | على الأرجح | It'll probably rain.
+maybe | ربما | Maybe tomorrow.
+perhaps | لعل / ربما | Perhaps you're right.
+really | حقاً | I really like it.
+quite | إلى حد ما | Quite good.
+enough | بما يكفي | Old enough.
+because | لأن | I stayed home because I was ill.
+so | لذلك | I was tired, so I slept.
+if | إذا | If it rains, we'll stay home.
+when (conj.) | عندما | When I was young...
+while | بينما | While I was cooking...
+also | أيضاً | She also sings.
+either | أيضاً (في النفي) / أي من | I don't like it either.
+both | كلا | Both answers are right.
+anyway | على أي حال | Anyway, let's go.
+of course | بالطبع | Of course you can.
+for example | على سبيل المثال | Fruit, for example apples.
+instead | بدلاً من ذلك | Have tea instead.
+especially | خاصةً | I love fruit, especially mango.
+together with | مع | Together with friends.
+outdoors | في الهواء الطلق | Play outdoors.
+abroad (adv.) | بالخارج | Live abroad.
+everywhere | في كل مكان | I looked everywhere.
+somewhere | في مكان ما | It's somewhere here.
+anywhere | في أي مكان | I can't find it anywhere.
+nowhere | لا مكان | Nowhere to go.
+once upon a time | ذات مرة | Once upon a time, there was a king.
+in the end | في النهاية | In the end, we won.
+
+## relations | Relationships & Social Life | العلاقات والحياة الاجتماعية | 🤝
+relationship | علاقة | A good relationship.
+best friend | أعز صديق | She's my best friend.
+classmate | زميل الدراسة | My classmate helped me.
+guest | ضيف | We have guests.
+host | مضيف | A good host.
+invite | يدعو | Invite your friends.
+invitation | دعوة | A wedding invitation.
+wedding | زفاف | A big wedding.
+engaged | مخطوب | They're engaged.
+married | متزوج | He's married.
+single | أعزب | She's single.
+divorced | مطلق | They're divorced.
+bride | عروس | A beautiful bride.
+groom | عريس | The groom is nervous.
+celebrate | يحتفل | Celebrate Eid.
+celebration | احتفال | A big celebration.
+congratulations | مبروك | Congratulations!
+feast | وليمة / عيد | The Eid feast.
+visit | زيارة | A short visit.
+argue | يتجادل | They argue a lot.
+argument | جدال | A big argument.
+agree | يوافق | I agree with you.
+disagree | يختلف | I disagree.
+apologise | يعتذر | Apologise to her.
+forgive | يسامح | Please forgive me.
+trust | يثق / ثقة | I trust you.
+promise | يعد / وعد | I promise.
+secret | سر | Keep a secret.
+support | يدعم | Support your friends.
+care about | يهتم بـ | I care about you.
+get married | يتزوج | They got married in May.
+fall in love | يقع في الحب | He fell in love.
+make friends | يكوّن صداقات | Make new friends.
+keep in touch | يبقى على تواصل | Keep in touch!
+get together | يجتمع | Let's get together.
+introduce | يقدّم / يعرّف | Let me introduce my friend.
+greet | يحيّي | Greet your guests.
+hug | عناق / يعانق | Give me a hug.
+kiss | قبلة / يقبّل | A kiss on the cheek.
+shake hands | يصافح | Shake hands.
+
+## house2 | Home Life & Objects | الحياة في المنزل والأدوات | 🛋️
+furniture | أثاث | New furniture.
+curtain | ستارة | Close the curtains.
+balcony | شرفة | Sit on the balcony.
+garage | جراج | The car is in the garage.
+heater | دفاية | Turn on the heater.
+air conditioner | مكيف | The air conditioner is on.
+fan | مروحة | Turn on the fan.
+tap | صنبور | Turn off the tap.
+sink | حوض | Dishes in the sink.
+toilet | مرحاض | Where's the toilet?
+shower curtain | ستارة الحمام | A blue shower curtain.
+drawer | درج | It's in the top drawer.
+wardrobe | دولاب ملابس | Hang it in the wardrobe.
+armchair | كرسي بذراعين | A comfortable armchair.
+bookcase | مكتبة (رفوف) | A tall bookcase.
+light bulb | لمبة | Change the light bulb.
+socket | مقبس كهرباء | Plug it into the socket.
+plug | قابس | Pull out the plug.
+remote control | ريموت | Where's the remote control?
+vase | مزهرية | A vase of flowers.
+candle | شمعة | Light a candle.
+hanger | شماعة | A clothes hanger.
+scissors | مقص | Cut it with scissors.
+tape | شريط لاصق | Sticky tape.
+torch | كشاف | Use a torch.
+ladder | سلم خشبي | Climb the ladder.
+hammer | شاكوش | A hammer and nails.
+nail | مسمار / ظفر | Hit the nail.
+rope | حبل | A long rope.
+lock | قفل / يقفل | Lock the door.
+doorbell | جرس الباب | Ring the doorbell.
+neighbourhood shop | دكان الحي | The corner shop.
+move house | ينتقل لمنزل جديد | We moved house last year.
+decorate | يزيّن / يدهن | Decorate the room.
+comfortable | مريح | A comfortable bed.
+cosy | دافئ ومريح | A cosy room.
+spacious | واسع | A spacious flat.
+furnished | مفروش | A furnished flat.
+
+## money2 | Money & Banking | المال والبنوك | 💳
+coin | عملة معدنية | A ten-pound coin.
+note (money) | ورقة نقدية | A hundred-pound note.
+borrow | يستعير / يقترض | Can I borrow some money?
+lend | يُقرض / يُعير | Lend me your pen.
+owe | يدين بـ | I owe you ten pounds.
+afford | يقدر على تحمّل التكلفة | I can't afford a car.
+budget | ميزانية | A small budget.
+bank account | حساب بنكي | Open a bank account.
+ATM | ماكينة صراف | Use the ATM.
+withdraw | يسحب | Withdraw cash.
+credit card | بطاقة ائتمان | Pay by credit card.
+bargain | صفقة رابحة / يفاصل | It's a bargain!
+waste money | يهدر المال | Don't waste money.
+price tag | بطاقة السعر | Look at the price tag.
+free of charge | مجاناً | Delivery is free of charge.
+refund | استرداد المال | Can I get a refund?
+exchange | يستبدل / صرف | Exchange the shirt.
+currency | عملة | Foreign currency.
+dollar | دولار | Ten dollars.
+pocket money | مصروف | My weekly pocket money.
+rich (wealth) | ثري | A rich country.

@@ -1,0 +1,525 @@
+## opinion | Expressing Opinions | التعبير عن الرأي | 🗨️
+argue | يجادل | Some people argue that school is too long.
+argument (reason) | حجة | A strong argument.
+claim | ادعاء / يدّعي | The claim is false.
+believe | يعتقد | I believe it's wrong.
+belief | اعتقاد | A common belief.
+assume | يفترض | Don't assume anything.
+assumption | افتراض | A wrong assumption.
+convince | يقنع | Convince me.
+convinced | مقتنع | I'm convinced.
+doubt | شك / يشك | I doubt it.
+doubtful | مشكوك فيه | It's doubtful.
+certain | متأكد | I'm certain.
+obvious | واضح | It's obvious.
+clearly | بوضوح | Clearly, it's a problem.
+debate | مناظرة / يناقش | A heated debate.
+controversial | مثير للجدل | A controversial topic.
+viewpoint | وجهة نظر | A different viewpoint.
+perspective | منظور | From a new perspective.
+stance | موقف | His stance on the issue.
+support (idea) | يؤيد | I support this idea.
+oppose | يعارض | They oppose the plan.
+in favour of | مؤيد لـ | I'm in favour of it.
+against | ضد | I'm against it.
+pros and cons | المزايا والعيوب | Weigh the pros and cons.
+on the one hand | من ناحية | On the one hand, it's cheap.
+on the other hand | من ناحية أخرى | On the other hand, it's slow.
+personally | شخصياً | Personally, I disagree.
+as far as I'm concerned | فيما يخصني | As far as I'm concerned, it's fine.
+to be honest | بصراحة | To be honest, I don't know.
+it seems to me | يبدو لي | It seems to me that he's right.
+I'd say | أقول إن | I'd say it's a good idea.
+reasonable argument | حجة منطقية | That's a reasonable argument.
+valid | صالح / وجيه | A valid point.
+point | نقطة | That's a good point.
+justify | يبرر | Justify your answer.
+evidence-based | قائم على الدليل | Evidence-based opinions.
+biased | متحيز | A biased report.
+objective | موضوعي | Be objective.
+subjective | ذاتي | A subjective opinion.
+neutral | محايد | Stay neutral.
+
+## crimes2 | Crime & Punishment (B2) | الجريمة والعقاب (فوق المتوسط) | 🔒
+offence | جُنحة / مخالفة | A minor offence.
+commit a crime | يرتكب جريمة | Commit a serious crime.
+rehabilitation | إعادة التأهيل | Rehabilitation of prisoners.
+reoffend | يعود للجريمة | Many prisoners reoffend.
+deterrent | رادع | Prison is a deterrent.
+sentence (prison) | مدة الحكم | A long sentence.
+life sentence | السجن المؤبد | He got a life sentence.
+on parole | إفراج مشروط | Released on parole.
+probation | مراقبة قضائية | Two years' probation.
+custody | حجز / حضانة | In police custody.
+inmate | سجين | Prison inmates.
+cell (prison) | زنزانة | A small cell.
+juvenile | حدث (قاصر) | Juvenile crime.
+cybercrime | جريمة إلكترونية | Cybercrime is rising.
+identity theft | سرقة الهوية | A victim of identity theft.
+assault | اعتداء | Physical assault.
+burglary | سطو على منزل | A burglary at night.
+mugging | سرقة بالإكراه | A mugging in the street.
+arson | حرق متعمد | Arson attack.
+forgery | تزوير | Passport forgery.
+blackmail | ابتزاز | Blackmail is a crime.
+drug dealing | تجارة المخدرات | Arrested for drug dealing.
+law enforcement | تنفيذ القانون | Law enforcement agencies.
+crime scene | مسرح الجريمة | Police at the crime scene.
+fingerprint | بصمة | Fingerprints on the glass.
+DNA evidence | دليل الحمض النووي | DNA evidence proved it.
+detective | محقق | A clever detective.
+interrogate | يستجوب | Interrogate the suspect.
+alibi | حجة غياب | He had an alibi.
+convict | يدين / مُدان | Convict the criminal.
+acquit | يبرّئ | The jury acquitted him.
+appeal | استئناف | Lose an appeal.
+plead guilty | يقر بالذنب | He pleaded guilty.
+legal system | النظام القانوني | The legal system is slow.
+capital punishment | الإعدام | Abolish capital punishment.
+crime wave | موجة جرائم | A crime wave in the city.
+surveillance | مراقبة | Video surveillance.
+lenient | متساهل | A lenient sentence.
+harsh | قاسٍ | A harsh punishment.
+corrupt | فاسد | A corrupt official.
+
+## environment3 | Environment (B2) | البيئة (فوق المتوسط) | ♻️
+biodiversity | التنوع البيولوجي | Protect biodiversity.
+ecosystem | نظام بيئي | A fragile ecosystem.
+deforestation | إزالة الغابات | Deforestation in the Amazon.
+desertification | التصحر | Desertification threatens farms.
+carbon footprint | البصمة الكربونية | Reduce your carbon footprint.
+fossil fuels | الوقود الأحفوري | Stop burning fossil fuels.
+emissions (CO2) | انبعاثات | Cut CO2 emissions.
+renewable sources | مصادر متجددة | Renewable sources of energy.
+conservation | الحفاظ على البيئة | Wildlife conservation.
+conserve | يحافظ على | Conserve energy.
+environmentalist | ناشط بيئي | A famous environmentalist.
+contaminate | يلوث | Contaminated water.
+toxic | سام | Toxic waste.
+landfill | مكب نفايات مدفون | Landfill sites are full.
+biodegradable | قابل للتحلل | Biodegradable bags.
+single-use plastic | بلاستيك يستخدم مرة واحدة | Ban single-use plastic.
+ozone layer | طبقة الأوزون | Damage to the ozone layer.
+acid rain | المطر الحمضي | Acid rain kills trees.
+extreme weather | طقس متطرف | More extreme weather.
+heatwave | موجة حارة | A deadly heatwave.
+wildfire | حريق غابات | Wildfires in California.
+ice cap | الغطاء الجليدي | Melting ice caps.
+rising sea levels | ارتفاع منسوب البحار | Rising sea levels threaten Alexandria.
+coastal erosion | تآكل السواحل | Coastal erosion is serious.
+irrigation | ري | Modern irrigation.
+water scarcity | ندرة المياه | Water scarcity in Africa.
+dam | سد | The High Dam.
+emission targets | أهداف الانبعاثات | Meet emission targets.
+green energy | الطاقة الخضراء | Invest in green energy.
+solar panel | لوح شمسي | Install solar panels.
+wind turbine | توربين رياح | Wind turbines in Zafarana.
+sustainability | الاستدامة | Focus on sustainability.
+environmentally friendly | صديق للبيئة | Environmentally friendly cars.
+endangered species | الأنواع المهددة | Save endangered species.
+poaching | الصيد الجائر | Stop elephant poaching.
+overfishing | الصيد المفرط | Overfishing harms the sea.
+pesticide | مبيد حشري | Harmful pesticides.
+fertiliser | سماد | Chemical fertiliser.
+natural resources | الموارد الطبيعية | Protect natural resources.
+irreversible | لا رجعة فيه | Irreversible damage.
+
+## health2 | Health & Lifestyle (B2) | الصحة ونمط الحياة | 🧘
+sedentary | خامل / قليل الحركة | A sedentary lifestyle.
+physical activity | نشاط بدني | Regular physical activity.
+nutritional | غذائي | Nutritional value.
+deficiency | نقص | Vitamin deficiency.
+immune system | جهاز المناعة | A strong immune system.
+metabolism | الأيض | A fast metabolism.
+cholesterol | كوليسترول | High cholesterol.
+sleep deprivation | الحرمان من النوم | Effects of sleep deprivation.
+insomnia | أرق | Suffering from insomnia.
+fatigue | إجهاد | Chronic fatigue.
+addiction | إدمان | Drug addiction.
+substance abuse | تعاطي المخدرات | Substance abuse programmes.
+alcohol | كحول | Avoid alcohol.
+moderation | اعتدال | Eat in moderation.
+wellness | العافية | A wellness centre.
+holistic | شامل | A holistic approach.
+meditation | تأمل | Meditation reduces stress.
+mindfulness | اليقظة الذهنية | Practise mindfulness.
+therapy | علاج نفسي / طبيعي | Physical therapy.
+therapist | معالج | See a therapist.
+life-threatening | يهدد الحياة | A life-threatening disease.
+vulnerable | ضعيف / معرض للخطر | Vulnerable groups.
+outbreak | تفشٍ | An outbreak of cholera.
+hygiene | النظافة الشخصية | Personal hygiene.
+genetic disease | مرض وراثي | A rare genetic disease.
+hereditary | وراثي | A hereditary condition.
+cardiovascular | قلبي وعائي | Cardiovascular disease.
+obese | مصاب بالسمنة | Obese children.
+body mass index | مؤشر كتلة الجسم | Check your body mass index.
+fitness level | مستوى اللياقة | Improve your fitness level.
+nutrition label | ملصق القيمة الغذائية | Read the nutrition label.
+supplement | مكمل غذائي | Vitamin supplements.
+dehydration | جفاف (الجسم) | Signs of dehydration.
+cure-all | علاج لكل داء | There's no cure-all.
+alternative medicine | الطب البديل | Herbal alternative medicine.
+side-effect-free | بلا آثار جانبية | No drug is side-effect-free.
+healthy eating | الأكل الصحي | Promote healthy eating.
+life span | مدة الحياة | Longer life span.
+ageing | الشيخوخة | The ageing population.
+wellbeing (mental) | الصحة النفسية | Employee wellbeing.
+
+## work3 | The Modern Workplace | بيئة العمل الحديثة | 🏢
+gig economy | اقتصاد العمل الحر | Drivers in the gig economy.
+remote team | فريق عن بعد | Managing a remote team.
+hybrid working | العمل الهجين | Hybrid working is popular.
+productivity | الإنتاجية | Increase productivity.
+performance review | تقييم الأداء | An annual performance review.
+appraisal | تقييم | Staff appraisal.
+incentive | حافز | Financial incentives.
+bonus | مكافأة | A year-end bonus.
+perks | امتيازات | Job perks.
+workforce | القوى العاملة | A skilled workforce.
+labour market | سوق العمل | The labour market is tough.
+employability | قابلية التوظيف | Improve your employability.
+soft skills | المهارات الشخصية | Communication is a soft skill.
+leadership | قيادة | Strong leadership.
+delegate | يفوّض | Delegate tasks.
+collaborate | يتعاون | Collaborate with others.
+collaboration | تعاون | Team collaboration.
+initiative | مبادرة | Take the initiative.
+accountability | المساءلة | Accountability at work.
+transparency | الشفافية | Transparency in decisions.
+workplace culture | ثقافة العمل | A positive workplace culture.
+discrimination at work | التمييز في العمل | Fight discrimination at work.
+harassment | تحرش / مضايقة | Workplace harassment.
+trade union | نقابة عمالية | Join a trade union.
+strike | إضراب | Workers went on strike.
+minimum wage | الحد الأدنى للأجور | Raise the minimum wage.
+headhunt | يستقطب كفاءات | She was headhunted.
+probation period | فترة اختبار | A three-month probation period.
+notice period | فترة الإخطار | A one-month notice period.
+job description | الوصف الوظيفي | Read the job description.
+skill set | مجموعة المهارات | A wide skill set.
+career change | تغيير المسار المهني | A mid-life career change.
+upskill | يطوّر مهاراته | Upskill your staff.
+outsource | يسند لجهة خارجية | Outsource IT services.
+entrepreneurial | ريادي | An entrepreneurial spirit.
+networking | بناء العلاقات المهنية | Networking events.
+mentor | مرشد / موجّه | Find a mentor.
+workaholic | مدمن عمل | He's a workaholic.
+corporate | مؤسسي | Corporate life.
+commission | عمولة | Earn commission on sales.
+
+## science2 | Science & Research (B2) | العلوم والبحث | 🧪
+hypothesis | فرضية | Test the hypothesis.
+analyse | يحلل | Analyse the data.
+analysis | تحليل | Data analysis.
+conclusion | استنتاج | Draw a conclusion.
+findings | نتائج البحث | The findings show...
+survey (research) | مسح / استطلاع | A national survey.
+sample | عينة | A large sample.
+participant | مشارك | 100 participants.
+variable | متغير | Control the variables.
+significant | ذو دلالة / كبير | A significant increase.
+statistics | إحصاءات | Official statistics.
+percentage | نسبة مئوية | A high percentage.
+proportion | نسبة | A large proportion.
+majority | أغلبية | The majority agree.
+minority | أقلية | A small minority.
+average | متوسط | Above average.
+trend | اتجاه | A growing trend.
+phenomenon | ظاهرة | A natural phenomenon.
+species (biology) | نوع | A new species.
+evolution | التطور | The theory of evolution.
+gene | جين | Genes affect height.
+DNA | الحمض النووي | DNA testing.
+cell division | انقسام الخلايا | Study cell division.
+molecule | جزيء | A water molecule.
+element | عنصر | Chemical elements.
+compound | مركّب | A chemical compound.
+reaction (chemical) | تفاعل | A chemical reaction.
+physics law | قانون فيزيائي | Newton's physics laws.
+energy source | مصدر طاقة | A clean energy source.
+radiation | إشعاع | Exposure to radiation.
+orbit | مدار / يدور | Orbit the Earth.
+solar system | المجموعة الشمسية | Our solar system.
+universe | الكون | The universe is vast.
+peer review | مراجعة الأقران | Peer-reviewed research.
+publish findings | ينشر النتائج | Publish findings in a journal.
+journal | مجلة علمية | A scientific journal.
+breakthrough discovery | اكتشاف فارق | A breakthrough discovery in medicine.
+clinical trial | تجربة سريرية | A clinical trial of a new drug.
+ethical | أخلاقي | Ethical research.
+funding | تمويل | Research funding.
+
+## reportingverbs | Reporting Verbs | أفعال النقل والإسناد | 📣
+admit | يعترف | He admitted stealing.
+agree to | يوافق على | She agreed to help.
+refuse | يرفض | He refused to come.
+offer to | يعرض أن | She offered to drive.
+threaten | يهدد | He threatened to leave.
+warn | يحذّر | I warned him not to go.
+insist | يصرّ | She insisted on paying.
+recommend doing | يوصي بفعل | I recommend booking early.
+remind someone to | يذكّر شخصاً بـ | Remind me to call.
+encourage someone to | يشجع شخصاً على | They encouraged me to apply.
+beg | يتوسل | He begged me to stay.
+order | يأمر | He ordered us to leave.
+congratulate on | يهنئ على | Congratulate her on her success.
+blame for | يلوم على | Don't blame me for this.
+apologise for doing | يعتذر عن فعل | He apologised for being late.
+accuse of | يتهم بـ | They accused him of lying.
+deny doing | ينكر فعل | She denied taking it.
+explain that | يوضح أن | He explained that he was ill.
+announce that | يعلن أن | They announced that the shop was closing.
+complain that | يشتكي أن | She complained that it was cold.
+promise to | يعد بـ | He promised to call.
+claim to | يدّعي أنه | He claims to be rich.
+estimate | يقدّر | Experts estimate 2 million.
+predict that | يتوقع أن | They predict that prices will rise.
+point out that | يشير إلى أن | He pointed out that it was late.
+state | يصرّح / ينص | The report states that...
+suggest that | يقترح أن | I suggest that we leave.
+confirm | يؤكد | Confirm your booking.
+reveal that | يكشف أن | The study revealed that...
+mention that | يذكر أن | She mentioned that she was tired.
+
+## education3 | Education Debates | قضايا التعليم | 🎓
+compulsory | إلزامي | Compulsory education.
+optional | اختياري | An optional subject.
+curriculum reform | إصلاح المناهج | The need for curriculum reform.
+rote learning | التلقين / الحفظ الصم | Rote learning doesn't help.
+critical thinking | التفكير النقدي | Teach critical thinking.
+problem-solving | حل المشكلات | Problem-solving skills.
+standardised test | اختبار موحد | Standardised tests are stressful.
+assessment | تقييم | Continuous assessment.
+academic performance | الأداء الأكاديمي | Improve academic performance.
+private tutoring | الدروس الخصوصية | Private tutoring is expensive.
+higher education | التعليم العالي | Access to higher education.
+vocational training | التدريب المهني | Vocational training for jobs.
+lifelong learning | التعلم مدى الحياة | Lifelong learning is essential.
+gap year | سنة فاصلة | Take a gap year.
+co-educational | مختلط | A co-educational school.
+single-sex school | مدرسة غير مختلطة | A single-sex school.
+class size | حجم الفصل | Reduce class size.
+dropout rate | معدل التسرب | A high dropout rate.
+academic pressure | الضغط الدراسي | Academic pressure on teens.
+extracurricular | لا صفي | Extracurricular activities.
+homeschooling | التعليم المنزلي | Homeschooling is growing.
+online course | دورة عبر الإنترنت | Take an online course.
+learning outcome | ناتج التعلم | Clear learning outcomes.
+educational | تعليمي | Educational games.
+intellectual | فكري | Intellectual development.
+graduate unemployment | بطالة الخريجين | Graduate unemployment is high.
+merit | جدارة | Scholarships based on merit.
+discipline problem | مشكلة انضباط | Discipline problems in class.
+bullying | تنمّر | Stop bullying in schools.
+gifted student | طالب موهوب | Programmes for gifted students.
+cram | يحشو ليلة الامتحان | Don't cram the night before.
+tuition | تدريس / رسوم | Free tuition.
+faculty | كلية / هيئة تدريس | The Faculty of Arts.
+dean | عميد | The dean of the faculty.
+thesis | أطروحة | Write a thesis.
+dissertation | رسالة علمية | A master's dissertation.
+research paper | ورقة بحثية | Publish a research paper.
+academic year | العام الدراسي | The academic year starts in September.
+alumni | الخريجون | Alumni of Cairo University.
+enrolment | التسجيل / الالتحاق | Enrolment is open.
+
+## media2 | Media & Advertising (B2) | الإعلام والإعلان | 📺
+advertising | الإعلان | The advertising industry.
+commercial | إعلان تجاري | A TV commercial.
+sponsor | راعٍ / يرعى | The event sponsor.
+endorse | يروّج / يؤيد | Celebrities endorse products.
+persuasive | مقنع | A persuasive advert.
+misleading | مضلل | Misleading adverts.
+manipulate | يتلاعب | Ads manipulate children.
+consumerism | النزعة الاستهلاكية | Modern consumerism.
+materialistic | مادي | A materialistic society.
+target (ads) | يستهدف | Ads target teenagers.
+catchy | جذاب / سهل التذكر | A catchy tune.
+billboard | لوحة إعلانية | A huge billboard.
+pop-up ad | إعلان منبثق | Annoying pop-up ads.
+public opinion | الرأي العام | Shape public opinion.
+propaganda | دعاية | Political propaganda.
+sensational | مثير (مبالغ فيه) | Sensational headlines.
+journalism | الصحافة | Investigative journalism.
+impartial | محايد | Impartial reporting.
+misinformation | معلومات مضللة | Spread misinformation.
+fact-check | يتحقق من الحقائق | Fact-check the story.
+streaming | البث | Streaming services.
+on demand | حسب الطلب | TV on demand.
+content creator | صانع محتوى | A YouTube content creator.
+platform | منصة | A social media platform.
+go viral | ينتشر بسرعة | The post went viral.
+online presence | التواجد الإلكتروني | A strong online presence.
+cyberbullying | التنمر الإلكتروني | Cyberbullying hurts teens.
+screen-based | قائم على الشاشات | Screen-based entertainment.
+paparazzi | المصورون المتطفلون | Chased by paparazzi.
+privacy invasion | انتهاك الخصوصية | A privacy invasion.
+
+## adjectives2 | Descriptive Adjectives (B2) | صفات وصفية متقدمة | 🎨
+stunning | مذهل الجمال | A stunning view.
+spectacular | رائع / مبهر | Spectacular fireworks.
+magnificent | فخم / عظيم | A magnificent palace.
+impressive | مثير للإعجاب | An impressive result.
+remarkable | لافت للنظر | A remarkable woman.
+outstanding | متميز | Outstanding work.
+superb | ممتاز | A superb meal.
+dreadful | فظيع | Dreadful weather.
+awful | سيئ جداً | An awful smell.
+terrible | رهيب | A terrible accident.
+hilarious | مضحك جداً | A hilarious film.
+fascinating | ساحر / رائع | A fascinating story.
+gripping | مشوّق | A gripping novel.
+tedious | مملّ | A tedious job.
+dull | باهت / ممل | A dull day.
+vivid | زاهٍ / حيّ | Vivid colours.
+enormous | ضخم | An enormous house.
+tiny | ضئيل | A tiny insect.
+vast | شاسع | A vast desert.
+ancient (historic) | عريق | An ancient civilisation.
+contemporary | معاصر | Contemporary art.
+cosmopolitan | عالمي (متعدد الثقافات) | A cosmopolitan city.
+bustling | صاخب بالحركة | A bustling market.
+deserted | مهجور | A deserted street.
+overrated | مُبالغ في تقديره | An overrated film.
+underrated | مُقلل من شأنه | An underrated singer.
+priceless | لا يقدر بثمن | Priceless jewels.
+worthless | عديم القيمة | Worthless coins.
+precious | ثمين | Precious time.
+unique | فريد | A unique design.
+ordinary | عادي | An ordinary day.
+extraordinary | استثنائي | An extraordinary talent.
+essential | أساسي | Water is essential.
+crucial | حاسم | A crucial decision.
+vital | حيوي | Vital information.
+fragile | هش | A fragile vase.
+durable | متين | Durable shoes.
+genuine | أصلي / حقيقي | Genuine leather.
+fake | مزيف | A fake watch.
+rough | خشن / تقريبي | A rough idea.
+
+## verbs2 | Useful Verbs (B2) | أفعال مفيدة متقدمة | ⚙️
+acquire | يكتسب | Acquire new skills.
+adopt | يتبنى | Adopt a new approach.
+affect | يؤثر على | Stress affects health.
+alter | يغيّر | Alter the plan.
+anticipate | يتوقع | Anticipate problems.
+approach | يقترب / يتناول | Approach the issue carefully.
+assess | يقيّم | Assess the damage.
+attempt | يحاول | Attempt to escape.
+avoid | يتجنب | Avoid mistakes.
+cause | يسبب | Smoking causes cancer.
+challenge | يتحدى | Challenge the idea.
+consider | يفكر في / يعتبر | Consider all options.
+contribute | يسهم | Contribute to society.
+decline | ينخفض / يرفض | Sales declined.
+demonstrate | يوضّح / يتظاهر | Demonstrate the method.
+determine | يحدد | Determine the cause.
+emerge | يظهر | New problems emerged.
+encounter | يصادف | Encounter difficulties.
+enhance | يعزز | Enhance your skills.
+ensure | يضمن | Ensure safety.
+establish | يؤسس | Establish a company.
+evaluate | يقيّم | Evaluate the results.
+expand on | يتوسع في | Expand on your idea.
+identify | يحدد / يتعرف | Identify the problem.
+implement | ينفّذ | Implement the plan.
+indicate | يشير إلى | Results indicate success.
+involve | يتضمن / يُشرك | The job involves travel.
+maintain | يحافظ على | Maintain good health.
+obtain | يحصل على | Obtain a visa.
+occur | يحدث | Accidents occur often.
+participate | يشارك | Participate in the event.
+pursue | يسعى وراء | Pursue your dreams.
+reflect | يعكس / يتأمل | Reflect on your life.
+reject | يرفض | Reject the offer.
+require | يتطلب | The job requires experience.
+resolve | يحل | Resolve the conflict.
+seek | يسعى / يبحث | Seek advice.
+undergo | يخضع لـ | Undergo surgery.
+withdraw (from) | ينسحب | Withdraw from the race.
+yield | يُنتج / يستسلم | Yield good results.
+
+## feelings3 | Character & Behaviour (B2) | السلوك والشخصية | 🎭
+considerate | مراعٍ | Considerate neighbours.
+inconsiderate | غير مراعٍ | Inconsiderate drivers.
+conscientious | ضميري / دقيق | A conscientious worker.
+impulsive | متهور / اندفاعي | An impulsive decision.
+cautious | حذر | A cautious driver.
+reckless | طائش | Reckless driving.
+decisive | حاسم | A decisive leader.
+indecisive | متردد | I'm so indecisive.
+assertive | حازم | Be assertive.
+aggressive | عدواني | Aggressive behaviour.
+compassionate | رحيم | A compassionate nurse.
+humble | متواضع | A humble man.
+narrow-minded | ضيق الأفق | Narrow-minded people.
+open-minded | منفتح | Be open-minded.
+self-centred | متمركز حول ذاته | A self-centred person.
+sincere | مخلص / صادق | A sincere apology.
+hypocritical | منافق | A hypocritical politician.
+resilient | مرن / صامد | Resilient children.
+witty | خفيف الظل / ذكي الرد | A witty remark.
+grumpy | نكد | A grumpy old man.
+naive | ساذج | Naive young people.
+cunning | ماكر | A cunning plan.
+diligent | مجتهد | A diligent student.
+eccentric | غريب الأطوار | An eccentric artist.
+gullible | سهل الخداع | Gullible tourists.
+inquisitive | محب للاستطلاع | An inquisitive mind.
+introverted | انطوائي | An introverted child.
+extroverted | منفتح اجتماعياً | An extroverted salesman.
+temperamental | متقلب المزاج | A temperamental artist.
+persistent | مثابر | Be persistent.
+
+## family2 | Family & Society Changes | تغيرات الأسرة والمجتمع | 👪
+nuclear family | الأسرة النووية | The nuclear family is common.
+extended family | العائلة الممتدة | Living with the extended family.
+single parent | والد وحيد | A single-parent family.
+childcare | رعاية الأطفال | Expensive childcare.
+nursery | حضانة | Send kids to nursery.
+breadwinner | العائل | The main breadwinner.
+household | الأسرة / المنزل | Household chores.
+upbring (raise) | يربي | Raise children well.
+parenting | التربية (الأبوة) | Modern parenting.
+spoilt | مدلل | A spoilt child.
+sibling | شقيق | I have two siblings.
+sibling rivalry | تنافس الإخوة | Sibling rivalry is normal.
+ageing parents | الوالدان المسنّان | Care for ageing parents.
+nursing home | دار رعاية المسنين | A nursing home.
+birth rate | معدل المواليد | A falling birth rate.
+gender roles | أدوار الجنسين | Traditional gender roles.
+role model | قدوة | Parents are role models.
+family values | القيم الأسرية | Strong family values.
+generation conflict | صراع الأجيال | A generation conflict.
+independence | استقلالية | Teen independence.
+divorce rate | معدل الطلاق | A rising divorce rate.
+arranged marriage | زواج تقليدي (صالونات) | An arranged marriage.
+dowry | مهر | Pay a dowry.
+inheritance | ميراث | An inheritance dispute.
+adopt (a child) | يتبنى | Adopt an orphan.
+orphan | يتيم | Help orphans.
+foster | يكفل / يرعى | Foster a child.
+mother-in-law | الحماة | My mother-in-law is kind.
+newlyweds | العروسان الجديدان | The newlyweds travelled.
+upbringing style | أسلوب التربية | A strict upbringing style.
+over-protective | مفرط في الحماية | Over-protective parents.
+household income | دخل الأسرة | Average household income.
+family bond | الرابطة الأسرية | A strong family bond.
+domestic | منزلي / محلي | Domestic chores.
+heir | وريث | The heir to the throne.
+ancestor | سلف / جد | My ancestors were farmers.
+descendant | سليل | Descendants of the pharaohs.
+family tree | شجرة العائلة | Draw your family tree.
+kinship | قرابة | Ties of kinship.
+twin brother | الأخ التوأم | My twin brother.
+grandchild | حفيد | Her first grandchild.
+great-grandfather | جد الأب / الجد الأكبر | My great-grandfather.
+widow | أرملة | A young widow.
+widower | أرمل | He's a widower.
+bachelor | أعزب | A happy bachelor.
+spouse | زوج / زوجة | Your spouse's name.
+cohabit | يعيشان معاً | They cohabit.
+custody (child) | الحضانة | She got custody of the kids.
+alimony | النفقة | Pay alimony.
+family gathering | تجمع عائلي | A big family gathering.

@@ -1,0 +1,525 @@
+## awl3 | Academic Words (3) | الكلمات الأكاديمية (3) | 🎓
+alternative | بديل | An alternative approach.
+circumstances | ظروف | Under no circumstances.
+comment | يعلّق | Comment on the results.
+compensate | يعوّض | Compensate the victims.
+component | مكوّن | A key component.
+consent (agree) | يوافق | Consent to treatment.
+considerable | معتبر / كبير | A considerable amount.
+constant | ثابت / مستمر | Constant pressure.
+constrain | يقيّد | Constrained by budget.
+contribute (give) | يسهم | Contribute ideas.
+convene | يعقد / يجتمع | Convene a meeting.
+coordinate | ينسّق | Coordinate efforts.
+core | جوهر / أساسي | Core values.
+corporate (company) | شركاتي | Corporate culture.
+correspond | يتوافق / يراسل | Results correspond with theory.
+criteria | معايير | Selection criteria.
+deduce | يستنتج | Deduce the answer.
+demonstrate (prove) | يبرهن | Demonstrate the effect.
+document | يوثّق | Document the process.
+dominate | يهيمن | Dominate the market.
+emphasis | تأكيد | Put emphasis on quality.
+ensure (guarantee) | يكفل | Ensure accuracy.
+exclude | يستبعد | Exclude the data.
+framework | إطار | A theoretical framework.
+fund | يموّل | Fund the project.
+illustrate | يوضّح بمثال | Illustrate your point.
+immigrate (move) | يهاجر إلى | Immigrate to Canada.
+imply | يلمّح / يستلزم | What do you imply?
+initial | مبدئي | Initial results.
+instance | حالة / مثال | For instance.
+interact | يتفاعل | Interact with others.
+justification | مبرر | No justification.
+layer | طبقة | Layers of meaning.
+link | يربط | Link cause and effect.
+locate | يحدد موقع | Locate the problem.
+maximise | يعظّم | Maximise profit.
+minor | ثانوي | A minor issue.
+negate | ينفي / يلغي | Negate the effect.
+outcome (result) | محصلة | The final outcome.
+partner (collaborate) | يتشارك | Partner with universities.
+philosophy | فلسفة | Company philosophy.
+physical | مادي / جسدي | Physical evidence.
+proportion (ratio) | تناسب | In proportion to.
+publish (print) | ينشر | Publish results.
+react (respond) | يتفاعل | React to change.
+register | يسجل | Register online.
+rely | يعتمد | Rely on data.
+remove | يزيل | Remove barriers.
+scheme | خطة / برنامج | A government scheme.
+sequence | تسلسل | In sequence.
+shift | تحول | A major shift.
+specify | يحدد بدقة | Specify the details.
+sufficient (enough) | كافٍ | Sufficient evidence.
+task (job) | مهمة | A complex task.
+technical | تقني | Technical problems.
+technique | تقنية / أسلوب | A new technique.
+technology (field) | تقنية | Information technology.
+valid (sound) | صحيح / ساري | A valid argument.
+volume | حجم | The volume of trade.
+
+## verbs3 | Advanced Verbs (C1) | أفعال متقدمة | ⚙️
+abolish | يلغي | Abolish slavery.
+accelerate | يُسرّع | Accelerate growth.
+advocate | يدعو إلى / يناصر | Advocate reform.
+alleviate | يخفف | Alleviate poverty.
+allocate | يخصص | Allocate funds.
+amend | يعدّل | Amend the law.
+articulate | يعبّر بوضوح | Articulate your ideas.
+cultivate (develop) | ينمّي | Cultivate good habits.
+curb | يكبح | Curb inflation.
+deteriorate | يتدهور | His health deteriorated.
+diminish | يتضاءل | Diminish the risk.
+discard | يتخلص من | Discard old ideas.
+disrupt | يعطّل | Disrupt the market.
+eliminate | يقضي على | Eliminate waste.
+embrace | يتبنّى / يحتضن | Embrace change.
+endorse (support) | يؤيد | Endorse a candidate.
+enforce | يطبق (بالقوة) | Enforce the law.
+exacerbate | يُفاقم | Exacerbate the problem.
+exploit | يستغل | Exploit resources.
+foster (encourage) | يعزز | Foster creativity.
+hinder | يعيق | Hinder progress.
+impose | يفرض | Impose taxes.
+inhibit | يثبّط | Inhibit growth.
+mitigate | يخفف من حدة | Mitigate the effects.
+neglect | يهمل | Neglect your health.
+outweigh | يفوق (في الأهمية) | Benefits outweigh risks.
+overlook | يغفل / يطل على | Overlook a detail.
+perpetuate | يديم | Perpetuate stereotypes.
+prioritise (rank) | يقدّم الأولوية | Prioritise education.
+prohibit | يحظر | Smoking is prohibited.
+reinforce | يعزز / يقوي | Reinforce the message.
+remedy | يعالج / علاج | Remedy the situation.
+retain | يحتفظ بـ | Retain staff.
+scrutinise | يدقق | Scrutinise the data.
+stimulate | يحفز | Stimulate the economy.
+substantiate | يثبت بالدليل | Substantiate your claims.
+supersede | يحل محل | The new law supersedes the old.
+sustain | يحافظ على / يتحمل | Sustain growth.
+undermine | يقوّض | Undermine trust.
+utilise | يستخدم | Utilise resources.
+
+## adjectives3 | Advanced Adjectives (C1) | صفات متقدمة | ✒️
+adverse | ضار / سلبي | Adverse effects.
+ambiguous | غامض / مبهم | An ambiguous answer.
+arbitrary | تعسفي / اعتباطي | An arbitrary decision.
+coherent | متماسك | A coherent argument.
+comprehensive | شامل | A comprehensive report.
+conventional | تقليدي | Conventional methods.
+detrimental | ضار | Detrimental to health.
+diverse (varied) | متنوع | Diverse opinions.
+explicit | صريح | Explicit instructions.
+implicit | ضمني | An implicit message.
+feasible | ممكن التنفيذ | A feasible plan.
+fundamental | جوهري | A fundamental change.
+inevitable | حتمي | An inevitable result.
+inherent | متأصل | Inherent risks.
+intricate | معقد / متشابك | An intricate pattern.
+legitimate | مشروع | A legitimate concern.
+meticulous | دقيق جداً | Meticulous planning.
+notorious | سيئ السمعة | A notorious criminal.
+obsolete (outdated) | متقادم | Obsolete technology.
+pervasive | منتشر / متغلغل | A pervasive problem.
+plausible | معقول / مقبول | A plausible explanation.
+pragmatic | عملي / براغماتي | A pragmatic approach.
+precarious | غير مستقر / محفوف بالمخاطر | A precarious situation.
+profound | عميق | A profound effect.
+prominent | بارز | A prominent scientist.
+redundant (unneeded) | زائد عن الحاجة | Redundant words.
+robust | قوي / متين | A robust system.
+rigorous | صارم / دقيق | Rigorous testing.
+scarce (rare) | شحيح | Scarce resources.
+stark | صارخ | A stark contrast.
+subtle | دقيق / خفي | A subtle difference.
+superficial | سطحي | A superficial analysis.
+tangible | ملموس | Tangible results.
+tentative | مبدئي | A tentative agreement.
+transparent | شفاف | A transparent process.
+unprecedented | غير مسبوق | Unprecedented growth.
+viable | قابل للتطبيق | A viable alternative.
+volatile | متقلب | A volatile market.
+widespread | واسع الانتشار | Widespread support.
+compelling | مقنع / قوي | Compelling evidence.
+
+## philosophy | Ideas & Philosophy | الأفكار والفلسفة | 🤔
+abstract idea | فكرة مجردة | An abstract idea.
+concrete example | مثال ملموس | Give a concrete example.
+logic | منطق | Use logic.
+logical | منطقي | A logical conclusion.
+reasoning | استدلال | Sound reasoning.
+premise | مقدمة (منطقية) | A false premise.
+fallacy | مغالطة | A logical fallacy.
+paradox | مفارقة | An interesting paradox.
+contradiction | تناقض | A clear contradiction.
+consistent argument | حجة متسقة | A consistent argument.
+ideology | أيديولوجيا | Political ideology.
+ideal | مثالي / مثل أعلى | An ideal world.
+idealism | المثالية | Youthful idealism.
+realism | الواقعية | Political realism.
+ethics (field) | علم الأخلاق | Medical ethics.
+virtue | فضيلة | Honesty is a virtue.
+vice | رذيلة | Greed is a vice.
+free will | الإرادة الحرة | Do we have free will?
+determinism | الحتمية | Determinism versus free will.
+conscience | ضمير | A guilty conscience.
+existential | وجودي | An existential crisis.
+rational thought | التفكير العقلاني | Rational thought.
+intellect | عقل / فكر | A brilliant intellect.
+wisdom (insight) | حكمة | Ancient wisdom.
+insight | بصيرة / فهم عميق | A deep insight.
+perspective (view) | منظور | A historical perspective.
+notion | فكرة / تصور | The notion of justice.
+doctrine | عقيدة / مذهب | A religious doctrine.
+dogma | دوغما / عقيدة جامدة | Challenge dogma.
+utopia | المدينة الفاضلة | A utopian society.
+dystopia | المدينة الفاسدة | A dystopian novel.
+materialism | المادية | Modern materialism.
+humanism | الإنسانية (مذهب) | Renaissance humanism.
+relativism | النسبية | Moral relativism.
+scepticism | الشك المنهجي | Healthy scepticism.
+enlightenment | التنوير | The Age of Enlightenment.
+contemplate | يتأمل | Contemplate life.
+ponder | يتفكر | Ponder the question.
+hypothetical | افتراضي | A hypothetical situation.
+thought experiment | تجربة فكرية | A famous thought experiment.
+
+## economy3 | Economics & Finance (C1) | الاقتصاد والمالية | 💰
+macroeconomics | الاقتصاد الكلي | Study macroeconomics.
+microeconomics | الاقتصاد الجزئي | Microeconomics basics.
+equilibrium | توازن | Market equilibrium.
+deflation | انكماش الأسعار | Deflation is rare.
+stagnation | ركود | Economic stagnation.
+stimulus package | حزمة تحفيز | A government stimulus package.
+bailout | خطة إنقاذ | A bank bailout.
+liquidity | السيولة | Liquidity problems.
+creditor | دائن | Pay the creditors.
+debtor | مدين | A debtor nation.
+collateral | ضمان (رهن) | Use your house as collateral.
+portfolio | محفظة استثمارية | Diversify your portfolio.
+speculation | مضاربة | Property speculation.
+volatility | التقلب | Market volatility.
+yield (return) | عائد | A high yield.
+equity | حقوق الملكية / الإنصاف | Shareholder equity.
+fiscal year | السنة المالية | The fiscal year ends in June.
+balance sheet | الميزانية العمومية | Check the balance sheet.
+overhead costs | التكاليف العامة | Reduce overhead costs.
+cash flow | التدفق النقدي | Positive cash flow.
+profit margin | هامش الربح | A low profit margin.
+economies of scale | وفورات الحجم | Benefit from economies of scale.
+market share | الحصة السوقية | Increase market share.
+consumer confidence | ثقة المستهلك | Consumer confidence fell.
+sovereign debt | الدين السيادي | Sovereign debt crisis.
+quantitative easing | التيسير الكمي | A policy of quantitative easing.
+wealth distribution | توزيع الثروة | Unequal wealth distribution.
+progressive tax | ضريبة تصاعدية | A progressive tax system.
+tax evasion | التهرب الضريبي | Crack down on tax evasion.
+shadow economy | الاقتصاد الموازي | The shadow economy is large.
+
+## rhetoric | Media & Rhetoric | الإعلام والبلاغة | 🎤
+rhetoric | خطاب بلاغي / كلام منمق | Empty rhetoric.
+rhetorical question | سؤال بلاغي | A rhetorical question.
+narrative | سردية | The official narrative.
+discourse | خطاب | Political discourse.
+spin | تحريف (إعلامي) | Political spin.
+agenda (hidden) | أجندة | A hidden agenda.
+framing | تأطير | Media framing.
+sensationalism | الإثارة الإعلامية | Tabloid sensationalism.
+clickbait | طُعم النقر | Clickbait headlines.
+echo chamber | غرفة الصدى | Social media echo chambers.
+polarisation | الاستقطاب | Political polarisation.
+disinformation | تضليل متعمد | A disinformation campaign.
+credibility | المصداقية | Lose credibility.
+credible | موثوق | A credible source.
+editorial | افتتاحية | A newspaper editorial.
+op-ed | مقال رأي | Write an op-ed.
+press freedom | حرية الصحافة | Defend press freedom.
+watchdog | جهة رقابية | A media watchdog.
+whistleblower | مُبلّغ عن مخالفات | Protect whistleblowers.
+leak (information) | تسريب | A leaked document.
+exclusive | حصري | An exclusive interview.
+scoop | سبق صحفي | A big scoop.
+eloquent | فصيح | An eloquent speaker.
+persuasive techniques | أساليب الإقناع | Use persuasive techniques.
+emotive language | لغة عاطفية | Emotive language in ads.
+loaded question | سؤال مفخخ | That's a loaded question.
+soundbite | عبارة مقتضبة جذابة | A political soundbite.
+public relations | العلاقات العامة | A public relations disaster.
+damage control | الحد من الضرر | Do damage control.
+mouthpiece | بوق / متحدث باسم | A government mouthpiece.
+
+## tech3 | Technology & Society (C1) | التكنولوجيا والمجتمع | 🛰️
+digital divide | الفجوة الرقمية | Close the digital divide.
+digital literacy | محو الأمية الرقمية | Teach digital literacy.
+machine learning | تعلم الآلة | Machine learning models.
+big data | البيانات الضخمة | Analyse big data.
+cloud computing | الحوسبة السحابية | Move to cloud computing.
+encryption | تشفير | End-to-end encryption.
+data breach | اختراق البيانات | A massive data breach.
+malware | برمجيات خبيثة | Protect against malware.
+surveillance capitalism | رأسمالية المراقبة | The age of surveillance capitalism.
+user interface | واجهة المستخدم | A simple user interface.
+open-source | مفتوح المصدر | Open-source software.
+interface | واجهة | A clean interface.
+bandwidth | عرض النطاق | Low bandwidth.
+connectivity | الاتصال | Rural connectivity.
+disruptive technology | تكنولوجيا مُزعزعة | Disruptive technology changes markets.
+automation of jobs | أتمتة الوظائف | The automation of jobs.
+obsolescence | التقادم | Planned obsolescence.
+tech-savvy | خبير بالتكنولوجيا | A tech-savvy generation.
+digital footprint | البصمة الرقمية | Your digital footprint.
+online anonymity | المجهولية عبر الإنترنت | Online anonymity encourages abuse.
+virtual | افتراضي | A virtual meeting.
+augmented reality | الواقع المعزز | Augmented reality apps.
+biometric | بيومتري | Biometric data.
+facial recognition | التعرف على الوجه | Facial recognition cameras.
+cryptocurrency | العملة المشفرة | Invest in cryptocurrency.
+blockchain | سلسلة الكتل | Blockchain technology.
+internet of things | إنترنت الأشياء | The internet of things.
+nanotechnology | تقنية النانو | Advances in nanotechnology.
+robotics | الروبوتات | A robotics engineer.
+ethical AI | الذكاء الاصطناعي الأخلاقي | The need for ethical AI.
+tech giant | عملاق التكنولوجيا | Regulate tech giants.
+screen dependency | الاعتماد على الشاشات | Screen dependency in children.
+information overload | فيض المعلومات | Suffer from information overload.
+technophobe | كاره للتكنولوجيا | My grandad is a technophobe.
+early adopter | من أوائل المستخدمين | An early adopter of new phones.
+cutting-edge research | أبحاث رائدة | Cutting-edge research.
+digitalisation | الرقمنة | Digitalisation of services.
+cyber attack | هجوم إلكتروني | A cyber attack on banks.
+firewall | جدار حماية | Install a firewall.
+algorithmic bias | التحيز الخوارزمي | The problem of algorithmic bias.
+
+## environment4 | Environment & Policy (C1) | البيئة والسياسات | 🌱
+carbon emissions trading | تجارة الانبعاثات | A carbon emissions trading scheme.
+carbon tax | ضريبة الكربون | Introduce a carbon tax.
+net zero | صافي صفر انبعاثات | Reach net zero by 2050.
+mitigation | التخفيف | Climate mitigation.
+adaptation | التكيف | Climate adaptation.
+climate refugee | لاجئ مناخي | Millions of climate refugees.
+greenwashing | الغسيل الأخضر | Corporate greenwashing.
+ecological | بيئي | Ecological damage.
+ecological footprint | البصمة البيئية | Our ecological footprint.
+circular economy | الاقتصاد الدائري | Move to a circular economy.
+upcycling | إعادة التدوير الإبداعي | Upcycling old furniture.
+reforestation | إعادة التشجير | Reforestation projects.
+rewilding | إعادة التوحيش | Rewilding the countryside.
+habitat loss | فقدان الموائل | Habitat loss threatens species.
+mass extinction | الانقراض الجماعي | The sixth mass extinction.
+tipping point | نقطة التحول | A climate tipping point.
+permafrost | التربة الصقيعية | Melting permafrost.
+glacier | نهر جليدي | Retreating glaciers.
+ocean acidification | تحمض المحيطات | Ocean acidification kills coral.
+microplastics | الجسيمات البلاستيكية الدقيقة | Microplastics in fish.
+emission cuts | خفض الانبعاثات | Deep emission cuts.
+climate summit | قمة المناخ | The COP climate summit.
+climate accord | اتفاق المناخ | The Paris climate accord.
+environmental degradation | التدهور البيئي | Environmental degradation.
+ecological balance | التوازن البيئي | Upset the ecological balance.
+renewable transition | التحول إلى الطاقة المتجددة | A just renewable transition.
+water management | إدارة المياه | Better water management.
+desalination | تحلية المياه | Desalination plants.
+food security | الأمن الغذائي | Threats to food security.
+drought-resistant | مقاوم للجفاف | Drought-resistant crops.
+environmental impact assessment | تقييم الأثر البيئي | Do an environmental impact assessment.
+polluter pays | الملوِّث يدفع | The polluter pays principle.
+eco-anxiety | القلق البيئي | Young people feel eco-anxiety.
+green economy | الاقتصاد الأخضر | Build a green economy.
+conservationist | داعية حماية البيئة | A leading conservationist.
+
+## rights | Rights & Justice (C1) | الحقوق والعدالة | 🕊️
+civil liberties | الحريات المدنية | Protect civil liberties.
+freedom of expression | حرية التعبير | Freedom of expression is a right.
+due process | الإجراءات القانونية الواجبة | The right to due process.
+rule of law | سيادة القانون | Respect the rule of law.
+presumption of innocence | قرينة البراءة | The presumption of innocence.
+miscarriage of justice | خطأ قضائي | A miscarriage of justice.
+equal opportunities | تكافؤ الفرص | Equal opportunities for all.
+gender equality | المساواة بين الجنسين | Promote gender equality.
+marginalised | مهمَّش | Marginalised communities.
+disenfranchised | محروم من حقوقه | Disenfranchised voters.
+oppression | قمع / اضطهاد | Fight oppression.
+persecution | اضطهاد | Religious persecution.
+asylum | لجوء | Seek asylum.
+asylum seeker | طالب لجوء | Asylum seekers wait for years.
+detention | احتجاز | Detention without trial.
+censor | يراقب / يحذف | Censor the press.
+accountability (gov) | المساءلة | Government accountability.
+ombudsman | أمين المظالم | Complain to the ombudsman.
+human trafficking | الاتجار بالبشر | Stop human trafficking.
+forced labour | العمل القسري | Ban forced labour.
+exploit workers | يستغل العمال | Firms exploit workers.
+affirmative action | التمييز الإيجابي | Affirmative action policies.
+privilege | امتياز | White privilege.
+entitlement | استحقاق | Welfare entitlement.
+legal aid | المساعدة القانونية | Free legal aid.
+tribunal | محكمة خاصة | An employment tribunal.
+jurisdiction | ولاية قضائية | Outside our jurisdiction.
+statute | قانون مكتوب | A new statute.
+precedent | سابقة | Set a precedent.
+landmark ruling | حكم تاريخي | A landmark ruling.
+
+## management | Business Management (C1) | إدارة الأعمال | 📋
+stakeholder | صاحب مصلحة | Consult all stakeholders.
+benchmark | معيار مرجعي | Set a benchmark.
+best practice | أفضل الممارسات | Follow best practice.
+core business | النشاط الأساسي | Focus on the core business.
+diversify | ينوّع | Diversify your products.
+downsize | يقلّص (العمالة) | The firm downsized.
+restructure | يعيد الهيكلة | Restructure the company.
+streamline | يبسّط / يرشّد | Streamline the process.
+outsource (contract) | يُسند | Outsource production.
+bottleneck | عنق الزجاجة | A production bottleneck.
+key performance indicator | مؤشر الأداء الرئيسي | Track key performance indicators.
+return on investment | العائد على الاستثمار | A high return on investment.
+cost-cutting | خفض التكاليف | Cost-cutting measures.
+corporate social responsibility | المسؤولية الاجتماعية للشركات | Corporate social responsibility programmes.
+competitive advantage | الميزة التنافسية | Gain a competitive advantage.
+market leader | رائد السوق | The market leader.
+niche market | سوق متخصصة | Target a niche market.
+supply chain | سلسلة التوريد | Supply chain problems.
+logistics | الخدمات اللوجستية | A logistics company.
+inventory | المخزون | Manage inventory.
+quality control | مراقبة الجودة | Strict quality control.
+due diligence | العناية الواجبة | Do your due diligence.
+feasibility study | دراسة جدوى | Conduct a feasibility study.
+business plan | خطة عمل | Write a business plan.
+venture capital | رأس المال المغامر | Raise venture capital.
+acquisition (company) | استحواذ | A major acquisition.
+takeover | استيلاء / استحواذ | A hostile takeover.
+board of directors | مجلس الإدارة | The board of directors met.
+chairman | رئيس مجلس الإدارة | The chairman resigned.
+executive | تنفيذي | A senior executive.
+middle management | الإدارة الوسطى | Cuts in middle management.
+corporate governance | حوكمة الشركات | Good corporate governance.
+brand loyalty | الولاء للعلامة | Build brand loyalty.
+customer retention | الاحتفاظ بالعملاء | Improve customer retention.
+scalable | قابل للتوسع | A scalable business model.
+synergy | تآزر | Synergy between teams.
+turnaround | تحوّل (للأفضل) | A remarkable turnaround.
+workflow | سير العمل | Improve the workflow.
+pitch | عرض ترويجي | Pitch your idea to investors.
+brainstorm | عصف ذهني | Brainstorm new ideas.
+
+## artcritic | Art & Criticism (C1) | الفن والنقد | 🖼️
+critique | نقد / ينقد | Write a critique.
+acclaimed | مشهود له | A critically acclaimed film.
+masterful | بارع | A masterful performance.
+derivative | مقلّد / غير أصيل | A derivative plot.
+innovative style | أسلوب مبتكر | An innovative style.
+avant-garde | طليعي | Avant-garde art.
+abstract art | الفن التجريدي | I don't understand abstract art.
+surreal | سريالي | A surreal painting.
+composition | تكوين / تأليف | The composition of the painting.
+perspective (art) | المنظور | Use of perspective.
+palette | لوحة الألوان | A bright palette.
+brushstroke | ضربة فرشاة | Bold brushstrokes.
+medium (art) | وسيط فني | Oil is his favourite medium.
+installation | عمل تركيبي | An art installation.
+curator | قيّم فني | The museum curator.
+patron | راعٍ | A patron of the arts.
+commission (art) | تكليف بعمل | Commission a portrait.
+evocative | مُثير للذكريات / موحٍ | An evocative image.
+poignant | مؤثر | A poignant scene.
+thought-provoking | مثير للتفكير | A thought-provoking film.
+understated | هادئ / غير مبالغ | Understated elegance.
+pretentious | متكلف / مدّعٍ | A pretentious novel.
+clichéd | مبتذل | A clichéd ending.
+nuanced | دقيق / متعدد الطبقات | A nuanced portrayal.
+portrayal | تصوير / تجسيد | A realistic portrayal.
+depict | يصوّر | The painting depicts a battle.
+interpretation | تفسير | Open to interpretation.
+genre-defining | محدد للنوع | A genre-defining album.
+cinematography | التصوير السينمائي | Stunning cinematography.
+screenplay | سيناريو | An Oscar-winning screenplay.
+
+## idioms4 | Idioms (C1) | تعابير اصطلاحية (متقدم) | 🗝️
+a can of worms | مشكلة معقدة تفتح مشاكل أخرى | That opens a can of worms.
+a moot point | مسألة خلافية بلا أهمية عملية | It's a moot point now.
+a red herring | معلومة مضللة | The clue was a red herring.
+a Pyrrhic victory | نصر بثمن باهظ | It was a Pyrrhic victory.
+at loggerheads | في خلاف حاد | They're at loggerheads.
+bark up the wrong tree | يتهم الشخص الخطأ | You're barking up the wrong tree.
+beggars can't be choosers | المحتاج لا يختار | Beggars can't be choosers.
+by and large (idiom) | على العموم | By and large, it's fine.
+call the shots | يتخذ القرارات | She calls the shots here.
+come full circle | يعود لنقطة البداية | Fashion has come full circle.
+cut to the chase | ادخل في الموضوع | Let's cut to the chase.
+draw the line | يضع حداً | I draw the line at lying.
+get the wrong end of the stick | يسيء الفهم | You got the wrong end of the stick.
+go against the grain | يخالف المألوف | It goes against the grain.
+hit the ground running | يبدأ بقوة | She hit the ground running.
+in the same boat | في نفس المركب | We're all in the same boat.
+jump the gun | يتسرع | Don't jump the gun.
+keep someone at arm's length | يبقي شخصاً على مسافة | He keeps people at arm's length.
+mince words | يلطّف الكلام | She doesn't mince words.
+not hold water | لا يصمد أمام المنطق | His excuse doesn't hold water.
+paint the town red | يحتفل بصخب | Let's paint the town red.
+read between the lines | يقرأ ما بين السطور | Read between the lines.
+rock the boat | يثير المتاعب | Don't rock the boat.
+set the record straight | يصحح المعلومات | I want to set the record straight.
+steal the show | يخطف الأضواء | She stole the show.
+take the bull by the horns | يواجه المشكلة بشجاعة | Take the bull by the horns.
+the elephant in the room | المشكلة الواضحة التي يتجاهلها الجميع | Money is the elephant in the room.
+throw caution to the wind | يتخلى عن الحذر | He threw caution to the wind.
+toe the line | يلتزم بالقواعد | Toe the party line.
+water under the bridge | ما فات مات | It's water under the bridge.
+a stone's throw | على مرمى حجر | The hotel is a stone's throw from the beach.
+have a chip on your shoulder | يحمل ضغينة | He has a chip on his shoulder.
+in the nick of time | في آخر لحظة | We arrived in the nick of time.
+nip it in the bud | يقضي عليه في مهده | Nip the problem in the bud.
+sit on the fence | يقف على الحياد | Stop sitting on the fence.
+the writing is on the wall | العلامات واضحة | The writing is on the wall for the company.
+blow off steam | يفرّغ طاقته | Exercise to blow off steam.
+be at a crossroads | على مفترق طرق | I'm at a crossroads in my career.
+a golden handshake | مكافأة نهاية خدمة سخية | He left with a golden handshake.
+add insult to injury | يزيد الطين بلة | To add insult to injury, it rained.
+
+## phrasal5 | Phrasal Verbs (C1) | أفعال مركبة متقدمة | 🔗
+bank on | يراهن على | Don't bank on it.
+bow out | ينسحب | She bowed out of politics.
+branch out | يتوسع في مجال جديد | Branch out into new markets.
+buckle down | يجتهد بجدية | Buckle down and study.
+chip in | يساهم | Everyone chipped in.
+churn out | ينتج بكميات كبيرة | Churn out reports.
+clamp down on | يتشدد مع | Clamp down on fraud.
+cobble together | يجمع على عجل | Cobble together a plan.
+crop up | يظهر فجأة | Problems cropped up.
+dwell on | يطيل التفكير في | Don't dwell on the past.
+egg on | يحرّض | His friends egged him on.
+fizzle out | يتلاشى | The protest fizzled out.
+gear up | يستعد | Gear up for the exam.
+hammer out | يتوصل بعد نقاش طويل | Hammer out a deal.
+hinge on | يتوقف على | Everything hinges on this.
+lash out | يهاجم بعنف (كلامياً) | He lashed out at critics.
+mull over | يتأمل | Mull over the offer.
+own up | يعترف | Own up to your mistake.
+pan out | يتطور / ينتهي | See how it pans out.
+pore over | يدرس بتمعن | Pore over the documents.
+rein in | يكبح | Rein in spending.
+root out | يستأصل | Root out corruption.
+rope in | يُقحم / يجنّد | Rope in some volunteers.
+scale back | يقلّص | Scale back the project.
+shrug off | يستخف بـ | Shrug off criticism.
+spell out | يوضح بالتفصيل | Spell out the rules.
+stave off | يدرأ | Stave off disaster.
+whittle down | يقلص تدريجياً | Whittle down the list.
+write off | يشطب / يعتبره فاشلاً | Don't write him off.
+usher in | يبشّر بـ / يدشّن | Usher in a new era.
+brush off | يتجاهل باستخفاف | She brushed off the question.
+carve out | يصنع لنفسه (مكانة) | Carve out a career.
+drum up | يحشد | Drum up support.
+factor in | يضع في الحسبان | Factor in the costs.
+flesh out | يضيف تفاصيل | Flesh out the plan.
+gloss over (ignore) | يتغاضى عن | Don't gloss over mistakes.
+iron out (fix) | يعالج | Iron out the details.
+level with | يصارح | Level with me.
+peter out | يتلاشى تدريجياً | The path petered out.
+play down | يقلل من أهمية | Play down the risks.
+play up | يضخّم | Play up the benefits.
+sound out | يستطلع رأي | Sound out the staff.
+tap into | يستغل / يستفيد من | Tap into new markets.
+trigger off | يطلق | Trigger off a crisis.
+weed out | يستبعد / ينقّي | Weed out weak candidates.
+zero in on | يركز على | Zero in on the problem.

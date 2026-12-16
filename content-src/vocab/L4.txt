@@ -1,0 +1,526 @@
+## careers | Careers & Workplace | المهن وبيئة العمل | 👔
+occupation | مهنة | State your occupation.
+profession | مهنة (تخصصية) | The medical profession.
+professional | محترف / مهني | A professional attitude.
+qualification | مؤهل | Academic qualifications.
+qualified | مؤهل | A qualified teacher.
+candidate | مرشح | The best candidate.
+vacancy | وظيفة شاغرة | There's a vacancy.
+recruit | يعيّن / يجند | Recruit new staff.
+trainee | متدرب | A trainee nurse.
+internship | تدريب عملي | A summer internship.
+workload | عبء العمل | A heavy workload.
+teamwork | العمل الجماعي | Teamwork is key.
+achievement | إنجاز | A great achievement.
+achieve | يحقق | Achieve your goals.
+goal | هدف | Set a goal.
+target | هدف رقمي | Sales targets.
+efficient | كفء | An efficient system.
+productive | منتج | A productive day.
+motivated | متحفز | Stay motivated.
+motivation | دافع / تحفيز | Lack of motivation.
+supervisor | مشرف | Ask your supervisor.
+department | قسم | The sales department.
+head office | المكتب الرئيسي | The head office is in Cairo.
+branch | فرع | A new branch.
+client | عميل | An important client.
+negotiate | يتفاوض | Negotiate a contract.
+income | دخل | A monthly income.
+pension | معاش | A state pension.
+benefits | مزايا | Health benefits.
+resign | يستقيل | He resigned yesterday.
+dismiss | يفصل | She was dismissed.
+redundant | مُسرَّح (لعدم الحاجة) | 50 workers were made redundant.
+self-employed | يعمل لحسابه | A self-employed designer.
+freelance | عمل حر | A freelance writer.
+working hours | ساعات العمل | Long working hours.
+flexible | مرن | Flexible hours.
+challenging | يمثل تحدياً | A challenging job.
+rewarding | مُجزٍ | A rewarding career.
+stressful | مرهق | A stressful job.
+job satisfaction | الرضا الوظيفي | High job satisfaction.
+
+## news | News & Media | الأخبار والإعلام | 📰
+headline | عنوان رئيسي | Read the headlines.
+article | مقال | An interesting article.
+journalist | صحفي | A brave journalist.
+reporter | مراسل | A TV reporter.
+editor | محرر | The newspaper editor.
+press | الصحافة | Freedom of the press.
+broadcast | يبث | Broadcast live.
+live | على الهواء | A live interview.
+current affairs | الشؤون الجارية | A current affairs programme.
+event | حدث | A major event.
+issue | قضية | An important issue.
+report | يذكر / يغطي | The BBC reported the news.
+publish | ينشر | Publish a book.
+source | مصدر | A reliable source.
+fake news | أخبار كاذبة | Beware of fake news.
+viewers | مشاهدون | Millions of viewers.
+readers | قراء | Our readers.
+interview | يجري مقابلة | Interview the minister.
+breaking news | خبر عاجل | Breaking news!
+coverage | تغطية | Live coverage.
+press conference | مؤتمر صحفي | A press conference.
+statement | بيان | An official statement.
+claim | يزعم / ادعاء | He claimed it was true.
+reveal | يكشف | The report revealed the truth.
+investigate | يحقق في | Investigate the story.
+celebrity news | أخبار المشاهير | I don't read celebrity news.
+weather report | النشرة الجوية | Listen to the weather report.
+sports page | صفحة الرياضة | Dad reads the sports page.
+column | عمود (صحفي) | A weekly column.
+tabloid | صحيفة شعبية | Tabloid newspapers.
+influence | يؤثر / تأثير | Media influence.
+mass media | وسائل الإعلام | The power of mass media.
+censorship | رقابة | Government censorship.
+audience share | نسبة المشاهدة | A large audience share.
+digital media | الإعلام الرقمي | The rise of digital media.
+trending | رائج | It's trending online.
+viral | منتشر بسرعة | The video went viral.
+influencer | مؤثر | A fashion influencer.
+update (news) | آخر المستجدات | A news update.
+anchor | مذيع | The news anchor.
+
+## society | Society & People | المجتمع والناس | 🏘️
+society | مجتمع | Modern society.
+community | مجتمع محلي | A close community.
+culture | ثقافة | Egyptian culture.
+tradition | تقليد | An old tradition.
+traditional | تقليدي | Traditional food.
+custom | عادة (اجتماعية) | Local customs.
+religion | دين | Respect every religion.
+generation | جيل | The young generation.
+elderly | كبار السن | Care for the elderly.
+teenager | مراهق | A typical teenager.
+adult | بالغ | Adults only.
+youth | الشباب | Youth unemployment.
+poverty | فقر | Fight poverty.
+wealth | ثروة | Wealth and power.
+homeless | بلا مأوى | Help the homeless.
+charity | جمعية خيرية | Give to charity.
+donate | يتبرع | Donate money.
+volunteer | يتطوع | Volunteer at a hospital.
+equality | مساواة | Gender equality.
+rights | حقوق | Human rights.
+freedom | حرية | Freedom of speech.
+government | حكومة | The government decided.
+vote | يصوت | Vote in the election.
+election | انتخابات | A general election.
+president | رئيس | The president spoke.
+minister | وزير | The education minister.
+law-abiding | ملتزم بالقانون | Law-abiding citizens.
+immigrant | مهاجر (وافد) | Immigrants work hard.
+population growth | النمو السكاني | Rapid population growth.
+unemployment | البطالة | High unemployment.
+crime rate | معدل الجريمة | A low crime rate.
+neighbourly | جيرة طيبة | Neighbourly help.
+social problem | مشكلة اجتماعية | Drugs are a social problem.
+public services | الخدمات العامة | Improve public services.
+tax | ضريبة | Pay your taxes.
+welfare | الرعاية الاجتماعية | Social welfare.
+lifestyle | أسلوب حياة | A healthy lifestyle.
+standard of living | مستوى المعيشة | A high standard of living.
+urban | حضري | Urban areas.
+rural | ريفي | Rural life.
+
+## emotions2 | Emotions (B1) | المشاعر (متوسط) | 💭
+anxious | قلق | Anxious about the exam.
+ashamed | خجلان من نفسه | I'm ashamed of what I did.
+embarrassed | محرج | I felt embarrassed.
+embarrassing | محرج (للموقف) | An embarrassing moment.
+annoyed | متضايق | I'm annoyed with him.
+annoying | مزعج | An annoying noise.
+disappointed | محبط / خائب الأمل | Disappointed with the result.
+disappointing | مخيب للآمال | A disappointing film.
+frightened | مرعوب | Frightened of spiders.
+terrified | مذعور | Terrified of heights.
+delighted | مسرور جداً | Delighted to meet you.
+thrilled | متحمس جداً | I'm thrilled!
+relieved | مرتاح (بعد قلق) | I'm relieved it's over.
+grateful | ممتن | Grateful for your help.
+confused | مرتبك / محتار | I'm confused.
+confusing | محير | A confusing question.
+amazed | مندهش | I was amazed.
+shocked | مصدوم | Shocked by the news.
+satisfied | راضٍ | Satisfied customers.
+fed up | زهقان | I'm fed up with waiting.
+homesick | يحن للوطن | I felt homesick.
+envious | حاسد | Envious of his success.
+furious | غاضب جداً | She was furious.
+miserable | تعيس | I felt miserable.
+cheerful | مبتهج | A cheerful mood.
+upset about | منزعج من | Upset about the news.
+stressed | متوتر | I'm stressed at work.
+exhausted | منهك | Exhausted after work.
+mood | مزاج | In a good mood.
+emotion | عاطفة | Show your emotions.
+emotional | عاطفي | An emotional speech.
+feeling | شعور | A strange feeling.
+pleasure | متعة / سرور | It's a pleasure.
+regret | يندم / ندم | I regret it.
+guilty (feeling) | يشعر بالذنب | I feel guilty.
+hopeful | متفائل / آمل | I'm hopeful.
+hopeless | ميؤوس منه | A hopeless case.
+impressed | معجب / متأثر | I was impressed.
+inspired | مُلهَم | Inspired by her story.
+passionate | شغوف | Passionate about music.
+
+## relationships2 | Relationships (B1) | العلاقات (متوسط) | 💞
+acquaintance | معرفة / شخص تعرفه | Just an acquaintance.
+partner | شريك | My business partner.
+fiancé | خطيب | Her fiancé is a doctor.
+fiancée | خطيبة | His fiancée is lovely.
+couple | زوجان | A young couple.
+relative | قريب (من العائلة) | A close relative.
+in-laws | الأصهار | My in-laws visited.
+stepmother | زوجة الأب | A kind stepmother.
+only child | الطفل الوحيد | I'm an only child.
+upbringing | تربية | A strict upbringing.
+bond | رابطة | A strong bond.
+close | مقرّب | A close friend.
+companion | رفيق | A travel companion.
+rely on | يعتمد على | You can rely on me.
+depend on | يعتمد على | Children depend on parents.
+get engaged | يخطب | They got engaged.
+break up | ينفصل | They broke up.
+split up | ينفصلان | The band split up.
+go out with | يواعد | Is he going out with her?
+respect | احترام | Show respect.
+admire | يُعجب بـ | I admire her courage.
+appreciate | يقدّر | I appreciate your help.
+quarrel | يتشاجر | They quarrel a lot.
+conflict | صراع | Family conflict.
+misunderstanding | سوء تفاهم | It was a misunderstanding.
+reunion | لمّ شمل | A family reunion.
+generation gap | فجوة الأجيال | The generation gap.
+peer pressure | ضغط الأقران | Teenagers face peer pressure.
+loneliness | الوحدة | Loneliness is hard.
+friendship | صداقة | A long friendship.
+romance | رومانسية | A summer romance.
+lifelong | مدى الحياة | A lifelong friend.
+honesty | الصدق | Honesty is important.
+jealousy | الغيرة | Jealousy ruins love.
+encourage | يشجع | Encourage your kids.
+comfort | يواسي | Comfort a friend.
+look up to (idol) | يعتبره قدوة | Kids look up to athletes.
+socialise | يختلط اجتماعياً | I like to socialise.
+neighbourliness | حسن الجوار | Neighbourliness matters.
+treat | يعامل | Treat people kindly.
+
+## economy1 | Money & Economy | المال والاقتصاد | 📈
+economy | اقتصاد | A strong economy.
+economic | اقتصادي | Economic growth.
+economical | موفّر | An economical car.
+profit | ربح | Make a profit.
+loss | خسارة | A big loss.
+loan | قرض | A bank loan.
+debt | دين | In debt.
+interest | فائدة | Interest rates.
+invest | يستثمر | Invest in property.
+investment | استثمار | A good investment.
+savings | مدخرات | All my savings.
+expenses | مصاريف | Monthly expenses.
+bills | فواتير | Pay the bills.
+inflation | تضخم | High inflation.
+price rise | ارتفاع الأسعار | A price rise.
+cost of living | تكلفة المعيشة | The cost of living is high.
+trade | تجارة | International trade.
+import | يستورد | Import cars.
+export | يصدّر | Export cotton.
+market (economy) | سوق | The job market.
+industry | صناعة | The tourism industry.
+business | عمل تجاري | Start a business.
+company owner | صاحب شركة | A company owner.
+customer base | قاعدة عملاء | A big customer base.
+competition | منافسة | Strong competition.
+compete | يتنافس | Compete with rivals.
+supply | عرض / إمداد | Supply and demand.
+demand | طلب | High demand.
+increase | يزيد / زيادة | An increase in prices.
+decrease | ينقص / انخفاض | A decrease in sales.
+rise | يرتفع | Prices rose.
+fall (prices) | تنخفض | Prices fell.
+wealthy | ثري | A wealthy family.
+broke | مفلس | I'm broke.
+bankrupt | مفلس (رسمياً) | The company went bankrupt.
+salary increase | زيادة راتب | I got a salary increase.
+financial | مالي | Financial problems.
+property | عقار / ملكية | Property prices.
+insurance | تأمين | Car insurance.
+tax-free | معفى من الضرائب | Tax-free shopping.
+
+## arts | Arts & Culture | الفنون والثقافة | 🎭
+art gallery | معرض فني | Visit an art gallery.
+exhibition | معرض | An art exhibition.
+sculpture | منحوتة | A stone sculpture.
+statue | تمثال | A statue of Ramses.
+portrait | لوحة شخصية | A portrait of the king.
+landscape | منظر طبيعي | A landscape painting.
+artist's work | عمل فني | His work is famous.
+masterpiece | تحفة فنية | A true masterpiece.
+literature | أدب | Arabic literature.
+author | مؤلف | My favourite author.
+poet | شاعر | A great poet.
+poetry | شعر | Arabic poetry.
+plot | حبكة | An exciting plot.
+character | شخصية (رواية) | The main character.
+scene | مشهد | A sad scene.
+performance | أداء / عرض | A great performance.
+perform | يؤدي | Perform on stage.
+rehearsal | بروفة | A dress rehearsal.
+orchestra | أوركسترا | A national orchestra.
+musician | موسيقي | A talented musician.
+composer | ملحن | A famous composer.
+instrument | آلة موسيقية | Play an instrument.
+lyrics | كلمات الأغنية | Beautiful lyrics.
+melody | لحن | A sweet melody.
+rhythm | إيقاع | A fast rhythm.
+heritage | تراث | Cultural heritage.
+festival | مهرجان | A film festival.
+craft | حرفة | Traditional crafts.
+pottery | فخار | Egyptian pottery.
+design | تصميم | Interior design.
+architecture | عمارة | Islamic architecture.
+architect | مهندس معماري | A famous architect.
+talent | موهبة | A natural talent.
+talented | موهوب | A talented singer.
+creative arts | فنون إبداعية | Study creative arts.
+critic | ناقد | A film critic.
+applause | تصفيق | Loud applause.
+audience (theatre) | الجمهور | The audience loved it.
+admission | الدخول / رسوم الدخول | Free admission.
+cultural | ثقافي | Cultural events.
+
+## adjprep | Adjective + Preposition | صفة + حرف جر | 🧷
+afraid of | خائف من | Afraid of the dark.
+good at | جيد في | Good at maths.
+bad at | سيئ في | Bad at drawing.
+interested in | مهتم بـ | Interested in history.
+proud of | فخور بـ | Proud of my son.
+tired of | سئم من | Tired of waiting.
+fond of | مولع بـ | Fond of music.
+keen on | متحمس لـ | Keen on football.
+famous for | مشهور بـ | Famous for pyramids.
+responsible for | مسؤول عن | Responsible for the team.
+similar to | مشابه لـ | Similar to mine.
+different from | مختلف عن | Different from others.
+married to | متزوج من | Married to a doctor.
+worried about | قلق بشأن | Worried about money.
+excited about | متحمس بشأن | Excited about the trip.
+angry with | غاضب من (شخص) | Angry with me.
+angry about | غاضب بشأن | Angry about the delay.
+kind to | لطيف مع | Kind to animals.
+polite to | مؤدب مع | Polite to guests.
+full of | مليء بـ | Full of water.
+aware of | مدرك لـ | Aware of the danger.
+capable of | قادر على | Capable of winning.
+jealous of | غيور من | Jealous of her.
+sorry for | آسف لـ / يشفق على | Sorry for being late.
+used to | معتاد على | Used to the heat.
+ready for | مستعد لـ | Ready for the exam.
+late for | متأخر عن | Late for school.
+satisfied with | راضٍ عن | Satisfied with the service.
+pleased with | مسرور بـ | Pleased with the result.
+crazy about | مجنون بـ | Crazy about football.
+surprised at | مندهش من | Surprised at the news.
+shocked by | مصدوم من | Shocked by the price.
+bored with | يشعر بالملل من | Bored with this game.
+scared of | خائف من | Scared of snakes.
+nervous about | متوتر بشأن | Nervous about the interview.
+familiar with | مُلمّ بـ | Familiar with the area.
+suitable for | مناسب لـ | Suitable for children.
+typical of | نموذجي لـ / معهود من | Typical of him.
+dependent on | معتمد على | Dependent on his parents.
+addicted to | مدمن على | Addicted to games.
+
+## education2 | Education (B1) | التعليم (متوسط) | 📚
+academic | أكاديمي | Academic success.
+assignment | تكليف / واجب | Hand in your assignment.
+essay | مقال | Write an essay.
+scholarship | منحة دراسية | Win a scholarship.
+tuition fees | رسوم دراسية | High tuition fees.
+campus | الحرم الجامعي | Live on campus.
+undergraduate | طالب جامعي | An undergraduate course.
+postgraduate | دراسات عليا | A postgraduate degree.
+master's degree | ماجستير | A master's degree in law.
+PhD | دكتوراه | She has a PhD.
+professor | أستاذ جامعي | A professor of physics.
+tutor | مدرس خصوصي / مرشد | A private tutor.
+seminar | ندوة | A weekly seminar.
+deadline (essay) | موعد التسليم | The essay deadline.
+plagiarism | سرقة أدبية | Plagiarism is cheating.
+curriculum | منهج | The school curriculum.
+syllabus | مقرر دراسي | Check the syllabus.
+enrol | يلتحق / يسجل | Enrol on a course.
+drop out | يترك الدراسة | He dropped out of college.
+distance learning | التعلم عن بعد | Distance learning is popular.
+e-learning | التعلم الإلكتروني | An e-learning platform.
+concentrate | يركز | Concentrate on your work.
+concentration | تركيز | Lack of concentration.
+learn by heart | يحفظ عن ظهر قلب | Learn the poem by heart.
+take notes | يدون ملاحظات | Take notes in class.
+hand in | يسلّم | Hand in your homework.
+catch up | يلحق بالركب | Catch up with the class.
+fall behind | يتأخر عن الركب | Don't fall behind.
+strict | صارم | A strict teacher.
+discipline | انضباط | School discipline.
+literacy | محو الأمية / القدرة على القراءة | Literacy rates.
+illiterate | أمّي | Illiterate adults.
+gifted | موهوب | Gifted children.
+mixed-ability | متفاوت المستوى | A mixed-ability class.
+state school | مدرسة حكومية | A state school.
+boarding school | مدرسة داخلية | A boarding school in England.
+cheat (exam) | يغش في الامتحان | Never cheat in an exam.
+retake | يعيد الامتحان | Retake the exam.
+results | النتائج | Exam results.
+specialise in | يتخصص في | Specialise in medicine.
+
+## get | Expressions with GET | تعبيرات مع get | 🎯
+get better | يتحسن | My English is getting better.
+get worse | يسوء | The weather got worse.
+get angry | يغضب | Don't get angry.
+get bored | يشعر بالملل | I get bored easily.
+get dressed up | يتأنق | Get dressed up for the party.
+get ready | يستعد | Get ready for school.
+get home | يصل للمنزل | I got home late.
+get to know | يتعرف على | Get to know your neighbours.
+get a job | يحصل على وظيفة | He got a job in Dubai.
+get a call | يتلقى مكالمة | I got a call from Ali.
+get lost in | يتوه في | We got lost in the market.
+get in touch | يتواصل | Get in touch with me.
+get the bus | يركب الحافلة | I get the bus to work.
+get tired | يتعب | I get tired quickly.
+get old | يكبر في السن | My dad is getting old.
+get wet | يتبلل | We got wet in the rain.
+get hurt | يُصاب | He got hurt playing.
+get a grade | يحصل على درجة | I got an A.
+get permission | يحصل على إذن | Get permission first.
+get the point | يفهم المقصود | I get the point.
+get it | يفهمها | Do you get it?
+get used to | يعتاد على | I got used to the noise.
+get away | يهرب / يبتعد | Get away from here!
+get back | يعود | When did you get back?
+get through | يجتاز | Get through the exam.
+get out | يخرج | Get out of the car.
+get in | يدخل (سيارة) | Get in the car.
+get together with | يجتمع مع | Get together with friends.
+get a divorce | يطلّق | They got a divorce.
+get a chance | تتاح له فرصة | I didn't get a chance.
+
+## housing | Housing & Living | السكن والمعيشة | 🏡
+accommodation | سكن | Student accommodation.
+housing | الإسكان | Cheap housing.
+detached house | منزل مستقل | A big detached house.
+semi-detached | منزل نصف مستقل | A semi-detached house.
+villa | فيلا | A villa by the sea.
+cottage | كوخ ريفي | A small cottage.
+studio flat | استوديو | A tiny studio flat.
+block of flats | عمارة سكنية | A tall block of flats.
+tenant | مستأجر | The tenant pays rent.
+owner | مالك | The owner of the flat.
+mortgage | قرض عقاري | Pay the mortgage.
+deposit | تأمين / عربون | A month's deposit.
+estate agent | سمسار عقارات | Call an estate agent.
+for sale | للبيع | House for sale.
+to let | للإيجار | Flat to let.
+share a flat | يتشارك شقة | I share a flat with friends.
+flatmate | شريك السكن | My flatmate is tidy.
+move in | ينتقل للسكن | We moved in last week.
+move out | ينتقل من السكن | They moved out.
+renovate | يجدد | Renovate the kitchen.
+repair | يصلح / إصلاح | Repair the roof.
+leak | تسريب | A water leak.
+bills (utilities) | فواتير المرافق | Utility bills are high.
+gas bill | فاتورة الغاز | Pay the gas bill.
+heating | تدفئة | Central heating.
+location | موقع | A great location.
+facilities | مرافق | Good facilities.
+neighbour noise | إزعاج الجيران | Neighbour noise is a problem.
+view (from window) | إطلالة | A view of the Nile.
+residential | سكني | A residential area.
+crowded flat | شقة مزدحمة | A crowded flat.
+basement | بدروم | A dark basement.
+ground floor | الدور الأرضي | We live on the ground floor.
+top floor | الدور الأخير | The top floor has a view.
+gate (house) | بوابة | Close the gate.
+fence | سور / سياج | A wooden fence.
+yard | فناء | A back yard.
+security guard | حارس أمن | The building's security guard.
+doorman | بواب | Ask the doorman.
+neighbourhood watch | حراسة الحي | Join the neighbourhood watch.
+
+## sport2 | Sport & Competition | الرياضة والمنافسة | 🏆
+athlete | رياضي | A professional athlete.
+opponent | منافس / خصم | A strong opponent.
+rival | منافس | Rival teams.
+referee | حكم | The referee blew the whistle.
+spectator | متفرج | Thousands of spectators.
+tournament | بطولة | A tennis tournament.
+league | دوري | The Premier League.
+championship | بطولة | The world championship.
+medal | ميدالية | A gold medal.
+trophy | كأس / جائزة | Lift the trophy.
+record | رقم قياسي | Break a record.
+beat | يهزم | We beat them 3-0.
+draw | تعادل | The match ended in a draw.
+defeat | هزيمة / يهزم | A heavy defeat.
+victory | انتصار | A great victory.
+train | يتدرب | Train every day.
+training | تدريب | Hard training.
+stamina | قدرة على التحمل | Build stamina.
+skillful | ماهر | A skillful player.
+foul | خطأ (رياضي) | A foul in the box.
+penalty | ركلة جزاء | He scored a penalty.
+half-time | استراحة بين الشوطين | The score at half-time.
+extra time | وقت إضافي | They won in extra time.
+captain | قائد الفريق | The team captain.
+squad | تشكيلة | The national squad.
+kit | زي الفريق | The team kit.
+cheer | يشجع / يهتف | Cheer for your team.
+amateur | هاوٍ | An amateur player.
+professional player | لاعب محترف | A professional player.
+Olympic Games | الألعاب الأولمبية | The Olympic Games.
+athletics | ألعاب القوى | Athletics competition.
+marathon | ماراثون | Run a marathon.
+squash | إسكواش | Egypt is great at squash.
+wrestling | مصارعة | Wrestling match.
+weightlifting | رفع الأثقال | Weightlifting champion.
+diving | غوص | Diving in the Red Sea.
+horse riding | ركوب الخيل | Horse riding lessons.
+sportsmanship | الروح الرياضية | Good sportsmanship.
+compete in | يشارك في منافسة | Compete in the Olympics.
+warm up | يُحمّي | Warm up before playing.
+
+## food2 | Food & Cooking (B1) | الطعام والطهي (متوسط) | 🥘
+ingredient | مكوّن | Fresh ingredients.
+cuisine | مطبخ (أسلوب طهي) | Egyptian cuisine.
+flavour | نكهة | A strong flavour.
+spice | بهار | Add some spices.
+herb | عشب (توابل) | Fresh herbs.
+slice | شريحة / يقطع شرائح | Slice the bread.
+chop | يفرم / يقطع | Chop the onions.
+peel | يقشر | Peel the potatoes.
+grate | يبشر | Grate the cheese.
+stir | يقلّب | Stir the soup.
+season (food) | يتبّل | Season with salt.
+roast | يحمّر في الفرن | Roast the chicken.
+steam | يطهو بالبخار | Steam the vegetables.
+grill | يشوي | Grill the meat.
+burnt | محروق | The toast is burnt.
+overcooked | مطهو أكثر من اللازم | Overcooked rice.
+undercooked | غير مطهو جيداً | The chicken is undercooked.
+homemade | منزلي الصنع | Homemade bread.
+leftovers | بواقي الطعام | Eat the leftovers.
+dairy | منتجات الألبان | Dairy products.
+wholemeal | قمح كامل | Wholemeal bread.
+organic | عضوي | Organic vegetables.
+processed food | أطعمة مصنعة | Avoid processed food.
+nutrition | تغذية | Good nutrition.
+nutritious | مغذٍ | A nutritious meal.
+fibre | ألياف | Rich in fibre.
+starving | جائع جداً | I'm starving!
+mouth-watering | يسيل اللعاب | A mouth-watering dish.
+bland | بلا طعم | Bland food.
+crispy | مقرمش | Crispy chicken.
+juicy | عصيري | A juicy orange.

@@ -1,0 +1,551 @@
+## routine | Daily Routine | الروتين اليومي | ⏰
+get up | ينهض من السرير | I get up at six.
+get dressed | يرتدي ملابسه | I get dressed quickly.
+brush | يفرش | I brush my teeth twice a day.
+comb | يمشط | She combs her hair.
+shower | دش / يستحم | I have a shower every morning.
+bath | حمام (بانيو) | The baby has a bath.
+shave | يحلق | My father shaves every day.
+leave | يغادر | I leave home at seven.
+arrive | يصل | I arrive at work at eight.
+start | يبدأ | Lessons start at nine.
+finish | ينهي | I finish work at five.
+return | يعود | I return home at six.
+relax | يسترخي | I relax after dinner.
+rest | يستريح | Rest for ten minutes.
+nap | قيلولة | Grandpa takes a nap.
+go to bed | يذهب للنوم | I go to bed at ten.
+fall asleep | يغفو | I fall asleep quickly.
+dream | حلم / يحلم | I had a nice dream.
+alarm | منبه | My alarm rings at six.
+early | مبكراً | I wake up early.
+late | متأخراً | Don't be late.
+usually | عادةً | I usually walk to work.
+always | دائماً | I always drink tea.
+often | غالباً | We often eat fish.
+sometimes | أحياناً | Sometimes I cook.
+never | أبداً | I never smoke.
+every day | كل يوم | I study every day.
+once | مرة واحدة | I swim once a week.
+twice | مرتين | I call her twice a day.
+daily | يومي | My daily routine.
+quickly | بسرعة | He eats quickly.
+slowly | ببطء | Speak slowly, please.
+together | معاً | We eat together.
+alone | وحيداً / بمفرده | She lives alone.
+then | ثم | I eat, then I sleep.
+after | بعد | After school, I play.
+before | قبل | Wash your hands before lunch.
+during | أثناء | Don't talk during the lesson.
+until | حتى | Wait until six.
+again | مرة أخرى | Say it again.
+
+## jobs | Jobs | الوظائف | 👷
+job | وظيفة | What is your job?
+work | عمل | I go to work by car.
+nurse | ممرضة | The nurse is helpful.
+engineer | مهندس | My brother is an engineer.
+pilot | طيار | The pilot flies the plane.
+driver | سائق | The bus driver is careful.
+farmer | مزارع | The farmer grows wheat.
+police officer | ضابط شرطة | Call a police officer.
+firefighter | رجل إطفاء | Firefighters are brave.
+cook | طباخ | The cook makes good food.
+chef | شيف | A famous chef.
+waiter | نادل | The waiter brings the menu.
+dentist | طبيب أسنان | Visit the dentist.
+lawyer | محامٍ | She is a lawyer.
+shop assistant | بائع في متجر | The shop assistant is kind.
+cashier | كاشير | Pay the cashier.
+mechanic | ميكانيكي | The mechanic fixes cars.
+builder | عامل بناء | Builders build houses.
+carpenter | نجار | The carpenter makes tables.
+plumber | سباك | Call a plumber.
+electrician | كهربائي | The electrician fixed the light.
+painter | دهان / رسام | The painter paints walls.
+artist | فنان | She is an artist.
+singer | مغنٍ | A famous singer.
+actor | ممثل | He is a good actor.
+writer | كاتب | The writer wrote a book.
+journalist | صحفي | The journalist asks questions.
+photographer | مصور | A wedding photographer.
+secretary | سكرتير | The secretary answers the phone.
+manager | مدير | Talk to the manager.
+businessman | رجل أعمال | A rich businessman.
+soldier | جندي | The soldier is strong.
+vet | طبيب بيطري | Take the dog to the vet.
+tailor | خياط | The tailor makes suits.
+barber | حلاق | I go to the barber.
+baker | خباز | The baker makes bread.
+butcher | جزار | Buy meat from the butcher.
+postman | ساعي البريد | The postman brings letters.
+guard | حارس | A security guard.
+office | مكتب | I work in an office.
+factory | مصنع | A car factory.
+company | شركة | A big company.
+boss | مدير / رئيس | My boss is nice.
+salary | راتب | A good salary.
+
+## feelings | Feelings | المشاعر | 😊
+feel | يشعر | I feel happy.
+glad | مسرور | I'm glad to see you.
+excited | متحمس | I'm excited about the trip.
+bored | يشعر بالملل | I'm bored at home.
+boring | ممل | A boring film.
+interested | مهتم | I'm interested in art.
+interesting | ممتع / مثير للاهتمام | An interesting book.
+scared | خائف | I'm scared of dogs.
+afraid | خائف | Don't be afraid.
+worried | قلق | Mum is worried.
+surprised | مندهش | I was surprised.
+nervous | متوتر | I'm nervous before exams.
+calm | هادئ | Stay calm.
+proud | فخور | I'm proud of you.
+lonely | وحيد (بشعور الوحدة) | He feels lonely.
+upset | منزعج | She is upset.
+sleepy | نعسان | I'm sleepy.
+sick | مريض | I feel sick.
+ill | مريض | She is ill today.
+well | بصحة جيدة | I'm not well.
+hurt | يؤلم / مجروح | My hand hurts.
+love | حب | Love your family.
+hate | يكره | I hate onions.
+laugh | يضحك | They laugh a lot.
+shout | يصرخ | Don't shout!
+worry | يقلق | Don't worry.
+hope | يأمل | I hope you are well.
+miss | يفتقد | I miss my friend.
+enjoy | يستمتع | Enjoy your meal.
+fear | خوف | Fear of the dark.
+joy | فرح | Tears of joy.
+shy | خجول | The girl is shy.
+friendly | ودود | A friendly dog.
+polite | مهذب | Be polite.
+rude | وقح | Don't be rude.
+
+## transport | Transport & Travel | المواصلات والسفر | 🚌
+transport | مواصلات | Public transport is cheap.
+metro | مترو | Take the metro.
+tram | ترام | The tram in Alexandria.
+motorbike | دراجة نارية | He rides a motorbike.
+ship | سفينة | A big ship.
+lorry (truck) | شاحنة | A heavy lorry.
+van | عربة نقل صغيرة | A white van.
+ticket | تذكرة | A train ticket.
+seat | مقعد | Is this seat free?
+passenger | راكب | The passengers are waiting.
+journey | رحلة (مسافة) | A long journey.
+trip | رحلة | A school trip.
+travel | يسافر | I love to travel.
+visit | يزور | Visit your grandma.
+drive | يقود | Can you drive?
+ride | يركب | Ride a bike.
+fly | يطير | Birds fly.
+catch | يلحق / يمسك | Catch the bus.
+miss | يفوته | I missed the train.
+get on | يركب (وسيلة) | Get on the bus.
+get off | ينزل من | Get off at the next stop.
+stop | محطة / يتوقف | The bus stop.
+map | خريطة | Look at the map.
+left | يسار | Turn left.
+right | يمين | Turn right.
+straight | مستقيم | Go straight on.
+near | قريب | The shop is near.
+far | بعيد | Is it far?
+corner | ناصية / زاوية | At the corner.
+traffic | مرور / زحام | Heavy traffic.
+traffic light | إشارة مرور | Stop at the traffic light.
+bridge | جسر | Cross the bridge.
+passport | جواز سفر | Show your passport.
+suitcase | حقيبة سفر | My suitcase is heavy.
+hotel | فندق | A nice hotel.
+holiday | عطلة | Summer holiday.
+tourist | سائح | Many tourists visit Luxor.
+country | دولة / ريف | Egypt is my country.
+abroad | في الخارج | He works abroad.
+fast | بسرعة | Don't drive fast.
+
+## shopping | Shopping & Money | التسوق والمال | 🛒
+money | مال | I need money.
+pound | جنيه | Ten pounds.
+price | سعر | What is the price?
+cost | يكلف | It costs five pounds.
+pay | يدفع | Pay at the cashier.
+sell | يبيع | They sell fruit.
+spend | ينفق | Don't spend too much.
+save | يدخر / ينقذ | Save money.
+cash | نقود | Pay in cash.
+card | بطاقة | Pay by card.
+change | الباقي / يغير | Here is your change.
+receipt | إيصال | Keep the receipt.
+customer | زبون | The customer is right.
+size | مقاس | What size are you?
+small | صغير | A small size.
+medium | متوسط | Medium, please.
+large | كبير | A large pizza.
+try on | يجرب (ملابس) | Can I try it on?
+fit | يناسب (مقاساً) | It fits well.
+how much | بكم | How much is it?
+how many | كم عدد | How many apples?
+kilo | كيلو | A kilo of tomatoes.
+piece | قطعة | A piece of cake.
+bag | كيس | A plastic bag.
+basket | سلة | A shopping basket.
+mall | مول | Let's go to the mall.
+bakery | مخبز | The bakery opens early.
+pharmacy | صيدلية | Buy medicine at the pharmacy.
+bookshop | مكتبة لبيع الكتب | A small bookshop.
+open | يفتح | The shop opens at nine.
+sale | تخفيضات | There's a sale today.
+discount | خصم | A 20% discount.
+wallet | محفظة | I lost my wallet.
+list | قائمة | A shopping list.
+need | يحتاج | We need milk.
+enough | كافٍ | Enough money.
+want | يريد | I want this one.
+choose | يختار | Choose a colour.
+order | يطلب | Order a pizza.
+deliver | يوصّل | They deliver food.
+
+## kitchen | Kitchen & Cooking | المطبخ والطبخ | 🍳
+cooker (stove) | موقد | The pot is on the cooker.
+oven | فرن | Bake it in the oven.
+microwave | ميكروويف | Heat it in the microwave.
+pot | حلة / قدر | A big pot.
+pan | مقلاة | Fry the eggs in a pan.
+kettle | غلاية | Boil water in the kettle.
+bowl | سلطانية / وعاء | A bowl of soup.
+tray | صينية | Put the cups on the tray.
+recipe | وصفة | Follow the recipe.
+boil | يغلي | Boil the eggs.
+fry | يقلي | Fry the fish.
+bake | يخبز | Bake a cake.
+cut | يقطع | Cut the bread.
+mix | يخلط | Mix the flour and milk.
+pour | يصب | Pour the tea.
+taste | يتذوق / طعم | Taste the soup.
+smell | رائحة / يشم | It smells good.
+heat | يسخّن | Heat the milk.
+wash up | يغسل الأطباق | I wash up after dinner.
+flour | دقيق | Two cups of flour.
+oil | زيت | Olive oil.
+pepper | فلفل | Salt and pepper.
+honey | عسل | Bread and honey.
+jam | مربى | Strawberry jam.
+yoghurt | زبادي | Fruit yoghurt.
+beans | فول / فاصوليا | Beans for breakfast.
+lentils | عدس | Lentil soup.
+pasta | مكرونة | Pasta with sauce.
+sauce | صلصة | Tomato sauce.
+cucumber | خيار | Cucumber salad.
+garlic | ثوم | A clove of garlic.
+watermelon | بطيخ | Cold watermelon.
+strawberry | فراولة | Fresh strawberries.
+dates | بلح / تمر | Dates in Ramadan.
+nuts | مكسرات | A bag of nuts.
+snack | وجبة خفيفة | A healthy snack.
+meal | وجبة | Three meals a day.
+fresh | طازج | Fresh fish.
+spicy | حار (متبل) | Spicy food.
+salty | مالح | Too salty.
+
+## hobbies | Hobbies & Free Time | الهوايات ووقت الفراغ | 🎯
+hobby | هواية | My hobby is reading.
+free time | وقت الفراغ | In my free time I draw.
+reading | القراءة | I like reading.
+drawing | الرسم | Drawing is fun.
+painting | التلوين / لوحة | A beautiful painting.
+cooking | الطبخ | She enjoys cooking.
+gardening | البستنة | Grandpa loves gardening.
+fishing | صيد السمك | We go fishing.
+camping | التخييم | Camping in the desert.
+shopping | التسوق | Mum likes shopping.
+chess | شطرنج | Can you play chess?
+cards | ورق اللعب | Play cards.
+video games | ألعاب الفيديو | He plays video games.
+collect | يجمع | I collect stamps.
+stamp | طابع بريد | An old stamp.
+photograph | صورة | Take a photograph.
+camera | كاميرا | A new camera.
+internet | إنترنت | I use the internet.
+chat | يدردش | Chat with friends.
+message | رسالة | Send a message.
+email | بريد إلكتروني | Write an email.
+website | موقع إلكتروني | A useful website.
+online | عبر الإنترنت | I study online.
+magazine | مجلة | A sports magazine.
+newspaper | جريدة | Dad reads the newspaper.
+novel | رواية | A long novel.
+poem | قصيدة | A short poem.
+dance | رقص | A traditional dance.
+concert | حفلة موسيقية | A rock concert.
+theatre | مسرح | Go to the theatre.
+museum | متحف | The Egyptian Museum.
+walk | نزهة سيراً | Go for a walk.
+picnic | نزهة (طعام في الهواء الطلق) | A picnic in the park.
+join | ينضم | Join our club.
+club | نادٍ | A sports club.
+practise | يتمرن | Practise every day.
+favourite | مفضل | My favourite hobby.
+spare time | وقت الفراغ | What do you do in your spare time?
+
+## sports | Sports | الرياضة | ⚽
+sport | رياضة | I like sport.
+basketball | كرة السلة | Play basketball.
+volleyball | كرة الطائرة | Volleyball on the beach.
+tennis | تنس | Tennis is fast.
+handball | كرة اليد | Egypt is good at handball.
+swimming | السباحة | Swimming is good exercise.
+running | الجري | I go running.
+cycling | ركوب الدراجات | Cycling in the park.
+boxing | الملاكمة | A boxing match.
+karate | كاراتيه | He does karate.
+gym | صالة رياضية | I go to the gym.
+exercise | تمرين | Exercise every day.
+match | مباراة | A football match.
+player | لاعب | A great player.
+coach | مدرب | The coach is strict.
+goal | هدف | He scored a goal.
+score | يحرز / نتيجة | What's the score?
+race | سباق | He won the race.
+winner | الفائز | The winner gets a prize.
+champion | بطل | A world champion.
+prize | جائزة | First prize.
+cup | كأس | The World Cup.
+stadium | ملعب | A big stadium.
+pitch | أرض الملعب | The football pitch.
+pool | حمام سباحة | Swim in the pool.
+kick | يركل | Kick the ball.
+throw | يرمي | Throw the ball.
+hit | يضرب | Hit the ball.
+fan | مشجع | A football fan.
+fit | لائق بدنياً | Stay fit.
+
+## chores | House Chores | الأعمال المنزلية | 🧹
+chores | الأعمال المنزلية | I help with the chores.
+tidy | يرتب | Tidy your room.
+sweep | يكنس | Sweep the floor.
+mop | يمسح الأرض | Mop the kitchen floor.
+dust | يزيل الغبار | Dust the shelves.
+vacuum | يكنس بالمكنسة الكهربائية | Vacuum the carpet.
+iron | يكوي / مكواة | Iron your shirt.
+laundry | غسيل الملابس | Do the laundry.
+washing machine | غسالة | Put the clothes in the washing machine.
+make the bed | يرتب السرير | Make your bed every morning.
+lay the table | يجهز السفرة | Lay the table for dinner.
+rubbish | قمامة | Take out the rubbish.
+bin | سلة مهملات | Put it in the bin.
+feed | يطعم | Feed the cat.
+water | يسقي | Water the plants.
+fix | يصلح | Dad fixes the chair.
+broom | مكنسة | Where is the broom?
+bucket | دلو | A bucket of water.
+dishes | أطباق | Wash the dishes.
+dishwasher | غسالة أطباق | Put the plates in the dishwasher.
+messy | فوضوي | A messy room.
+tidy | مرتب | A tidy desk.
+neat | منظم | Neat handwriting.
+help | مساعدة | Thanks for your help.
+share | يتشارك | Share the work.
+
+## health | Health | الصحة | 🩺
+health | صحة | Health is important.
+healthy | صحي | Healthy food.
+headache | صداع | I have a headache.
+toothache | ألم أسنان | A bad toothache.
+stomach ache | مغص | I have a stomach ache.
+cold | زكام / برد | I have a cold.
+cough | سعال / يكح | A bad cough.
+fever | حمى | He has a fever.
+flu | إنفلونزا | She has the flu.
+pain | ألم | Pain in my back.
+medicine | دواء | Take your medicine.
+pill | حبة دواء | Take one pill.
+clinic | عيادة | The doctor's clinic.
+appointment | موعد | A doctor's appointment.
+check | يفحص | Check your eyes.
+rest | راحة | You need rest.
+better | أفضل | I feel better.
+worse | أسوأ | It's getting worse.
+blood | دم | Red blood.
+bone | عظمة | A broken bone.
+break | يكسر | He broke his arm.
+fall | يقع | Don't fall.
+ambulance | إسعاف | Call an ambulance.
+emergency | طوارئ | It's an emergency!
+sneeze | يعطس | Cover your mouth when you sneeze.
+temperature | درجة الحرارة | Take his temperature.
+weight | وزن | Watch your weight.
+diet | نظام غذائي | A healthy diet.
+vitamin | فيتامين | Vitamin C.
+sleep | نوم | Get enough sleep.
+
+## countries | Countries & Nationalities | الدول والجنسيات | 🌍
+Egypt | مصر | I live in Egypt.
+Egyptian | مصري | He is Egyptian.
+Saudi Arabia | السعودية | My uncle works in Saudi Arabia.
+Saudi | سعودي | A Saudi student.
+England | إنجلترا | London is in England.
+English | إنجليزي | English tea.
+Britain | بريطانيا | Britain is an island.
+British | بريطاني | A British accent.
+America | أمريكا | She went to America.
+American | أمريكي | An American film.
+France | فرنسا | Paris is in France.
+French | فرنسي | French bread.
+Germany | ألمانيا | Germany makes cars.
+German | ألماني | German cars.
+Italy | إيطاليا | Pizza is from Italy.
+Italian | إيطالي | Italian food.
+Spain | إسبانيا | Madrid is in Spain.
+Spanish | إسباني | She speaks Spanish.
+China | الصين | China is big.
+Chinese | صيني | Chinese food.
+Japan | اليابان | Tokyo is in Japan.
+Japanese | ياباني | Japanese cars.
+Turkey | تركيا | We visited Turkey.
+Turkish | تركي | Turkish coffee.
+India | الهند | India has many people.
+Indian | هندي | Indian food is spicy.
+Morocco | المغرب | Morocco is beautiful.
+Jordan | الأردن | Petra is in Jordan.
+nationality | جنسية | What's your nationality?
+language | لغة | I speak two languages.
+capital | عاصمة | Cairo is the capital of Egypt.
+world | العالم | Around the world.
+foreign | أجنبي | A foreign language.
+flag | علم | The Egyptian flag.
+north | شمال | North of the city.
+south | جنوب | South Africa.
+east | شرق | The sun rises in the east.
+west | غرب | The sun sets in the west.
+
+## opposites | Opposites & Describing | الأضداد والوصف | ↔️
+young | شاب | A young man.
+short | قصير القامة | She is short.
+fat | سمين | A fat cat.
+thin | نحيف | A thin man.
+high | عالٍ | A high wall.
+low | منخفض | A low price.
+wide | عريض | A wide street.
+narrow | ضيق | A narrow road.
+deep | عميق | Deep water.
+shallow | ضحل | Shallow water.
+thick | سميك | A thick book.
+early | مبكر | An early train.
+late | متأخر | A late train.
+dangerous | خطير | A dangerous road.
+safe | آمن | A safe place.
+noisy | صاخب | A noisy class.
+clever | ذكي | A clever student.
+stupid | غبي | A stupid mistake.
+true | صحيح / حقيقي | A true story.
+false | خاطئ | True or false?
+first | أولاً | First, wash your hands.
+last | آخر | The last page.
+inside | داخل | Stay inside.
+outside | خارج | Play outside.
+up | لأعلى | Look up.
+down | لأسفل | Sit down.
+above | فوق | Above the door.
+below | تحت | Below the table.
+behind | خلف | Behind the house.
+between | بين | Between you and me.
+next to | بجانب | Sit next to me.
+opposite | مقابل | The bank is opposite the school.
+everything | كل شيء | Everything is fine.
+nothing | لا شيء | Nothing is wrong.
+something | شيء ما | I want something to eat.
+someone | شخص ما | Someone is at the door.
+everyone | الجميع | Hello, everyone.
+nobody | لا أحد | Nobody is here.
+very | جداً | Very good.
+too | أيضاً / أكثر من اللازم | I like it too.
+also | أيضاً | I also speak French.
+only | فقط | Only one.
+
+## weather | Weather & Seasons | الطقس والفصول | 🌦️
+weather | طقس | The weather is nice today.
+season | فصل | Summer is my favourite season.
+spring | الربيع | Flowers grow in spring.
+summer | الصيف | It's hot in summer.
+autumn | الخريف | Leaves fall in autumn.
+winter | الشتاء | It's cold in winter.
+rainy | ممطر | A rainy day.
+cloudy | غائم | It's cloudy today.
+windy | عاصف | A windy afternoon.
+foggy | ضبابي | A foggy morning.
+snow | ثلج | Snow is white.
+storm | عاصفة | A big storm.
+thunder | رعد | I'm scared of thunder.
+lightning | برق | A flash of lightning.
+warm | دافئ | A warm evening.
+cool | منعش / بارد قليلاً | A cool breeze.
+degree | درجة | Thirty degrees.
+umbrella | مظلة | Take an umbrella.
+sunshine | أشعة الشمس | Enjoy the sunshine.
+ice | جليد | Ice in my drink.
+humid | رطب | Alexandria is humid.
+forecast | توقعات الطقس | The weather forecast.
+rainbow | قوس قزح | A beautiful rainbow.
+sand | رمل | The sand is hot.
+dust | غبار / تراب | A dust storm.
+
+## appearance | Describing People | وصف الأشخاص | 🧑
+appearance | المظهر | Don't judge by appearance.
+look like | يشبه | You look like your father.
+handsome | وسيم | A handsome man.
+pretty | جميلة | A pretty girl.
+curly | مجعد | Curly hair.
+straight hair | شعر ناعم | She has straight hair.
+blond | أشقر | Blond hair.
+bald | أصلع | My uncle is bald.
+moustache | شارب | He has a moustache.
+slim | رشيق | She is slim.
+medium height | متوسط الطول | He is of medium height.
+middle-aged | في منتصف العمر | A middle-aged woman.
+smart | أنيق / ذكي | You look smart.
+beautiful eyes | عيون جميلة | She has beautiful eyes.
+lazy | كسول | Don't be lazy.
+hard-working | مجتهد | A hard-working student.
+honest | أمين / صادق | An honest man.
+generous | كريم | A generous friend.
+patient | صبور | Be patient.
+brave | شجاع | A brave soldier.
+careful | حريص | Be careful.
+helpful | خدوم | A helpful neighbour.
+quiet | هادئ الطبع | A quiet boy.
+cheerful | مرح | A cheerful girl.
+serious | جاد | A serious teacher.
+selfish | أناني | Don't be selfish.
+nice | لطيف | He's a nice guy.
+character | شخصية / طبع | She has a strong character.
+personality | شخصية | A nice personality.
+wear glasses | يرتدي نظارة | My mum wears glasses.
+
+## tech | Technology Basics | التكنولوجيا الأساسية | 💻
+laptop | لابتوب | My laptop is fast.
+tablet | جهاز لوحي | Kids use tablets.
+screen | شاشة | A big screen.
+keyboard | لوحة مفاتيح | Type on the keyboard.
+mouse (computer) | ماوس | Click the mouse.
+charger | شاحن | Where is my charger?
+battery | بطارية | My battery is low.
+app | تطبيق | Download the app.
+password | كلمة سر | Don't share your password.
+click | ينقر | Click here.
+type | يكتب على لوحة المفاتيح | Type your name.
+download | يحمّل | Download the file.
+upload | يرفع | Upload a photo.
+search | يبحث | Search on Google.
+send | يرسل | Send me a message.
+receive | يستقبل | I received your email.
+turn on | يشغّل | Turn on the light.
+turn off | يطفئ | Turn off the TV.
+video | فيديو | Watch a video.
+text | رسالة نصية / يراسل | Text me later.
+camera phone | كاميرا الهاتف | Take a picture with your phone.
+headphones | سماعات | Use your headphones.
+speaker | سماعة / متحدث | A loud speaker.
+Wi-Fi | واي فاي | What's the Wi-Fi password?
+account | حساب | Create an account.

@@ -1,0 +1,60 @@
+### The Marshmallow Test Revisited | إعادة النظر في اختبار المارشميلو | 🍬
+In the late 1960s, psychologist Walter Mischel conducted a now-famous experiment at Stanford University. Young children were offered a choice: eat one marshmallow immediately, or wait fifteen minutes alone in a room and receive two. Years later, Mischel's team found that the children who had waited tended to have higher exam scores, better health and greater success as adults. The conclusion seemed clear: self-control — the ability to delay gratification — was a key to success.
+The study became enormously influential, inspiring parenting books and school programmes designed to teach willpower. But in 2018, a team of researchers attempted to replicate it with a much larger and more diverse sample of over 900 children. Their findings were considerably more modest.
+Once they took into account factors such as family income and the mother's education, the link between waiting and later success largely disappeared. Children from wealthier families, it appeared, were more likely to wait — perhaps because they trusted that the promised reward would actually arrive. For a child from an unstable environment, where promises are frequently broken, taking the marshmallow immediately might be a perfectly rational decision.
+The revised interpretation doesn't mean that self-control is unimportant. Rather, it suggests that behaviour cannot be understood in isolation from circumstances — a valuable lesson for anyone who studies human beings.
+Q: What was the original conclusion? | Sugar is harmful. | *Self-control predicts success. | Rich children are smarter.
+Q: How did the 2018 study differ? | It used adults. | *It had a larger and more diverse sample. | It used chocolate.
+Q: What factor largely explained the link? | the children's age | *family background such as income | the time of day
+Q: Why might taking the marshmallow be rational for some children? | They were hungry. | *Promises in their environment were often broken. | They didn't understand the rules.
+
+### The Rise and Fall of the Library of Alexandria | صعود مكتبة الإسكندرية وسقوطها | 📜
+Founded in the third century BC under the Ptolemaic dynasty, the Library of Alexandria was the most ambitious intellectual project of the ancient world. Its aim was nothing less than to collect all the knowledge of humanity. Ships arriving in the harbour were reportedly searched for books; any scrolls found were copied, and the library kept the originals while returning the copies to their owners.
+At its height, the library may have held hundreds of thousands of scrolls, and it attracted the greatest scholars of the age. It was here that Eratosthenes calculated the circumference of the Earth with remarkable accuracy, and that the Hebrew scriptures were translated into Greek.
+The popular story holds that the library was destroyed in a single catastrophic fire. Historians now believe its decline was far more gradual. A fire during Julius Caesar's siege in 48 BC probably damaged part of the collection, but the institution continued for centuries. Its downfall was caused by a combination of reduced funding, political instability and the expulsion of intellectuals — a slow erosion rather than a dramatic end.
+In 2002, Egypt inaugurated the Bibliotheca Alexandrina near the original site — a striking modern building intended to revive the spirit of its ancient predecessor as a centre of learning and dialogue.
+Q: What was the library's aim? | to store gold | *to collect all human knowledge | to train soldiers
+Q: What happened to books found on ships? | They were burnt. | *They were copied, and the library kept the originals. | They were sold.
+Q: What did Eratosthenes calculate? | the distance to the moon | *the Earth's circumference | the speed of light
+Q: How do historians now explain the library's decline? | a single fire | *a gradual process of funding cuts and instability | an earthquake
+
+### Living with Imposter Syndrome | التعايش مع متلازمة المحتال | 🎭
+Despite graduating top of her class and being promoted twice in three years, Rania constantly felt like a fraud. Every time she received praise, she attributed it to luck or to others' kindness. She lived in fear that one day her colleagues would discover she wasn't as competent as they believed.
+Psychologists call this "imposter syndrome". First described in the 1970s, it is surprisingly common — studies suggest that up to 70% of people experience it at some point. Ironically, it particularly affects high achievers, as well as people who are the first in their family to attend university or who belong to under-represented groups in their profession.
+The consequences can be significant: perfectionism, overwork, anxiety and a reluctance to apply for promotions or share ideas. Paradoxically, people with genuine incompetence often show the opposite tendency, overestimating their abilities — a phenomenon known as the Dunning–Kruger effect.
+Rania found that several strategies helped. She started keeping a "success file" with positive feedback and achievements to read when doubt arose. She talked openly with a mentor, who admitted to having the same feelings. Above all, she learned to recognise that feeling like an imposter is not evidence of being one. "The feeling hasn't disappeared," she says, "but it no longer controls my decisions."
+Q: How did Rania explain her successes? | hard work | *luck or others' kindness | her talent
+Q: Who is particularly affected by imposter syndrome? | lazy people | *high achievers | children
+Q: What is the Dunning–Kruger effect? | doubting one's ability | *incompetent people overestimating their abilities | fear of success
+Q: What was in Rania's "success file"? | her salary history | *positive feedback and achievements | a list of mistakes
+
+### Cities of the Future | مدن المستقبل | 🏙️
+By 2050, almost 70% of the world's population is expected to live in cities. Urban planners face an unprecedented challenge: how to accommodate billions more people while reducing emissions, congestion and inequality.
+One influential idea is the "15-minute city", promoted by the mayor of Paris. The concept is straightforward: residents should be able to reach most daily needs — work, shops, schools, healthcare and parks — within a fifteen-minute walk or bike ride. This would reduce dependence on cars, revitalise local businesses and strengthen communities.
+Other cities are experimenting with technology. Singapore uses sensors and data analysis to manage traffic, energy use and even the timing of pedestrian crossings for elderly people. Copenhagen aims to become carbon-neutral, with more bicycles than cars in its centre.
+However, critics warn that "smart cities" raise concerns about privacy and surveillance, and that expensive green neighbourhoods may accelerate gentrification, pushing poorer residents to the outskirts. The most successful cities of the future, many experts argue, will be those that combine innovation with inclusion — designing not only for efficiency, but for people.
+Q: What percentage of people will live in cities by 2050? | about 50% | *almost 70% | 90%
+Q: What is the "15-minute city"? | a city built in 15 minutes | *a city where daily needs are within a 15-minute walk or ride | a fast train system
+Q: How does Singapore use technology? | to build towers | *to manage traffic and energy with sensors | to ban cars
+Q: What risk of green neighbourhoods is mentioned? | They are ugly. | *They may accelerate gentrification. | They use more energy.
+
+### The Placebo Puzzle | لغز الدواء الوهمي | 💊
+In clinical trials, new drugs are tested against a placebo — a pill containing no active ingredient. Patients do not know which one they are taking. Remarkably, a significant proportion of those given the placebo report genuine improvements in their symptoms, particularly for pain, depression and nausea.
+This "placebo effect" is not simply imagination. Brain scans show that when people expect relief, their brains release natural painkillers called endorphins. Context also matters enormously: expensive-looking pills appear to work better than cheap ones, injections more than tablets, and a warm, confident doctor more than a rushed one.
+Even more puzzling, studies have found that placebos can work even when patients know they are taking one — so-called "open-label placebos". In one study, patients with irritable bowel syndrome who were openly given sugar pills reported significantly fewer symptoms than those given no treatment.
+The placebo effect has a darker twin: the "nocebo effect". When patients are warned about possible side effects, some of them experience those effects even from a sugar pill. This poses a genuine ethical dilemma for doctors: how can they inform patients honestly without causing harm through expectation?
+Q: What is a placebo? | a strong medicine | *a pill with no active ingredient | a vaccine
+Q: What do brain scans show? | nothing happens | *the brain releases natural painkillers | the pill is absorbed
+Q: What are "open-label placebos"? | secret placebos | *placebos given openly to patients who know | expensive placebos
+Q: What is the nocebo effect? | a stronger placebo | *experiencing side effects due to expectation | a placebo for children
+
+### When Machines Write | عندما تكتب الآلات | ✍️
+When a novel partly written with the help of artificial intelligence won a literary prize in Japan in 2024, the author openly admitted that around 5% of the text had been generated by a chatbot. The announcement provoked a heated debate: is AI-assisted writing genuine creativity, or a form of cheating?
+Supporters argue that writers have always used tools — dictionaries, typewriters, spell-checkers, editors. AI, in their view, is simply the latest tool, and the human writer still makes the crucial choices about story, character and meaning.
+Critics see a fundamental difference. Language models are trained on millions of existing texts, often without the original authors' consent, raising serious questions about copyright and fair compensation. Furthermore, they argue, if machines can produce competent prose instantly, the economic value of human writing — and the livelihoods of many writers, translators and journalists — may be undermined.
+There are also concerns about authenticity. Readers, many feel, have a right to know whether the words they are reading were written by a person. Several publishers and literary competitions have already introduced rules requiring disclosure of AI use.
+What seems certain is that the line between human and machine creativity will become increasingly blurred — and that society will need to decide, deliberately, where it wants that line to be drawn.
+Q: How much of the Japanese novel was AI-generated? | about 50% | *about 5% | none
+Q: What do supporters compare AI to? | a ghost writer | *other writing tools like dictionaries | a teacher
+Q: What copyright concern do critics raise? | AI texts are too long. | *Models are trained on texts without authors' consent. | AI can't write in Japanese.
+Q: What have some publishers introduced? | bans on all computers | *rules requiring disclosure of AI use | prizes for AI writing

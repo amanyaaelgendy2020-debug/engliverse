@@ -1,0 +1,526 @@
+## personality | Personality | الشخصية والطباع | 🧠
+ambitious | طموح | An ambitious student.
+confident | واثق من نفسه | Be confident.
+creative | مبدع | A creative designer.
+reliable | يمكن الاعتماد عليه | A reliable friend.
+sensible | عاقل / حكيم | A sensible decision.
+sensitive | حساس | She's very sensitive.
+stubborn | عنيد | He's so stubborn.
+easy-going | سهل التعامل | An easy-going person.
+outgoing | اجتماعي | She's outgoing and fun.
+talkative | ثرثار | A talkative child.
+modest | متواضع | He's modest about his success.
+mean | بخيل / لئيم | Don't be mean.
+jealous | غيور | He's jealous of his brother.
+loyal | وفي | A loyal dog.
+mature | ناضج | Very mature for his age.
+immature | غير ناضج | Immature behaviour.
+optimistic | متفائل | Stay optimistic.
+pessimistic | متشائم | Don't be pessimistic.
+curious | فضولي | Children are curious.
+determined | مُصمّم | A determined athlete.
+independent | مستقل | She's very independent.
+organised | منظم | An organised worker.
+punctual | ملتزم بالمواعيد | Be punctual.
+thoughtful | مراعٍ للآخرين | A thoughtful gift.
+bossy | متسلط | Don't be bossy.
+arrogant | متكبر | An arrogant man.
+caring | حنون | A caring mother.
+cruel | قاسٍ | Cruel to animals.
+fair | عادل | A fair teacher.
+wise | حكيم | A wise old man.
+silly | سخيف | A silly mistake.
+nervous type | عصبي المزاج | He's the nervous type.
+sociable | اجتماعي | Sociable people.
+moody | متقلب المزاج | A moody teenager.
+trustworthy | جدير بالثقة | A trustworthy partner.
+energetic | نشيط | An energetic kid.
+charming | ساحر / جذاب | A charming smile.
+hospitable | مضياف | Egyptians are hospitable.
+respectful | محترم | Be respectful to elders.
+tolerant | متسامح | A tolerant society.
+
+## fitness | Health & Fitness | الصحة واللياقة | 💪
+fitness | لياقة | Physical fitness.
+work out | يتمرن | I work out three times a week.
+muscle | عضلة | Build muscle.
+stretch | يتمدد / تمارين إطالة | Stretch before running.
+jog | يركض ببطء | Jog in the park.
+lose weight | يخسر وزناً | He lost weight.
+put on weight | يزيد وزناً | I put on weight.
+overweight | زائد الوزن | Overweight people.
+balanced diet | نظام غذائي متوازن | Eat a balanced diet.
+junk food | طعام غير صحي | Avoid junk food.
+calories | سعرات حرارية | Count calories.
+protein | بروتين | High in protein.
+fat | دهون | Low in fat.
+sugar intake | استهلاك السكر | Reduce your sugar intake.
+habit | عادة | A healthy habit.
+stress | ضغط / توتر | Too much stress.
+relaxation | استرخاء | Time for relaxation.
+injury | إصابة | A knee injury.
+injured | مصاب | He was injured.
+bruise | كدمة | A big bruise.
+sprain | التواء | A sprained ankle.
+ankle | كاحل | I hurt my ankle.
+wrist | معصم | A broken wrist.
+chest | صدر | Chest pain.
+lungs | رئتين | Smoking hurts your lungs.
+brain | مخ | Use your brain.
+blood pressure | ضغط الدم | High blood pressure.
+heart attack | أزمة قلبية | He had a heart attack.
+treatment | علاج | Medical treatment.
+cure | يشفي / علاج | There's no cure.
+recover | يتعافى | Recover quickly.
+patient | مريض | The doctor's patient.
+surgeon | جرّاح | A heart surgeon.
+operation | عملية جراحية | A serious operation.
+prescription | روشتة | A doctor's prescription.
+symptom | عَرَض | Flu symptoms.
+infection | عدوى | An eye infection.
+allergy | حساسية | A food allergy.
+smoke | يدخن | Don't smoke.
+vegetables | خضروات | Eat more vegetables.
+
+## technology2 | Technology & Internet | التكنولوجيا والإنترنت | 📱
+device | جهاز | A smart device.
+smartphone | هاتف ذكي | A new smartphone.
+software | برمجيات | Update the software.
+hardware | مكونات صلبة | Computer hardware.
+update | تحديث / يحدّث | Install the update.
+install | يثبّت | Install the app.
+delete | يحذف | Delete the file.
+save (file) | يحفظ | Save your work.
+file | ملف | Open the file.
+folder | مجلد | A new folder.
+attach | يرفق | Attach a photo.
+attachment | مرفق | Open the attachment.
+link | رابط | Click the link.
+browser | متصفح | Open your browser.
+search engine | محرك بحث | Use a search engine.
+log in | يسجل الدخول | Log in to your account.
+log out | يسجل الخروج | Don't forget to log out.
+username | اسم المستخدم | Enter your username.
+profile | ملف شخصي | Update your profile.
+online shopping | التسوق الإلكتروني | I love online shopping.
+virus | فيروس | A computer virus.
+hacker | مخترق | A hacker stole data.
+digital | رقمي | Digital cameras.
+gadget | أداة إلكترونية | A cool gadget.
+memory | ذاكرة | Phone memory.
+storage | تخزين | Cloud storage.
+signal | إشارة | No signal here.
+connection | اتصال | A slow connection.
+wireless | لاسلكي | Wireless headphones.
+crash | ينهار (برنامج) | The computer crashed.
+screen shot | لقطة شاشة | Take a screenshot.
+notification | إشعار | Turn off notifications.
+selfie | صورة سيلفي | Take a selfie.
+video call | مكالمة فيديو | A video call with family.
+emoji | رمز تعبيري | Send an emoji.
+blog | مدونة | Write a blog.
+technology | تكنولوجيا | Modern technology.
+invention | اختراع | A great invention.
+robot | روبوت | A cleaning robot.
+user | مستخدم | Millions of users.
+
+## environment2 | Environmental Problems | مشكلات البيئة | 🌍
+global warming | الاحتباس الحراري | Global warming is serious.
+climate change | تغير المناخ | Fight climate change.
+greenhouse gas | غاز الاحتباس الحراري | Reduce greenhouse gases.
+carbon | كربون | Carbon emissions.
+fuel | وقود | Save fuel.
+oil (fuel) | نفط | Oil prices.
+coal | فحم | Coal power stations.
+solar | شمسي | Solar panels.
+wind power | طاقة الرياح | Wind power is clean.
+renewable | متجدد | Renewable energy.
+flood | فيضان | A terrible flood.
+drought | جفاف | A long drought.
+earthquake | زلزال | A strong earthquake.
+disaster | كارثة | A natural disaster.
+endangered | مهدد بالانقراض | Endangered animals.
+extinct | منقرض | Dinosaurs are extinct.
+species | نوع (كائنات) | Rare species.
+habitat | موطن | Natural habitat.
+rainforest | غابة مطيرة | The Amazon rainforest.
+cut down | يقطع (أشجار) | They cut down trees.
+pollute | يلوّث | Factories pollute the air.
+polluted | ملوث | A polluted river.
+reduce | يقلل | Reduce waste.
+reuse | يعيد استخدام | Reuse bags.
+rubbish dump | مكب نفايات | A huge rubbish dump.
+smoke | دخان | Black smoke.
+chemical | مادة كيميائية | Dangerous chemicals.
+sea level | مستوى سطح البحر | Rising sea levels.
+melt | يذوب | The ice is melting.
+temperature rise | ارتفاع الحرارة | A rise in temperature.
+save water | يوفر المياه | Save water at home.
+eco-friendly | صديق للبيئة | Eco-friendly products.
+volunteer | متطوع | Volunteers cleaned the park.
+campaign | حملة | A green campaign.
+damage | ضرر / يضر | Damage the environment.
+harmful | ضار | Harmful gases.
+nuclear | نووي | Nuclear energy.
+resource | مورد | Natural resources.
+shortage | نقص | Water shortage.
+future generations | الأجيال القادمة | Protect future generations.
+
+## communication | Communication | التواصل | 💬
+communicate | يتواصل | Communicate clearly.
+conversation | محادثة | A long conversation.
+discussion | نقاش | A class discussion.
+discuss | يناقش | Discuss the problem.
+mention | يذكر | He mentioned your name.
+describe | يصف | Describe your house.
+suggest | يقترح | I suggest a walk.
+suggestion | اقتراح | A good suggestion.
+advise | ينصح | I advise you to rest.
+advice | نصيحة | Good advice.
+reply | يرد | Reply to the email.
+respond | يستجيب | Respond quickly.
+announce | يعلن | They announced the results.
+announcement | إعلان | An important announcement.
+argue that | يجادل بأن | He argued that it was wrong.
+whisper | يهمس | Don't whisper in class.
+scream | يصرخ | She screamed.
+chat | دردشة | A quick chat.
+gossip | نميمة | Don't gossip.
+rumour | إشاعة | It's just a rumour.
+joke | نكتة / يمزح | Tell a joke.
+compliment | مجاملة / مدح | Thanks for the compliment.
+complain | يشتكي | Stop complaining.
+complaint | شكوى | Make a complaint.
+request | طلب | A polite request.
+persuade | يقنع | Persuade your parents.
+explain | يوضح | Explain clearly.
+express | يعبر | Express your feelings.
+opinion | رأي | In my opinion...
+point of view | وجهة نظر | From my point of view.
+accent | لكنة | A British accent.
+fluent | طليق | Fluent in English.
+pronounce | ينطق | How do you pronounce it?
+translate | يترجم | Translate this sentence.
+misunderstand | يسيء الفهم | Don't misunderstand me.
+interrupt | يقاطع | Don't interrupt.
+body language | لغة الجسد | Positive body language.
+gesture | إيماءة | A friendly gesture.
+eye contact | تواصل بالعين | Make eye contact.
+silence | صمت | An awkward silence.
+
+## makedo | Make & Do Collocations | تعبيرات make و do | 🛠️
+make a decision | يتخذ قراراً | Make a decision now.
+make a mistake | يرتكب خطأ | Everyone makes mistakes.
+make money | يكسب مالاً | Make money online.
+make friends (with) | يصادق | Make friends with her.
+make a noise | يُحدث ضوضاء | Don't make a noise.
+make a plan | يضع خطة | Let's make a plan.
+make progress | يحرز تقدماً | You're making progress.
+make an effort | يبذل جهداً | Make an effort.
+make a phone call | يجري مكالمة | I need to make a phone call.
+make sure | يتأكد | Make sure the door is locked.
+make a cake | يصنع كعكة | Let's make a cake.
+make the most of | يستغل أقصى استغلال | Make the most of your time.
+make an excuse | يختلق عذراً | Don't make excuses.
+make a difference | يُحدث فرقاً | You can make a difference.
+make fun of | يسخر من | Don't make fun of him.
+make up your mind | يحسم أمره | Make up your mind!
+make room | يفسح مكاناً | Make room for her.
+make a complaint | يقدم شكوى | I want to make a complaint.
+make a wish | يتمنى أمنية | Make a wish!
+make a speech | يلقي خطاباً | He made a speech.
+do homework | يحل الواجب | Do your homework.
+do the housework | يقوم بأعمال المنزل | I do the housework.
+do the shopping | يتسوق | Who does the shopping?
+do the washing-up | يغسل الأطباق | You do the washing-up.
+do business | يمارس الأعمال | Do business with China.
+do your best | يبذل قصارى جهده | Do your best.
+do a favour | يسدي معروفاً | Can you do me a favour?
+do exercise | يمارس الرياضة | Do exercise daily.
+do research | يجري بحثاً | Do some research.
+do damage | يُحدث ضرراً | The storm did damage.
+do well | يُبلي حسناً | She did well in the exam.
+do badly | يُبلي سيئاً | I did badly.
+do a course | يأخذ دورة | Do an English course.
+do the cooking | يطبخ | Mum does the cooking.
+do someone good | يفيد شخصاً | A holiday will do you good.
+do without | يستغني عن | I can't do without coffee.
+take a photo | يلتقط صورة | Take a photo of us.
+take a break | يأخذ استراحة | Take a short break.
+take part in | يشارك في | Take part in the race.
+take place | يحدث / يُقام | The match takes place on Friday.
+take care of | يعتني بـ | Take care of yourself.
+have a good time | يستمتع بوقته | Have a good time!
+have fun | يستمتع | We had fun.
+have a look | يلقي نظرة | Have a look at this.
+pay attention | ينتبه | Pay attention in class.
+catch a cold | يُصاب بالبرد | I caught a cold.
+keep calm | يحافظ على هدوئه | Keep calm.
+save time | يوفر الوقت | Save time with this app.
+tell the truth | يقول الحقيقة | Always tell the truth.
+tell a lie | يكذب | Don't tell lies.
+
+## travelproblems | Travel Problems | مشاكل السفر | 🧳
+lost luggage | أمتعة مفقودة | Report lost luggage.
+miss a flight | تفوته الرحلة | We missed our flight.
+get lost | يتوه | We got lost in the city.
+pickpocket | نشّال | Watch out for pickpockets.
+steal | يسرق | Someone stole my bag.
+stolen | مسروق | My phone was stolen.
+flat tyre | إطار مثقوب | We had a flat tyre.
+run out of petrol | ينفد البنزين | We ran out of petrol.
+overbooked | محجوز أكثر من سعته | The hotel was overbooked.
+jet lag | إرهاق السفر | I have jet lag.
+seasick | دوار البحر | I get seasick.
+travel insurance | تأمين السفر | Buy travel insurance.
+embassy | سفارة | Go to the embassy.
+emergency exit | مخرج الطوارئ | Find the emergency exit.
+directions | اتجاهات | Ask for directions.
+sign | لافتة | Read the sign.
+detour | تحويلة | Take a detour.
+queue | طابور | A long queue.
+wait in line | ينتظر في الطابور | Wait in line, please.
+cancelled | ملغى | The train was cancelled.
+delayed | متأخر | Our flight is delayed.
+missed connection | فوات الرحلة الموصلة | We had a missed connection.
+lost and found | المفقودات | Check the lost and found.
+foreign currency | عملة أجنبية | Change foreign currency.
+exchange rate | سعر الصرف | A good exchange rate.
+charge | رسوم / يشحن | An extra charge.
+fee | رسوم | An entry fee.
+damaged | تالف | My suitcase was damaged.
+noisy room | غرفة صاخبة | We had a noisy room.
+broken | مكسور / معطل | The air conditioner is broken.
+uncomfortable | غير مريح | An uncomfortable bed.
+dirty sheets | ملاءات متسخة | There were dirty sheets.
+compensation | تعويض | Ask for compensation.
+apologise for | يعتذر عن | They apologised for the delay.
+solve | يحل | Solve the problem.
+problem | مشكلة | No problem.
+trouble | مشكلة / متاعب | We had some trouble.
+manage to | يتمكن من | We managed to find a taxi.
+on time | في الموعد | The bus was on time.
+in time | في الوقت المناسب | We arrived in time.
+
+## shopping2 | Consumer & Shopping | المستهلك والتسوق | 🛍️
+consumer | مستهلك | Consumer rights.
+product | منتج | A new product.
+brand | ماركة | A famous brand.
+quality | جودة | High quality.
+value for money | يستحق ثمنه | Good value for money.
+guarantee | ضمان | A two-year guarantee.
+warranty | ضمان | It's under warranty.
+second-hand | مستعمل | A second-hand car.
+fashionable | على الموضة | Fashionable clothes.
+trendy | عصري | A trendy shop.
+designer | مصمم / ماركة | Designer clothes.
+fitting room | غرفة القياس | The fitting room is there.
+shop window | واجهة المحل | Look in the shop window.
+advertisement | إعلان | A newspaper advertisement.
+offer | عرض | A special offer.
+deal | صفقة | A good deal.
+afford | يقدر على الشراء | I can't afford it.
+overpriced | مبالغ في سعره | It's overpriced.
+reasonable | معقول | A reasonable price.
+compare | يقارن | Compare prices.
+loyal customer | زبون دائم | A loyal customer.
+shop online | يتسوق أونلاين | I shop online.
+delivery | توصيل | Free delivery.
+parcel | طرد | A parcel arrived.
+order online | يطلب أونلاين | Order online.
+return policy | سياسة الإرجاع | Check the return policy.
+in stock | متوفر | Is it in stock?
+out of stock | غير متوفر | Sorry, it's out of stock.
+queue up | يصطف | Queue up to pay.
+checkout | منطقة الدفع | Go to the checkout.
+trolley | عربة التسوق | Push the trolley.
+label | ملصق | Read the label.
+ingredients | مكونات | Check the ingredients.
+expiry date | تاريخ الانتهاء | Check the expiry date.
+packaging | تغليف | Too much packaging.
+bargain hunter | باحث عن الصفقات | She's a bargain hunter.
+shopaholic | مدمن تسوق | He's a shopaholic.
+spend money on | ينفق المال على | I spend money on books.
+haggle | يفاصل | Haggle at the market.
+wrap | يغلّف | Wrap the gift.
+
+## phrasal2 | Phrasal Verbs (2) | أفعال مركبة (2) | 🔗
+bring up | يربي / يثير موضوعاً | She brought up three kids.
+carry on | يستمر | Carry on working.
+come across | يصادف | I came across an old photo.
+cut down on | يقلل من | Cut down on sugar.
+deal with | يتعامل مع | Deal with the problem.
+drop off | يُنزل (شخصاً) | Drop me off here.
+end up | ينتهي به الأمر | We ended up at home.
+fall out | يتخاصم | They fell out last year.
+get along | ينسجم | We get along well.
+get over | يتعافى من | Get over a cold.
+get rid of | يتخلص من | Get rid of old clothes.
+go off | يرن / يفسد | The alarm went off.
+hang out | يتسكع / يقضي وقتاً | Hang out with friends.
+hold on | انتظر لحظة | Hold on a minute.
+keep up with | يواكب | Keep up with the class.
+let down | يخذل | Don't let me down.
+look forward to | يتطلع إلى | I look forward to the trip.
+look up | يبحث عن (معنى) | Look up the word.
+make up | يختلق / يتصالح | They made up after the fight.
+put off | يؤجل | Don't put off your homework.
+put up with | يتحمل | I can't put up with the noise.
+run into | يقابل صدفة | I ran into Sara.
+set up | يؤسس | Set up a business.
+show off | يتباهى | Stop showing off.
+sort out | يحل / يرتب | Sort out the problem.
+take after | يشبه (أحد الأقارب) | He takes after his dad.
+take off | تقلع / يخلع | The plane took off.
+take up | يبدأ هواية | Take up a sport.
+think over | يفكر ملياً | Think it over.
+work out (solve) | يحل / يكتشف | Work out the answer.
+turn into | يتحول إلى | The rain turned into snow.
+check in on | يطمئن على | Check in on Grandma.
+calm down | يهدأ | Calm down, please.
+cheer up | يبتهج | Cheer up!
+come up with | يبتكر (فكرة) | Come up with an idea.
+look up to | يحترم / يقتدي بـ | I look up to my father.
+go through | يمر بـ | Go through a hard time.
+put out | يطفئ | Put out the fire.
+stand for | يرمز إلى | UN stands for United Nations.
+switch off | يطفئ | Switch off your phone.
+
+## science1 | Science & Discovery | العلوم والاكتشاف | 🔬
+science | علم | I love science.
+scientist | عالم | A famous scientist.
+experiment | تجربة | Do an experiment.
+laboratory | مختبر | A science laboratory.
+discover | يكتشف | Discover new planets.
+discovery | اكتشاف | An important discovery.
+invent | يخترع | Who invented the phone?
+inventor | مخترع | A great inventor.
+research | بحث | Medical research.
+result | نتيجة | The results are good.
+prove | يثبت | Prove your idea.
+theory | نظرية | A scientific theory.
+fact | حقيقة | Facts and figures.
+measure | يقيس | Measure the length.
+weigh | يزن | Weigh the bag.
+gas | غاز | Oxygen is a gas.
+liquid | سائل | Water is a liquid.
+solid | صلب | Ice is a solid.
+metal | معدن | Iron is a metal.
+iron | حديد | An iron gate.
+gold metal | ذهب | Gold is expensive.
+oxygen | أكسجين | We need oxygen.
+microscope | مجهر | Look through the microscope.
+telescope | تلسكوب | A big telescope.
+astronaut | رائد فضاء | An astronaut in space.
+rocket | صاروخ | A space rocket.
+galaxy | مجرة | Our galaxy.
+gravity | جاذبية | The law of gravity.
+atom | ذرة | Atoms are tiny.
+cell | خلية | Body cells.
+data | بيانات | Collect data.
+evidence | دليل | Scientific evidence.
+method | طريقة | A new method.
+observe | يلاحظ | Observe the stars.
+temperature | حرارة | Measure the temperature.
+electric | كهربائي | An electric car.
+machine | آلة | A washing machine.
+engine | محرك | A car engine.
+power | قوة / طاقة | Solar power.
+model | نموذج | A model of the solar system.
+
+## crime1 | Crime & Safety | الجريمة والأمان | 🚓
+crime | جريمة | Crime is falling.
+criminal | مجرم | Catch the criminal.
+thief | لص | A thief stole my bike.
+robbery | سطو | A bank robbery.
+burglar | لص منازل | A burglar broke in.
+police | الشرطة | Call the police.
+arrest | يعتقل | Police arrested him.
+prison | سجن | He went to prison.
+judge | قاضٍ | The judge was fair.
+court | محكمة | Go to court.
+law | قانون | Obey the law.
+illegal | غير قانوني | It's illegal.
+legal | قانوني | Is it legal?
+guilty | مذنب | He's guilty.
+innocent | بريء | She's innocent.
+witness | شاهد | A witness saw it.
+victim | ضحية | The victim was hurt.
+fine (penalty) | غرامة | A parking fine.
+punish | يعاقب | Punish the criminal.
+safety | سلامة | Safety first.
+dangerous driving | قيادة خطرة | Dangerous driving is a crime.
+accident | حادث | A car accident.
+seat belt | حزام الأمان | Wear your seat belt.
+speed limit | حد السرعة | Obey the speed limit.
+helmet | خوذة | Wear a helmet.
+warning | تحذير | A warning sign.
+alarm (security) | إنذار | A burglar alarm.
+security | أمن | Airport security.
+camera (CCTV) | كاميرا مراقبة | Security cameras.
+rescue | ينقذ | Rescue the child.
+escape | يهرب | The thief escaped.
+attack | يهاجم | The dog attacked him.
+fight | يتشاجر | Don't fight.
+break into | يقتحم | They broke into the house.
+cheat | يغش | Don't cheat in exams.
+lie (untruth) | كذبة | That's a lie.
+investigate | يحقق | Police investigated the crime.
+suspect | مشتبه به | The police caught the suspect.
+evidence (crime) | أدلة | There was no evidence.
+report a crime | يبلغ عن جريمة | Report a crime to the police.
+
+## time2 | Time & Frequency Expressions | تعبيرات الزمن والتكرار | ⏳
+nowadays | في هذه الأيام | Nowadays, everyone has a phone.
+these days | هذه الأيام | I'm busy these days.
+in the past | في الماضي | In the past, life was simple.
+in the future | في المستقبل | In the future, cars will fly.
+at the moment | في الوقت الحالي | I'm busy at the moment.
+from time to time | من حين لآخر | I see him from time to time.
+once in a while | بين الحين والآخر | We eat out once in a while.
+hardly ever | نادراً جداً | I hardly ever watch TV.
+rarely | نادراً | He rarely smiles.
+seldom | قلّما | We seldom meet.
+frequently | بشكل متكرر | It happens frequently.
+regularly | بانتظام | Exercise regularly.
+occasionally | أحياناً (بين حين وآخر) | I occasionally cook.
+immediately | فوراً | Come immediately.
+eventually | في النهاية | He eventually agreed.
+lately | مؤخراً | I've been tired lately.
+so far | حتى الآن | So far, so good.
+since | منذ (نقطة زمنية) | Since 2010.
+for ages | منذ زمن طويل | I haven't seen you for ages.
+in a hurry | على عجل | I'm in a hurry.
+at once | في الحال | Do it at once.
+the day before yesterday | أول أمس | I saw him the day before yesterday.
+the day after tomorrow | بعد غد | We travel the day after tomorrow.
+fortnight | أسبوعان | A fortnight holiday.
+decade | عقد (10 سنوات) | A decade ago.
+century | قرن | The 21st century.
+midnight | منتصف الليل | At midnight.
+noon | الظهر | At noon.
+dawn | الفجر | We left at dawn.
+dusk | الغسق | Bats fly at dusk.
+anniversary | ذكرى سنوية | Our wedding anniversary.
+weekday | يوم عمل | On weekdays I work.
+deadline (time) | آخر موعد | The deadline is Friday.
+period | فترة | A short period.
+moment | لحظة | Wait a moment.
+schedule | جدول مواعيد | A busy schedule.
+in advance | مسبقاً | Book in advance.
+on the way | في الطريق | I'm on the way.
+right now | حالاً | Do it right now.
+for a while | لفترة | Stay for a while.
+long ago | منذ زمن بعيد | Long ago, people lived in caves.
+up to date | محدّث | Keep up to date.
+out of date | قديم / منتهي | This map is out of date.
+all day long | طوال اليوم | It rained all day long.
+every other day | يوم بعد يوم | I swim every other day.
+in the meantime | في هذه الأثناء | In the meantime, wait here.
+by the time | بحلول الوقت الذي | By the time I arrived, he had left.
+as soon as | بمجرد أن | Call me as soon as you arrive.
+meanwhile | في الوقت نفسه | Meanwhile, Sara was cooking.
+afterwards | بعد ذلك | We ate and afterwards we walked.
+beforehand | مسبقاً / قبلها | Tell me beforehand.
+at first | في البداية | At first, I didn't like it.
+at last | أخيراً (بعد انتظار) | At last, the bus came!
