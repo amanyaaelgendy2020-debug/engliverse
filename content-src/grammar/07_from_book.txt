@@ -1,0 +1,297 @@
+# sentence-elements | Sentence Elements & the 5 Patterns | عناصر الجملة ونماذجها الخمسة | 🧬 | B1 | basics
+> كل جملة إنجليزية مبنية من عناصر: فاعل، فعل، مفعول مباشر، مفعول غير مباشر، ومكمّل. والجملة لازم يكون فيها فعل.
+## العناصر
+| العنصر | يكون غالباً | الوظيفة | مثال
+| Subject (S) فاعل | اسم أو ضمير | مين اللي عمل | My sister tells me her problems.
+| Verb (V) فعل | فعل | الحدث أو الحالة | My sister tells me her problems.
+| Direct Object (Do) مفعول مباشر | اسم أو ضمير | اللي وقع عليه الفعل | My sister tells me her problems.
+| Indirect Object (Io) مفعول غير مباشر | اسم أو ضمير | المستفيد من الفعل | My sister tells me her problems.
+| Subject Complement (Sc) مكمّل الفاعل | اسم أو صفة | يوصف الفاعل (بعد be/seem/become) | My sister is clever.
+| Object Complement (Oc) مكمّل المفعول | اسم أو صفة | يوصف المفعول | My sister makes me angry.
+## النماذج الخمسة
+| النموذج | مثال
+| S V | The baby is sleeping.
+| S V Do | Ahmed painted the house.
+| S V Io Do | Ahmed gave his mother a gift.
+| S V Sc | Ahmed is a doctor. / The soup smells good.
+| S V Do Oc | Ahmed painted the house white. / They elected him president.
+## الجملة لازم فيها فعل
+في العربي نقول "علي طبيب" من غير فعل، لكن في الإنجليزي لازم: Ali is a doctor.
+! Ali doctor. => Ali is a doctor. :: لازم فعل (be).
+! My brother very tall. => My brother is very tall. :: لازم be قبل الصفة.
+! The food smells well. => The food smells good. :: بعد smell مكمّل فاعل = صفة.
+? In "She gave me a book", "me" is the… | direct object | *indirect object | subject complement :: المستفيد.
+? In "She gave me a book", "a book" is the… | *direct object | indirect object | object complement :: الشيء المُعطى.
+? In "My father is a teacher", "a teacher" is the… | direct object | *subject complement | object complement :: يوصف الفاعل بعد be.
+? In "The news made her happy", "happy" is the… | subject complement | *object complement | direct object :: يوصف المفعول her.
+? Which pattern is "The children laughed"? | *S V | S V Do | S V Sc :: فاعل وفعل فقط.
+? Which pattern is "They named their son Omar"? | S V Io Do | *S V Do Oc | S V Sc :: Omar يوصف son.
+? Which pattern is "This cake tastes delicious"? | S V Do | *S V Sc | S V Do Oc :: delicious يوصف الفاعل.
+? Choose the correct sentence: | Mona very kind. | *Mona is very kind. | Mona kind is. :: لازم فعل.
+? Which pattern is "I sent my friend an email"? | S V Do Oc | *S V Io Do | S V Sc :: شخص ثم شيء.
+? Choose: | The weather became coldly. | *The weather became cold. | The weather cold became. :: become + صفة.
+?= My uncle ___ an engineer. | is :: الجملة لازم فيها فعل.
+?= The film made me ___ (sad). | sad :: مكمّل المفعول صفة.
+
+# clauses-phrases | Clauses & Phrases | الجمل الفرعية والعبارات | 🧩 | B2 | clauses
+> الـ Clause فيها فاعل وفعل. الـ Phrase مجموعة كلمات من غير فاعل + فعل كاملين.
+## Clause: مستقلة وتابعة
+| النوع | التعريف | مثال
+| Independent مستقلة | تقف لوحدها كجملة كاملة | I stayed home.
+| Dependent تابعة | تبدأ بأداة ولا تقف لوحدها | because it was raining
+- I stayed home because it was raining. = (مستقلة + تابعة)
+## أنواع الجمل التابعة
+| النوع | تعمل عمل | تبدأ بـ | مثال
+| Noun clause جملة اسمية | اسم (فاعل/مفعول) | that, what, whether, if, wh- | I know that he is honest. / What she said surprised me.
+| Adjective (relative) clause جملة وصفية | صفة لاسم | who, which, that, whose, where | The man who lives here is a pilot.
+| Adverb clause جملة ظرفية | ظرف (زمن/سبب/شرط/غرض/تضاد) | when, because, if, so that, although | I'll call you when I arrive.
+## أنواع الـ Adverb clauses
+| النوع | الأدوات | مثال
+| Time زمن | when, while, before, after, until, as soon as | When I arrived, they left.
+| Cause سبب | because, since, as | I left because I was tired.
+| Condition شرط | if, unless, provided that | If it rains, we'll stay.
+| Purpose غرض | so that, in order that | I saved money so that I could travel.
+| Contrast تضاد | although, though, even though, whereas | Although it was cold, we swam.
+## أنواع الـ Phrases
+| النوع | التعريف | مثال
+| Noun phrase عبارة اسمية | اسم + كلماته | the tall man in the blue shirt
+| Prepositional phrase عبارة جر | حرف جر + اسم | in the morning, on the table
+| Verb phrase عبارة فعلية | فعل + مساعداته | has been working
+| Gerund phrase | V-ing + توابعه (تعمل اسم) | Swimming in the sea is fun.
+| Infinitive phrase | to + مصدر + توابعه | To learn English well takes time.
+| Adjectival phrase | تصف اسم | a woman full of energy
+| Adverbial phrase | تصف فعل | He spoke in a very quiet voice.
+! Because I was tired. (جملة لوحدها) => Because I was tired, I went to bed. :: التابعة لا تقف لوحدها.
+! I know he is honest that. => I know that he is honest. :: that في أول الـ noun clause.
+? "when the bell rang" is a(n)… | independent clause | *dependent clause | phrase :: تبدأ بأداة ولا تقف لوحدها.
+? "in the garden" is a… | clause | *prepositional phrase | noun clause :: حرف جر + اسم بدون فعل.
+? In "I don't know where she lives", "where she lives" is a… | adverb clause | *noun clause | adjective clause :: مفعول للفعل know.
+? In "The book that I read was great", "that I read" is a(n)… | noun clause | *adjective clause | adverb clause :: تصف book.
+? In "I'll wait until you come", "until you come" is an adverb clause of… | cause | *time | purpose :: زمن.
+? In "She studied hard so that she could pass", the clause is of… | time | cause | *purpose :: غرض.
+? Which is an independent clause? | although he was late | *he was late | because of the traffic :: تقف لوحدها.
+? "Reading novels" in "Reading novels relaxes me" is a… | *gerund phrase | infinitive phrase | prepositional phrase :: V-ing تعمل فاعل.
+? "To travel the world" in "To travel the world is my dream" is a… | gerund phrase | *infinitive phrase | noun clause :: to + مصدر.
+? In "What he said was true", "What he said" works as… | an adjective | *the subject (noun clause) | an adverb :: جملة اسمية فاعل.
+? "Although it rained" is an adverb clause of… | time | *contrast | condition :: تضاد.
+?= I think ___ she is right. (أداة الجملة الاسمية) | that :: noun clause.
+?= We left early ___ we could get good seats. (غرض) | so that :: purpose clause.
+
+# other-another | Another, Other, Others, The Other(s) | another و other و the other | 👥 | B1 | nouns
+> كلها بمعنى "تاني/آخر"، والفرق: محدد ولا لأ؟ مفرد ولا جمع؟ وجاي بعدها اسم ولا لأ؟
+## الجدول
+| الكلمة | المعنى | مفرد/جمع | مثال
+| another + مفرد | واحد تاني (أي واحد، غير محدد) | مفرد | Can I have another cup of tea?
+| another (بدون اسم) | واحد تاني | مفرد | This pen doesn't work. Give me another.
+| other + جمع / غير معدود | تانيين (غير محددين) | جمع | I have other plans.
+| others (بدون اسم) | ناس/حاجات تانية | جمع | Some people like tea; others like coffee.
+| the other + مفرد | الواحد التاني (الباقي من اتنين) | مفرد | I have two brothers. One is a doctor; the other is a teacher.
+| the other + جمع | الباقيين (محددين) | جمع | Ali is here. Where are the other students?
+| the others (بدون اسم) | الباقيين كلهم | جمع | Ali is here. Where are the others?
+## each other و one another
+- They love each other. = (بعض)
+## قاعدة سريعة
+* others بالـ s فقط لما ما يكونش بعدها اسم: other people ✓ / others people ✗
+! I need another books. => I need other books / more books. :: another + مفرد فقط.
+! Some students passed, other failed. => Some students passed; others failed. :: بدون اسم ← others.
+! I have two cars. One is red and another is blue. => …and the other is blue. :: الباقي من اتنين ← the other.
+? Would you like ___ piece of cake? | other | *another | others :: مفرد غير محدد.
+? I have two sisters. One lives in Cairo, and ___ lives in Alex. | another | *the other | other :: الباقية من اتنين.
+? Some people love summer; ___ prefer winter. | other | *others | the other :: بدون اسم + غير محدد.
+? Only Ali came. Where are ___? | others | *the others | another :: الباقيين المحددين.
+? Do you have any ___ questions? | another | *other | others :: + جمع.
+? This shirt is too small. Can I try ___? | other | *another | the others :: واحد تاني (بدون اسم).
+? There are three windows. One is open; ___ are closed. | others | *the others | another :: الباقيين المحددين.
+? Mona and Sara help ___. | each another | *each other | the other :: بعض.
+? Give me ___ chance, please! | other | *another | others :: مفرد.
+? I don't like this colour. Show me ___ colours. | another | *other | others :: + جمع.
+?= I can't find my ___ shoe. (الفردة التانية) | other :: the other + مفرد.
+?= Let's meet ___ day. (يوم تاني) | another :: مفرد غير محدد.
+
+# transitive | Transitive & Intransitive Verbs | الأفعال المتعدية واللازمة | ↗️ | B1 | verbs
+> الفعل المتعدي محتاج مفعول، واللازم ما بياخدش مفعول. ده بيأثر على المبني للمجهول وعلى ترتيب الجملة.
+## الفرق
+| النوع | التعريف | أمثلة
+| Transitive متعدٍ | لازم بعده مفعول | buy, make, tell, raise, lay, bring, discuss, enjoy
+| Intransitive لازم | لا يأخذ مفعول | arrive, sleep, die, happen, go, rise, lie, cry
+| الاتنين | حسب المعنى | open, break, close, run, start, grow
+- I bought a car. = (متعدٍ — bought ماذا؟)
+- She arrived. = (لازم — مفيش مفعول)
+- He opened the door. / The door opened. = (نفس الفعل بالطريقتين)
+## ثنائيات مشهورة بتلخبط
+| متعدٍ (يرفع/يضع شيئاً) | لازم (يرتفع/يستلقي)
+| raise your hand | prices rise
+| lay the table / lay eggs | lie on the bed
+| set the alarm | the sun sets
+## المبني للمجهول للمتعدي بس
+- The car was bought. ✓ / The accident was happened. ✗ (happen لازم)
+! The accident was happened yesterday. => The accident happened yesterday. :: happen لازم لا يُبنى للمجهول.
+! I enjoyed. => I enjoyed it / I enjoyed myself. :: enjoy متعدٍ يحتاج مفعول.
+! We discussed about it. => We discussed it. :: discuss متعدٍ مباشر.
+! The prices raised. => The prices rose. :: يرتفع وحده ← rise.
+? Which verb is intransitive? | buy | *arrive | make :: لا يأخذ مفعول.
+? Which verb is transitive? | sleep | happen | *tell :: لازم مفعول.
+? Choose the correct sentence: | The problem was occurred. | *The problem occurred. | The problem occurred it. :: occur لازم.
+? ___ your hand if you know the answer. | Rise | *Raise | Arise :: متعدٍ.
+? The sun ___ in the east. | raises | *rises | lays :: لازم.
+? I'm tired. I'm going to ___ down. | lay | *lie | lain :: لازم.
+? Can you ___ the table for dinner? | lie | *lay | lying :: متعدٍ.
+? Choose: | We enjoyed at the party. | *We enjoyed ourselves at the party. | We enjoyed us. :: enjoy + مفعول.
+? In "The glass broke", "broke" is… | transitive | *intransitive | passive :: بدون مفعول.
+? Choose: | The baby was slept. | *The baby slept. | The baby slept the bed. :: sleep لازم.
+?= Prices ___ (rise / raise) every year. | rise :: لازم.
+?= Something strange ___ (happen) last night. | happened :: لازم مبني للمعلوم.
+
+# auxiliaries | Auxiliary Verbs: be, do, have | الأفعال المساعدة be و do و have | 🛠️ | A2 | verbs
+> be و do و have بيشتغلوا مرة أفعال أساسية ومرة أفعال مساعدة. لازم تفرقي.
+## التصريف
+| الفعل | المضارع | الماضي | التصريف الثالث
+| be | am / is / are | was / were | been
+| do | do / does | did | done
+| have | have / has | had | had
+## كفعل مساعد
+| الفعل | بيعمل إيه | مثال
+| be | المستمر + المبني للمجهول | She is working. / It was made in China.
+| do | السؤال والنفي في البسيط + التأكيد | Do you like it? I don't know. I do love it!
+| have | الأزمنة التامة | I have finished. She had left.
+## كفعل أساسي
+- be: I am a teacher. / They were happy.
+- do: I do my homework every day. / What do you do? (وظيفتك؟) = (do أساسي ومساعد مع بعض)
+- have: I have a car. / I have breakfast at 7. / Have a nice day!
+## have: استخدامات تانية
+| الاستخدام | مثال
+| الملكية | I have two brothers. / I've got two brothers.
+| أكل/شرب | have lunch, have a coffee
+| أنشطة | have a shower, have a party, have fun, have a break
+| الإلزام | I have to go.
+| السببية | I had my hair cut.
+## الأسئلة والنفي مع have
+- Do you have a car? / I don't have a car. = (have أساسي ← do)
+- Have you got a car? / I haven't got a car. = (بريطاني مع got)
+- Have you finished? / I haven't finished. = (have مساعد)
+! Have you a car? => Do you have a car? / Have you got a car? :: have الأساسي يحتاج do (أو got).
+! She doesn't has a pen. => She doesn't have a pen. :: بعد doesn't مصدر.
+! Do you are a student? => Are you a student? :: be لا يحتاج do.
+? ___ you working now? | Do | *Are | Have :: مستمر ← be.
+? ___ you finished your work? | Do | Are | *Have :: تام ← have.
+? ___ she speak English? | Is | *Does | Has :: مضارع بسيط ← does.
+? In "I have breakfast at 7", "have" is… | auxiliary | *main verb | modal :: بمعنى يأكل.
+? In "She has gone home", "has" is… | *auxiliary | main verb | modal :: يكوّن المضارع التام.
+? What ___ your father do? (وظيفته) | is | *does | has :: do أساسي ومساعد.
+? I ___ have any money. | haven't | *don't | am not :: have أساسي ← don't.
+? The house ___ built in 1990. | did | *was | had :: مجهول ← be.
+? I ___ my homework every evening. | make | *do | have :: do homework.
+? ___ they got any children? | Do | *Have | Are :: have got.
+? She ___ like coffee — she loves it! (تأكيد) | is | *does | has :: do للتأكيد.
+?= We ___ (have) a great time at the party yesterday. | had :: ماضي have.
+?= ___ (you / have) a shower every morning? | Do you have :: سؤال have الأساسي يحتاج do.
+
+# imperatives | Imperatives | صيغة الأمر | 📢 | A1 | verbs
+> الأمر بيبدأ بالفعل في المصدر من غير فاعل. والنفي بـ Don't.
+## التكوين
+| النوع | التركيب | مثال
+| أمر | مصدر | Open the door. / Sit down.
+| نهي | Don't + مصدر | Don't touch it! / Don't be late.
+| اقتراح (معانا) | Let's + مصدر | Let's go! / Let's not argue.
+| أمر مؤكد | Do + مصدر | Do come in! (اتفضل ادخل)
+| أمر مهذب | Please + مصدر / … , please | Please sit down.
+## الاستخدامات
+- تعليمات: Mix the flour and add two eggs.
+- تحذير: Be careful! Watch out!
+- نصيحة: Take an umbrella.
+- دعوة: Come to my party!
+- لافتات: Keep off the grass. / No smoking.
+* be في الأمر: Be quiet! / Don't be shy!
+! Not touch it! => Don't touch it! :: النهي بـ Don't.
+! You sit down! (أمر) => Sit down! :: الأمر بدون فاعل عادة.
+! Don't to go. => Don't go. :: بعد Don't مصدر.
+! Let's to play. => Let's play. :: بعد Let's مصدر.
+? ___ quiet, please. The baby is sleeping. | Are | *Be | Being :: be في الأمر.
+? ___ forget your passport! | Not | *Don't | No :: نهي.
+? It's hot. ___ go to the beach! | Let | *Let's | Lets :: اقتراح.
+? ___ careful! The floor is wet. | Being | Is | *Be :: تحذير.
+? Please ___ the window. | opening | *open | to open :: مصدر.
+? Let's ___ a taxi. | taking | *take | to take :: مصدر.
+? ___ late for the exam! | Not be | *Don't be | No be :: نهي مع be.
+? Which is an imperative? | You are late. | *Turn left at the bank. | He turns left. :: يبدأ بفعل.
+? Let's ___ about it now. | not to talk | *not talk | don't talk :: Let's not.
+? ___ come in and sit down! (ترحيب مؤكد) | Does | *Do | Doing :: Do للتأكيد.
+?= ___ shout at me! | Don't :: نهي.
+?= ___ the eggs for ten minutes. (اسلقي) | Boil :: تعليمات.
+
+# stative-verbs | Non-Action (Stative) Verbs | أفعال الحالة (لا تأتي في المستمر) | 🧠 | B1 | tenses
+> أفعال بتعبر عن حالة أو شعور أو رأي أو إحساس، مش عن حدث، فغالباً ما تيجيش في الصيغة المستمرة (ing).
+## المجموعات
+| المجموعة | الأفعال
+| التفكير والرأي | know, believe, understand, think (رأي), remember, forget, mean, realise, suppose, agree, doubt
+| المشاعر | like, love, hate, prefer, want, need, wish, mind, dislike
+| الحواس | see, hear, smell, taste, feel (رأي), sound, look (يبدو)
+| الملكية | have (يملك), own, belong, possess
+| الحالة والوصف | be, seem, appear, contain, consist, cost, weigh, depend, matter, include, deserve
+- I know the answer. = (ليس I'm knowing)
+- This bag belongs to me.
+- It costs 50 pounds.
+## أفعال ليها معنيين
+| حالة (بدون ing) | حدث (ممكن ing)
+| I think it's a good idea. (رأيي) | I'm thinking about my future. (بفكر)
+| She has a car. (تملك) | She's having lunch. (بتاكل)
+| This soup tastes good. (طعمه) | The chef is tasting the soup. (بيدوق)
+| I see what you mean. (أفهم) | I'm seeing the doctor tomorrow. (موعد)
+| You look tired. (تبدو) | She's looking at the photo. (تنظر)
+| The flowers smell nice. | He's smelling the flowers.
+| He is rude. (طبعه) | He's being rude. (بيتصرف بوقاحة دلوقتي)
+* في الكلام العامي بتسمعي I'm loving it (شعار إعلاني)، لكن في الامتحان الصح I love it.
+! I am wanting a coffee. => I want a coffee. :: want فعل حالة.
+! She is knowing the answer. => She knows the answer. :: know فعل حالة.
+! This car is belonging to my dad. => This car belongs to my dad. :: belong فعل حالة.
+? I ___ what you mean. | am understanding | *understand | understanding :: حالة.
+? This book ___ to Mona. | is belonging | *belongs | belong :: ملكية.
+? Be quiet! I ___ about the problem. | think | *am thinking | thinks :: بيفكر (حدث).
+? I ___ you're right. (رأيي) | am thinking | *think | thinking :: رأي.
+? We ___ dinner now. Call me later. | have | *are having | has :: بياكلوا (حدث).
+? How much ___ this watch ___? | is / costing | *does / cost | is / cost :: cost حالة.
+? The soup ___ delicious. | is tasting | *tastes | taste :: طعمه (حالة).
+? She ___ a new car. | is having | *has | have :: تملك.
+? He ___ very silly today. He's not usually like this. | is | *is being | being :: تصرف مؤقت.
+? I ___ coffee — I drink it every day. | am loving | *love | loving :: شعور.
+? Do you ___ my help? | needing | *need | are need :: حالة.
+?= This box ___ (contain) old photos. | contains :: حالة.
+?= She ___ (look) at the stars right now. | is looking :: حدث (تنظر).
+
+# comparing-adverbs | Comparing Adverbs | مقارنة الظروف | 🏎️ | B1 | adj
+> الظروف بتتقارن زي الصفات: القصيرة بـ er/est، والمنتهية بـ ly بـ more/most، والشواذ لازم تتحفظ.
+## القواعد
+| الظرف | مقارنة | تفضيل
+| fast | faster | the fastest
+| hard | harder | the hardest
+| early | earlier | the earliest
+| late | later | the latest
+| quickly | more quickly | the most quickly
+| carefully | more carefully | the most carefully
+| well (شاذ) | better | the best
+| badly (شاذ) | worse | the worst
+| far (شاذ) | farther / further | the farthest / the furthest
+| much / a lot | more | the most
+| little | less | the least
+## تراكيب
+- She runs faster than me.
+- He drives more carefully than his brother.
+- Of all the students, Ali works the hardest.
+- She sings as well as her mother. = (مساواة)
+- He doesn't speak as clearly as you.
+- Can you speak a bit more slowly, please?
+! He drives more fast than me. => He drives faster than me. :: fast قصير ← er.
+! She speaks English gooder than me. => She speaks English better than me. :: شاذ.
+! He works more harder. => He works harder. :: لا نجمع more و er.
+? She runs ___ than her brother. | more fast | *faster | fastly :: قصير.
+? Please speak ___. I can't understand. | slowlier | *more slowly | most slowly :: ly ← more.
+? My sister cooks ___ than me. | gooder | *better | more good :: شاذ.
+? He played ___ in the second match than in the first. | badder | *worse | more badly :: شاذ.
+? Who arrived ___ — at 6 a.m.? | the most early | *the earliest | earliest than :: early ← earliest.
+? She works ___ of all the employees. | harder | *the hardest | most hard :: تفضيل.
+? He doesn't speak ___ clearly ___ his teacher. | so / than | *as / as | more / as :: مساواة منفية.
+? Drive ___ — the road is wet! | carefuller | *more carefully | more careful :: ly ← more.
+? Can you come ___ tomorrow? 8 instead of 9. | more early | *earlier | earliest :: مقارنة.
+? Of all the runners, Omar ran ___. | fastest than | *the fastest | the most fast :: تفضيل.
+?= She sings ___ (well) than anyone in the class. | better :: شاذ.
+?= He finished the test ___ (quickly) than me. | more quickly :: ly ← more.

@@ -555,7 +555,7 @@ function renderLanding(info) {
     '<div class="float-card en" style="bottom:70px;right:10px;animation-delay:-3s">IELTS Band 7.5 🎓</div>' +
     '<div class="float-card en" style="bottom:10px;left:40px;animation-delay:-2s">🤖 Hi! How was your day?</div></div></section>' +
     '<div class="stats-strip stagger">' +
-    [[info.stats.levels, 'مستوى'], [6540, 'كلمة وتعبير'], [info.stats.lessons + 54, 'درس قواعد'], [info.stats.questions + 1030, 'سؤال وتمرين'], [78, 'قصة للقراءة']].map(function (s) { return '<div class="card stat-big"><b class="grad-text" data-count="' + s[0] + '">0</b><span class="muted">' + s[1] + '</span></div>'; }).join('') + '</div>' +
+    [[info.stats.levels, 'مستوى'], [6540, 'كلمة وتعبير'], [info.stats.lessons + 63, 'درس قواعد'], [info.stats.questions + 1150, 'سؤال وتمرين'], [78, 'قصة للقراءة']].map(function (s) { return '<div class="card stat-big"><b class="grad-text" data-count="' + s[0] + '">0</b><span class="muted">' + s[1] + '</span></div>'; }).join('') + '</div>' +
     '<section class="lsec"><h2>كل ما تحتاجه في مكان واحد</h2><p>صُممت المنصة بنفس أسلوب المنصات العالمية: تعلم، تدرب، اختبر، وتابع تقدمك.</p><div class="grid g4 stagger">' +
     feats.map(function (f) { return '<div class="card hov feat"><div class="ic" style="background:' + f[1] + '22">' + f[0] + '</div><h3 style="margin-bottom:6px">' + f[2] + '</h3><p class="muted small">' + f[3] + '</p></div>'; }).join('') + '</div></section>' +
     (levels.length ? '<section class="lsec"><h2>خريطة المستويات</h2><p>من أول حرف حتى مستوى الإتقان C2</p><div class="road">' +
@@ -973,7 +973,7 @@ function gItems(T, n) {
 }
 VIEWS.grammar = function () {
   S.gTab = S.gTab || 'enc';
-  return '<h1 class="h-title">📘 القواعد</h1><p class="muted">موسوعة قواعد كاملة: شرح بالعربي، جداول، أمثلة بالنطق، أخطاء شائعة، وأكثر من 650 تمرين — بالإضافة لدروس المستويات.</p>' +
+  return '<h1 class="h-title">📘 القواعد</h1><p class="muted">موسوعة قواعد كاملة: شرح بالعربي، جداول، أمثلة بالنطق، أخطاء شائعة، وأكثر من 750 تمرين — بالإضافة لدروس المستويات.</p>' +
     '<div class="tabs" style="margin-top:14px"><button class="' + (S.gTab === 'enc' ? 'on' : '') + '" onclick="S.gTab=\'enc\';rerender()">📚 موسوعة القواعد</button><button class="' + (S.gTab === 'lv' ? 'on' : '') + '" onclick="S.gTab=\'lv\';rerender()">🪜 دروس المستويات</button></div>' +
     (S.gTab === 'lv' ? '<input class="inp" style="margin:6px 0 18px" placeholder="🔎 ابحث: present perfect، المبني للمجهول، conditional…" oninput="filterGrammar(this.value)"><div id="gList">' + grammarList('') + '</div>'
       : '<input class="inp" id="geQ" style="margin:6px 0 14px" placeholder="🔎 ابحث في الموسوعة: tenses، الشرط، articles، الضمائر…">' + loadingBox('geBox'));
@@ -1044,7 +1044,7 @@ function filterGrammar(v) { R = []; $('gList').innerHTML = grammarList(v); }
 /* =====================================================================
    LANGUAGE LIBRARY — vocab topics (500+/level), stories, connectors, bank
    ===================================================================== */
-var DATA = {}; window.DATA_V = '20261217';
+var DATA = {}; window.DATA_V = '20261217b';
 function loadData(name) {
   if (DATA[name]) return Promise.resolve(DATA[name]);
   if (DATA['_p_' + name]) return DATA['_p_' + name];
