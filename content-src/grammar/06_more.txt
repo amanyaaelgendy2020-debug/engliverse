@@ -152,3 +152,68 @@ essential, important, vital, necessary, crucial + that + مصدر
 ? She's acting ___ a child. | as | *like | alike :: تشبيه (ليست طفلة).
 ?= He's as tall ___ his father. | as :: as … as.
 ?= Fruits ___ apples and oranges are healthy. | like / such as :: أمثلة.
+
+# much-many-more-less | Much, Many, More, Less, Fewer, Few, Little | الفرق بين much و many و more و less و few و little | 🧮 | A2 | nouns
+> السؤال الأول دايماً: الاسم معدود ولا غير معدود؟ وبعدين: عايزة تقولي "كتير" ولا "قليل" ولا "أكتر" ولا "أقل"؟
+## الجدول الذهبي
+| المعنى | مع المعدود (books, people) | مع غير المعدود (water, time, money)
+| كتير | many | much
+| كتير (في الإثبات) | a lot of / lots of | a lot of / lots of
+| أكتر | more | more
+| الأكتر | the most | the most
+| شوية (إيجابي: كفاية) | a few | a little
+| قليل جداً (سلبي: مش كفاية) | few | little
+| أقل | fewer | less
+| الأقل | the fewest | the least
+- I have many friends. / I don't have much time.
+- We need more chairs. / We need more water. = (more مع الاتنين)
+- There are fewer cars today. / There is less traffic today.
+## more و much مع بعض
+more = أكتر. much = كتير. ولما نحب نقول "أكتر بكتير" نجمعهم:
+- much more money = (فلوس أكتر بكتير — غير معدود)
+- many more people = (ناس أكتر بكتير — معدود)
+- much bigger / much more expensive = (أكبر بكتير / أغلى بكتير — قبل صفة المقارنة دايماً much)
+* لا تقولي very bigger ❌ — قولي much bigger ✅
+## much كظرف
+- Thank you very much. / I don't like it much. = (بمعنى "قوي/أوي" مع الفعل)
+## few و a few — little و a little
+الفرق في الإحساس: a = إيجابي (فيه شوية ويكفوا)، بدون a = سلبي (تقريباً مفيش).
+- I have a few friends here, so I'm happy. = (عندي كام صاحب — كويس)
+- I have few friends here, so I feel lonely. = (أصحابي قليلين جداً — وحش)
+- There's a little milk left. Let's make tea. = (فيه شوية لبن)
+- There's little hope. = (الأمل ضعيف جداً)
+## less و fewer
+- fewer + معدود: fewer students, fewer mistakes
+- less + غير معدود: less sugar, less time
+* في الكلام العامي بعض الناس بيقولوا less people، لكن في الامتحانات والكتابة الرسمية الصح fewer people.
+## more / less كظرف ومع الصفات
+- She studies more than me. / Eat less!
+- more interesting / less expensive = (أكثر إثارة / أقل تكلفة)
+## أسئلة how much و how many
+- How many brothers do you have? = (معدود)
+- How much water do you drink? / How much is it? = (غير معدود / السعر)
+! I have much friends. => I have many friends. / I have a lot of friends. :: friends معدود.
+! There is less people today. => There are fewer people today. :: people معدود ← fewer.
+! It's very more expensive. => It's much more expensive. :: التقوية مع المقارنة ← much.
+! I need a few water. => I need a little water. :: water غير معدود.
+! He has more money than me, many more. => He has much more money than me. :: money غير معدود ← much more.
+? How ___ books did you buy? | much | *many | more :: books معدود.
+? I don't have ___ time today. | many | *much | few :: time غير معدود.
+? Can I have ___ sugar in my tea, please? (زيادة) | many | *more | much :: أكتر = more.
+? There were ___ people at the party than last year. | less | *fewer | little :: people معدود ← fewer.
+? You should drink ___ coffee. It's bad for you. | fewer | *less | few :: coffee غير معدود ← less.
+? This phone is ___ more expensive than that one. | very | *much | many :: تقوية المقارنة.
+? We need ___ more chairs. Ten guests are coming! | much | *many | little :: chairs معدود ← many more.
+? She earns ___ more money than her brother. | many | *much | few :: money غير معدود ← much more.
+? I know ___ words in Spanish, so I can order food. | few | *a few | a little :: إيجابي معدود.
+? He was sad because ___ people came to his party. | a few | *few | little :: سلبي معدود.
+? There's ___ milk left. Let's buy some. | a few | *little | few :: سلبي غير معدود.
+? Add ___ salt — just a bit. | a few | *a little | few :: إيجابي غير معدود.
+? This is the ___ expensive hotel in town. It's very cheap. | fewest | *least | less :: الأقل مع صفة ← the least.
+? Who made the ___ mistakes in the test? (أقل عدد) | least | *fewest | less :: معدود ← the fewest.
+? Thank you very ___! | many | *much | more :: تعبير ثابت.
+? I've got ___ homework tonight. (كتير — إثبات) | many | *a lot of | a few :: إثبات + غير معدود.
+?= How ___ does this shirt cost? | much :: السعر.
+?= There are ___ cars on the road on Fridays. (أقل) | fewer :: معدود.
+?= I have ___ money than I had last month. (أقل) | less :: غير معدود.
+?= We need ___ more time. (أكتر بكتير) | much :: much more + غير معدود.
