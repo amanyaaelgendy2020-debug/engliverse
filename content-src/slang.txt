@@ -1,0 +1,283 @@
+# format: ## id | English | عربي | icon | ملاحظة
+# phrase | المعنى بالمصري | example | tag   (tag: i=عامي  s=سلانج  net=إنترنت  uk=بريطاني  us=أمريكي)
+
+## idioms | Everyday Idioms | تعبيرات يومية مشهورة | 💬 | تعبيرات بيستخدمها الناس كل يوم — معناها مش من كلماتها
+piece of cake | سهلة جداً / لعب عيال | The exam was a piece of cake! | i
+break a leg | بالتوفيق (قبل عرض أو امتحان) | Break a leg in your interview tomorrow! | i
+hit the sack | يروح ينام | I'm exhausted. I'm going to hit the sack. | i
+hit the books | يذاكر بجد | Exams are next week. Time to hit the books. | i
+under the weather | تعبان شوية / مش في المود | I'm feeling a bit under the weather today. | i
+cost an arm and a leg | غالية جداً / بفلوس كتير | That phone cost an arm and a leg. | i
+spill the beans | يفتن / يقول السر | Come on, spill the beans! What happened? | i
+let the cat out of the bag | فضح السر من غير قصد | Who let the cat out of the bag about the party? | i
+once in a blue moon | نادراً جداً / كل فين وفين | I eat fast food once in a blue moon. | i
+on cloud nine | طاير من الفرحة | She's been on cloud nine since she got engaged. | i
+call it a day | نكتفي كده النهارده | We've worked enough. Let's call it a day. | i
+it's not rocket science | مش محتاجة عبقرية / سهلة | Just follow the steps. It's not rocket science. | i
+when pigs fly | في المشمش / مستحيل | He'll clean his room when pigs fly. | i
+the ball is in your court | القرار في إيدك دلوقتي | I've made my offer. The ball is in your court. | i
+beat around the bush | يلف ويدور | Stop beating around the bush and tell me! | i
+hit the nail on the head | جبتها / قلت الصح بالظبط | You hit the nail on the head with that idea. | i
+get cold feet | يتراجع في آخر لحظة من الخوف | He got cold feet before the wedding. | i
+a blessing in disguise | ضارة نافعة | Losing that job was a blessing in disguise. | i
+cut corners | يكروت الشغل / يستسهل | Don't cut corners on safety. | i
+pull someone's leg | يهزر مع حد / بيشتغله | Relax, I'm just pulling your leg! | i
+keep an eye on | خلي عينك على | Can you keep an eye on my bag? | i
+in hot water | في مصيبة / في ورطة | He's in hot water with his boss. | i
+see eye to eye | متفقين في الرأي | My dad and I don't see eye to eye on politics. | i
+sleep on it | فكّر فيها لبكرة | Don't decide now. Sleep on it. | i
+the last straw | القشاية اللي قصمت ضهر البعير | Being late again was the last straw. | i
+over the top | أوفر / مبالغ فيه | Her dress was a bit over the top. | i
+cry over spilt milk | يعيط على اللبن المسكوب | It's done. No use crying over spilt milk. | i
+better late than never | أن تأتي متأخراً خير من ألا تأتي | You finally called! Better late than never. | i
+easier said than done | الكلام سهل والفعل صعب | Just stop worrying? Easier said than done. | i
+a piece of my mind | يسمّعه كلمتين / يزعقله | I'm going to give him a piece of my mind! | i
+the elephant in the room | الموضوع اللي الكل متجاهله | Money was the elephant in the room. | i
+it's raining cats and dogs | الدنيا بتمطر جامد | Take an umbrella — it's raining cats and dogs. | i
+
+## slang | Popular Slang Words | كلمات سلانج مشهورة | 😎 | كلمات عامية جداً — للكلام مع الأصحاب، مش للإيميلات الرسمية ولا الـ IELTS
+cool | تمام / جامد / حلو | "I'll pick you up at 7." "Cool!" | s
+awesome | رهيب / تحفة | The concert was awesome! | s
+chill | رايق / هادي / ريّح | He's a really chill guy. / Chill out, it's fine. | s
+hang out | يخرج مع / يقضي وقت مع | Do you want to hang out this weekend? | s
+gonna | هعمل (= going to) | I'm gonna call you later. | s
+wanna | عايز (= want to) | Do you wanna come? | s
+gotta | لازم (= have got to) | I gotta go now. | s
+kinda | نوعاً ما (= kind of) | I'm kinda tired. | s
+dunno | معرفش (= don't know) | "Where's Ali?" "Dunno." | s
+y'all | انتو كلكم (أمريكي جنوبي) | Are y'all coming tonight? | us
+dude | يا عم / يا صاحبي | Dude, that was amazing! | us
+bro | يا صاحبي / يا معلم | Thanks, bro! | s
+guys | يا جماعة (للبنات والولاد) | Hi guys! How are you? | s
+stuff | حاجات | I have a lot of stuff to do. | s
+thing is | المشكلة إن / الفكرة إن | The thing is, I don't have time. | s
+legit | بجد / حقيقي / أصلي | That's legit the best pizza in town. | s
+totally | خالص / تماماً | I totally forgot! | s
+freak out | يتخض / يتجنن | Don't freak out, but I broke your phone. | s
+messed up | باظ / متلخبط / وحش | That's so messed up! | s
+screw up | يبوّظ / يغلط غلطة كبيرة | I screwed up the exam. | s
+mess around | يتسلى / يضيّع وقت | Stop messing around and study! | s
+crash | ينام عند حد / ينام فجأة | Can I crash at your place tonight? | s
+bail | يلغي / يهرب في آخر لحظة | Sorry, I have to bail on tonight. | s
+buzzkill | نكدي / بيبوّظ الجو | Don't be such a buzzkill! | s
+hyped | متحمس جداً | I'm so hyped for the match! | s
+sick | جامد جداً (إيجابي!) | That skateboard trick was sick! | s
+my bad | غلطتي / معلش | Oops, my bad! | s
+no biggie | ولا يهمك / مش مشكلة | "Sorry I'm late." "No biggie." | s
+no worries | ولا يهمك | "Thanks for your help!" "No worries!" | s
+deal with it | اتعامل / استحمل | It's not fair, but deal with it. | s
+whatever | أي حاجة / مش فارقة (ممكن تكون قليلة ذوق) | "Pizza or burger?" "Whatever." | s
+
+## net | Texting & Internet Slang | سلانج النت والشات | 📱 | اختصارات وكلمات السوشيال ميديا والرسايل
+LOL | بموت من الضحك / هههه (Laughing Out Loud) | That video is so funny LOL | net
+OMG | يا نهار أبيض! (Oh My God) | OMG, I passed the exam! | net
+BRB | راجع حالاً (Be Right Back) | BRB, someone's at the door. | net
+BTW | على فكرة (By The Way) | BTW, the meeting is at 3. | net
+IDK | معرفش (I Don't Know) | IDK what to wear tonight. | net
+TBH | بصراحة (To Be Honest) | TBH, I didn't like the film. | net
+IMO | في رأيي (In My Opinion) | IMO, this is the best restaurant. | net
+NGL | مش هكدب عليك (Not Gonna Lie) | NGL, that was hard. | net
+FYI | للعلم (For Your Information) | FYI, the shop is closed today. | net
+ASAP | في أسرع وقت (As Soon As Possible) | Please reply ASAP. | net
+DM | رسالة خاصة / ابعتلي خاص | DM me the details. | net
+IRL | في الحقيقة / في الواقع (In Real Life) | We met online, but never IRL. | net
+TBT | ذكريات (Throwback Thursday) | TBT to our trip to Dahab! | net
+FOMO | الخوف إن حاجة تفوتك (Fear Of Missing Out) | I went to the party because of FOMO. | net
+GOAT | الأعظم على الإطلاق (Greatest Of All Time) | Messi is the GOAT. | net
+lowkey | من غير ما أبين / بصراحة شوية | I'm lowkey excited about the trip. | net
+highkey | بصراحة جداً / على عينك يا تاجر | I highkey love this song. | net
+no cap | من غير هزار / بجد | No cap, this is the best burger ever. | net
+cap | كدب / فشر | That's cap! You didn't meet Ronaldo. | net
+slay | كسّر الدنيا / عملها بتميز | You slayed that presentation! | net
+vibe | جو / إحساس / طاقة | This café has a great vibe. | net
+mood | ده أنا بالظبط / حالتي | (photo of a sleeping cat) "Mood." | net
+sus | مريب / مشكوك فيه (suspicious) | That guy is acting kinda sus. | net
+salty | زعلان / متضايق / حاقد | He's salty because he lost. | net
+flex | يتباهى / يتمنظر | He's just flexing his new car. | net
+cringe | يكسف / محرج جداً | His dance was so cringe. | net
+ghost | يختفي فجأة ويبطل يرد | She ghosted me after our first date. | net
+spill the tea | احكي الدراما / النميمة | Spill the tea! What happened at the party? | net
+it's giving | ده حاسس بـ / ده شكله | Your outfit? It's giving movie star. | net
+rizz | سحر / قدرة على جذب الناس (charisma) | He's got serious rizz. | net
+bet | تمام / اتفقنا | "See you at 8?" "Bet." | net
+GG | لعبة حلوة / خلصت (Good Game) | GG everyone, see you tomorrow. | net
+TL;DR | باختصار / طويل ومقريتوش | TL;DR: the meeting is cancelled. | net
+
+## feelings | Feelings & Reactions | المشاعر وردود الأفعال | 😮 | إزاي تعبّر عن إحساسك زي أهل اللغة
+I'm beat | أنا هلكان / مفيش فيا حيل | What a day. I'm beat. | i
+I'm wiped out | خلصان / فاصل | After the gym I'm completely wiped out. | i
+I'm starving | هموت من الجوع | Let's eat — I'm starving! | i
+I'm stoked | فرحان ومتحمس جداً | I'm stoked about the concert! | s
+I'm pumped | متحمس جداً / مولّع | I'm so pumped for the match! | s
+I'm bummed | مدايق / زعلان | I'm bummed I missed the party. | s
+I'm fed up | زهقت / فاض بيا | I'm fed up with this traffic! | i
+I'm over it | خلاص نسيت / مبقاش فارق معايا | We broke up, but I'm over it. | i
+I can't even | مش قادر / مش مستوعب (من الضحك أو الصدمة) | That video... I can't even! | net
+that sucks | ده وحش / ده مقرف | "I lost my wallet." "Oh, that sucks." | s
+no way! | مش معقول! / بجد؟! | "I won the lottery!" "No way!" | i
+you're kidding! | بتهزر! | "She's getting married." "You're kidding!" | i
+get out of here! | لأ مستحيل! (مفاجأة) | "I met Mo Salah!" "Get out of here!" | s
+tell me about it | قولّي أنا! (أنا كمان عانيت) | "This weather is awful." "Tell me about it!" | i
+I'm all ears | كلي آذان صاغية / سامعك | Go on, I'm all ears. | i
+I'm down | أنا معاك / موافق | "Pizza tonight?" "I'm down." | s
+it drives me crazy | بيجنني | His snoring drives me crazy. | i
+it's killing me | هيموتني / تعبني (أو من الضحك) | This headache is killing me. | i
+I'm freaking out | أنا متوتر جداً / مرعوب | I'm freaking out about the exam! | s
+I'm in | أنا معاكم / داخل | "Who wants to play?" "I'm in!" | s
+count me out | ماليش فيه / من غيري | A 5 a.m. run? Count me out! | i
+big deal | وإيه يعني / مش حاجة مهمة | So you have a new car. Big deal! | i
+what a bummer | يا خسارة | The trip got cancelled? What a bummer. | s
+gross! | يع! / مقرف | Gross! There's a hair in my soup. | s
+yay! | هييه! (فرحة) | Yay! It's Friday! | i
+
+## people | People & Friends | الناس والأصحاب | 👥 | إزاي تتكلم عن الناس بلغة الشارع
+bestie / BFF | الصاحب الأنتيم / أعز صاحب | She's my bestie since school. | s
+buddy | صاحبي / حبيبي (للمناداة) | Thanks, buddy! | i
+mate | صاحبي (بريطاني وأسترالي) | Cheers, mate! | uk
+squad | الشلة | I'm going out with my squad. | s
+crush | الشخص اللي معجب بيه | He has a crush on his classmate. | i
+ex | الإكس (الحبيب/الحبيبة السابقة) | I saw my ex at the mall. | i
+couch potato | قاعد طول اليوم قدام التلفزيون | Don't be a couch potato. Go outside! | i
+know-it-all | فاكر نفسه بيفهم في كل حاجة | Nobody likes a know-it-all. | i
+party animal | بيحب الحفلات والسهر | My brother is a real party animal. | i
+nerd | دحيح / شاطر ومش اجتماعي | He's a computer nerd. | s
+geek | مهووس بحاجة (تكنولوجيا/أفلام) | She's a total film geek. | s
+early bird | بيصحى بدري | I'm an early bird. I wake up at 5. | i
+night owl | بيسهر بالليل | My sister is a night owl. | i
+show-off | فشّار / بيتمنظر | He's such a show-off! | i
+drama queen | بيكبّر المواضيع / أوفر | Stop being a drama queen! | s
+wet blanket | نكدي / بيبوّظ الفرحة | Don't be a wet blanket — come dance! | i
+cheapskate | بخيل / إيده ماسكة | He never pays. What a cheapskate! | s
+big shot | شخص مهم / واصل | He thinks he's a big shot now. | s
+newbie | جديد / لسه بيبدأ | I'm a newbie at chess. | s
+loner | بيحب يبقى لوحده | He's a bit of a loner. | i
+go-getter | طموح وشاطر يجيب اللي عايزه | She's a real go-getter. | i
+the life of the party | روح الحفلة | Ahmed is always the life of the party. | i
+a pain in the neck | غلس / رخم | My little brother is a pain in the neck. | i
+a good egg | إنسان طيب / ابن حلال | Don't worry, he's a good egg. | uk
+a smart cookie | شاطر / ذكي | She's a smart cookie. | i
+
+## talk | Conversation Phrases & Fillers | عبارات الكلام اليومي | 🗣️ | اللي بيخلي كلامك طبيعي زي الـ native
+what's up? | إيه الأخبار؟ / عامل إيه؟ | Hey, what's up? | s
+how's it going? | عامل إيه؟ / الأمور ماشية؟ | Hi Sara, how's it going? | i
+long time no see! | من زمان ما شفتكش! | Ali! Long time no see! | i
+catch you later | أشوفك بعدين | I have to go. Catch you later! | s
+take care | خلي بالك من نفسك (وداع) | Bye, take care! | i
+see ya | سلام / أشوفك | See ya tomorrow! | s
+you bet! | طبعاً / أكيد | "Can you help?" "You bet!" | i
+for sure | أكيد / مية في المية | "Are you coming?" "For sure!" | i
+you got it | من عنيا / حاضر | "Two coffees, please." "You got it!" | i
+I hear you | فاهمك / حاسس بيك | I hear you, it's a tough situation. | i
+fair enough | معاك حق / ماشي | "I'm too tired to go." "Fair enough." | i
+hang on / hold on | استنى ثانية | Hang on, I'll check. | i
+I mean... | أقصد يعني... | It's good. I mean, it's not perfect, but it's good. | i
+you know what I mean? | فاهم قصدي؟ | It's just weird, you know what I mean? | i
+like... | يعني... (حشو في الكلام) | It was, like, really expensive. | s
+anyway... | المهم... | Anyway, let's talk about the trip. | i
+sort of / kind of | نوعاً ما / حاجة كده | It's sort of blue and green. | i
+to be honest | بصراحة | To be honest, I'm not sure. | i
+my treat / it's on me | عليّا / أنا اللي هحاسب | Put your wallet away. It's my treat. | i
+no problem | ولا يهمك | "Thanks!" "No problem!" | i
+that makes sense | منطقي / فهمت | Oh, that makes sense now. | i
+I'm on my way | أنا في الطريق | I'm on my way — 5 minutes. | i
+give me a sec | ثانية واحدة | Give me a sec, I'm on the phone. | s
+my pleasure | العفو / بكل سرور | "Thank you so much." "My pleasure." | i
+go for it! | اعملها! / توكل على الله | You want to start a business? Go for it! | i
+it's up to you | براحتك / القرار ليك | Pizza or pasta? It's up to you. | i
+not a big fan of | مش بحب أوي | I'm not a big fan of horror films. | i
+I'm good | تمام / لا شكراً (رفض مهذب) | "More tea?" "I'm good, thanks." | i
+
+## money | Money Slang | سلانج الفلوس | 💵 | الفلوس في كلام الناس
+bucks | دولارات (أمريكي) | It costs twenty bucks. | us
+quid | جنيهات إسترليني (بريطاني) | Can you lend me ten quid? | uk
+grand | ألف (دولار/جنيه) | The car cost five grand. | s
+broke | مفلس / مفيش معايا ولا مليم | I can't go out. I'm broke. | i
+loaded | غني جداً / مريّش | His family is loaded. | s
+a rip-off | سرقة / نصب (السعر مبالغ فيه) | 100 pounds for a coffee? What a rip-off! | i
+dirt cheap | رخيص جداً / ببلاش | These shoes were dirt cheap. | i
+pricey | غالي شوية | That restaurant is a bit pricey. | i
+splurge | يبعزق فلوس على حاجة | I splurged on a new phone. | i
+shell out | يدفع (غالباً كتير ومن غير نفس) | I had to shell out 500 pounds for repairs. | i
+make ends meet | يكفّي الشهر بالعافية | It's hard to make ends meet these days. | i
+penny-pincher | بيحسبها بالقرش / بخيل | Don't be such a penny-pincher. | i
+break the bank | يفلّس / يكلف كتير أوي | A small gift won't break the bank. | i
+a steal | لُقطة / صفقة ممتازة | At that price, it's a steal! | i
+cash-strapped | ضيق الحال / مزنوق | Many students are cash-strapped. | i
+moolah / dough | فلوس (عامي قديم) | He's making a lot of dough. | s
+foot the bill | يدفع الحساب | Who's going to foot the bill? | i
+go Dutch | كل واحد يدفع لنفسه | Let's go Dutch tonight. | i
+side hustle | شغلانة جانبية | Her side hustle is selling cakes online. | s
+pay through the nose | يدفع دم قلبه | We paid through the nose for those tickets. | i
+
+## study | Work & Study Slang | سلانج الدراسة والشغل | 🎓 | للطلبة والموظفين
+pull an all-nighter | يسهر الليل كله يذاكر/يشتغل | I pulled an all-nighter before the exam. | s
+cram | يحشي / يذاكر كل حاجة في الآخر | Stop cramming and start studying early. | i
+ace (a test) | يقفل الامتحان / ياخد الدرجة النهائية | She aced her maths test. | s
+flunk | يسقط | He flunked chemistry. | s
+nailed it | عملتها صح / جبتها | How was the interview? I nailed it! | s
+slack off | يكسل / يتلكك من الشغل | Stop slacking off and finish your work. | i
+nine-to-five | شغل الوظيفة العادية | I'm tired of the nine-to-five. | i
+burn out | يتحرق من كتر الشغل | If you work 14 hours a day, you'll burn out. | i
+heads-up | تنبيه مسبق | Thanks for the heads-up about the meeting. | i
+touch base | نتواصل / نطمن على بعض | Let's touch base next week. | i
+on the same page | متفقين / فاهمين بعض | Let's make sure we're on the same page. | i
+ballpark figure | رقم تقريبي | Can you give me a ballpark figure? | i
+think outside the box | يفكر بطريقة مختلفة | We need to think outside the box. | i
+get the hang of | يتعود على / يفهم الطريقة | You'll get the hang of it soon. | i
+learn the ropes | يتعلم أصول الشغل | It takes a month to learn the ropes. | i
+call the shots | هو اللي بيقرر / الكلمة كلمته | The manager calls the shots here. | i
+back to square one | رجعنا لنقطة الصفر | The plan failed. Back to square one. | i
+a no-brainer | قرار سهل جداً / مش محتاج تفكير | Free training? It's a no-brainer. | s
+crunch time | وقت الضغط / وقت الجد | It's crunch time — exams start tomorrow. | s
+teacher's pet | الطالب المدلل عند المدرس | Everyone calls him the teacher's pet. | i
+brain fart | هنجت / نسيت فجأة | Sorry, I had a brain fart. What was your name? | s
+wing it | يرتجل من غير تحضير | I didn't prepare. I'll just wing it. | s
+hit the ground running | يبدأ بقوة من أول يوم | She hit the ground running at her new job. | i
+
+## food | Food Slang | سلانج الأكل | 🍔 | الأكل في كلام الناس
+grab a bite | ناكل لقمة | Let's grab a bite before the film. | i
+pig out | يفجع في الأكل | We pigged out on pizza. | s
+junk food | أكل مش صحي | Stop eating so much junk food. | i
+comfort food | أكل بيريّح النفس | Koshari is my comfort food. | i
+sweet tooth | بيحب الحلو | I have a real sweet tooth. | i
+to die for | يجنن / تحفة | This chocolate cake is to die for! | i
+yummy | لذيذ (للأطفال وعامي) | Mmm, yummy! | s
+finger-licking good | يتاكل صوابعه وراه | This chicken is finger-licking good. | i
+takeout / takeaway | أكل تيك أواي (أمريكي / بريطاني) | Let's get takeout tonight. | i
+brunch | فطار ومعاه غدا (متأخر) | We had brunch at 11. | i
+I'm stuffed | شبعت جداً / اتكسرت | No more, thanks. I'm stuffed. | i
+eat like a bird | ياكل زي العصفورة | She eats like a bird. | i
+eat like a horse | ياكل زي الحصان | Teenage boys eat like horses. | i
+a foodie | بيحب الأكل والمطاعم | I'm a real foodie. | s
+hangry | جعان فعصبي (hungry + angry) | Feed me, I'm getting hangry! | s
+spill the beans (not food!) | تفتن (مش له علاقة بالفول) | Don't spill the beans about the surprise. | i
+bring home the bacon | يجيب رزق البيت | She's the one who brings home the bacon. | i
+cup of tea | ذوقي / الحاجة اللي بحبها | Horror films aren't my cup of tea. | uk
+bread and butter | مصدر الرزق الأساسي | Teaching is my bread and butter. | i
+in a nutshell | باختصار | In a nutshell, the trip was great. | i
+
+## ukus | British vs American Slang | سلانج بريطاني vs أمريكي | 🇬🇧 | نفس المعنى بكلمات مختلفة — عشان تفهم الأفلام والمسلسلات
+cheers | شكراً / في صحتك (بريطاني) | Cheers for the help, mate! | uk
+brilliant | رائع / جامد (بريطاني) | That's brilliant news! | uk
+knackered | هلكان (بريطاني) | I'm absolutely knackered. | uk
+gutted | زعلان ومحبط جداً (بريطاني) | I was gutted when we lost. | uk
+chuffed | فرحان ومبسوط (بريطاني) | I'm chuffed to bits with my gift! | uk
+gobsmacked | مصدوم / مذهول (بريطاني) | I was gobsmacked by the price. | uk
+rubbish | زبالة / كلام فاضي (بريطاني) | That film was rubbish. | uk
+bloke | راجل / واحد (بريطاني) | He's a nice bloke. | uk
+fancy | عايز / معجب بـ (بريطاني) | Do you fancy a cup of tea? | uk
+sorted | اتحلت / تمام (بريطاني) | Don't worry, it's all sorted. | uk
+innit | مش كده؟ (بريطاني عامي جداً) | It's cold, innit? | uk
+loo | الحمام / التواليت (بريطاني) | Where's the loo? | uk
+cuppa | كوباية شاي (بريطاني) | Let's have a cuppa. | uk
+skint | مفلس (بريطاني) | I'm skint until payday. | uk
+mate (UK) | صاحبي (بريطاني) | Alright, mate? | uk
+bummer | يا خسارة (أمريكي) | The concert's cancelled? Bummer. | us
+awesome (US) | رهيب (أمريكي) | That's awesome, man! | us
+hang a left / right | لف شمال / يمين (أمريكي) | Hang a left at the light. | us
+my bad (US) | غلطتي (أمريكي) | My bad, I forgot to call. | us
+restroom | الحمام في الأماكن العامة (أمريكي) | Excuse me, where's the restroom? | us
+buck (US) | دولار (أمريكي) | Can I borrow five bucks? | us
+I'm good (US) | أنا تمام / لا شكراً (أمريكي) | "Want some water?" "I'm good." | us
+what's up (US) | إيه الأخبار (أمريكي) | Yo, what's up? | us
+super (US) | جداً (أمريكي) | That's super cool. | us

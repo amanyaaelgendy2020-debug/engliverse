@@ -614,9 +614,9 @@ function forgotPw() {
 /* =====================================================================
    SHELL
    ===================================================================== */
-var NAV = [['home', '🏠', 'الرئيسية'], ['levels', '🪜', 'المستويات'], ['grammar', '📘', 'القواعد'], ['vocab', '🧩', 'الكلمات'], ['library', '📚', 'القصص'], ['connectors', '🔗', 'أدوات الربط'], ['bank', '🏦', 'بنك اللغة'], ['skills', '🎯', 'المهارات'], ['ielts', '🎓', 'IELTS'], ['chat', '🤖', 'المدرّس الذكي'], ['leaderboard', '🏆', 'المتصدرون'], ['profile', '👤', 'حسابي']];
+var NAV = [['home', '🏠', 'الرئيسية'], ['levels', '🪜', 'المستويات'], ['grammar', '📘', 'القواعد'], ['vocab', '🧩', 'الكلمات'], ['library', '📚', 'القصص'], ['connectors', '🔗', 'أدوات الربط'], ['bank', '🏦', 'بنك اللغة'], ['slang', '😎', 'السلانج'], ['skills', '🎯', 'المهارات'], ['ielts', '🎓', 'IELTS'], ['chat', '🤖', 'المدرّس الذكي'], ['leaderboard', '🏆', 'المتصدرون'], ['profile', '👤', 'حسابي']];
 var BNAV = [['home', '🏠', 'الرئيسية'], ['levels', '🪜', 'المستويات'], ['vocab', '🧩', 'الكلمات'], ['ielts', '🎓', 'IELTS'], ['chat', '🤖', 'المدرّس'], ['profile', '👤', 'حسابي']];
-var PARENT = { level: 'levels', lesson: 'levels', practice: 'levels', quiz: 'levels', reading: 'skills', activity: 'skills', placementIntro: 'home', ieltsGuide: 'ielts', ieltsTest: 'ielts', ieltsWrite: 'ielts', ieltsSpeak: 'ielts', ieltsVocab: 'ielts', ieltsCalc: 'ielts', ieltsStrat: 'ielts', ieltsStratOne: 'ielts', ieltsDrills: 'ielts', ieltsBands: 'ielts', ieltsMock: 'ielts', vocabLevel: 'vocab', vocabCore: 'vocab', gtopic: 'grammar', vtopic: 'vocab', flash: 'vocab', library: 'library', stories: 'library', story: 'library', cgroup: 'connectors', cmp: 'connectors', bankSec: 'bank' };
+var PARENT = { level: 'levels', lesson: 'levels', practice: 'levels', quiz: 'levels', reading: 'skills', activity: 'skills', placementIntro: 'home', ieltsGuide: 'ielts', ieltsTest: 'ielts', ieltsWrite: 'ielts', ieltsSpeak: 'ielts', ieltsVocab: 'ielts', ieltsCalc: 'ielts', ieltsStrat: 'ielts', ieltsStratOne: 'ielts', ieltsDrills: 'ielts', ieltsBands: 'ielts', ieltsMock: 'ielts', vocabLevel: 'vocab', vocabCore: 'vocab', gtopic: 'grammar', vtopic: 'vocab', flash: 'vocab', library: 'library', stories: 'library', story: 'library', cgroup: 'connectors', cmp: 'connectors', bankSec: 'bank', slangCat: 'slang' };
 function renderSide() {
   $('side').innerHTML = '<div class="brand"><div class="logo-mark">E</div><span>' + esc(S.d.settings.platformName) + '</span></div>' +
     NAV.map(function (n) { return '<button class="nav-item" data-v="' + n[0] + '" onclick="go(\'' + n[0] + '\')"><span class="ni">' + n[1] + '</span>' + n[2] + '</button>'; }).join('') +
@@ -647,7 +647,7 @@ function go(view, arg) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
   animateUI();
   if (AFTER[view]) AFTER[view](arg);
-  if (['levels', 'grammar', 'vocab', 'library', 'connectors', 'bank', 'skills', 'ielts', 'chat', 'leaderboard'].indexOf(view) > -1) api('logEvent', S.token, 'view', view).catch(function () {});
+  if (['levels', 'grammar', 'vocab', 'library', 'connectors', 'bank', 'slang', 'skills', 'ielts', 'chat', 'leaderboard'].indexOf(view) > -1) api('logEvent', S.token, 'view', view).catch(function () {});
 }
 function rerender() { var y = window.scrollY; go(S.view, S.arg); window.scrollTo(0, y); }
 function backBtn(view, arg, label) { return '<button class="back" onclick="' + act(function () { go(view, arg); }) + '">→ ' + (label || 'رجوع') + '</button>'; }
@@ -1044,7 +1044,7 @@ function filterGrammar(v) { R = []; $('gList').innerHTML = grammarList(v); }
 /* =====================================================================
    LANGUAGE LIBRARY — vocab topics (500+/level), stories, connectors, bank
    ===================================================================== */
-var DATA = {}; window.DATA_V = '20261217b';
+var DATA = {}; window.DATA_V = '20261217c';
 function loadData(name) {
   if (DATA[name]) return Promise.resolve(DATA[name]);
   if (DATA['_p_' + name]) return DATA['_p_' + name];
@@ -1094,6 +1094,7 @@ VIEWS.vocab = function () {
     '<div class="grid g3 stagger" style="margin-top:18px">' +
     '<div class="card hov" onclick="go(\'connectors\')" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe);color:#fff"><div style="font-size:36px">🔗</div><h3>أدوات الربط والانتقال</h3><p class="small" style="opacity:.9">200 أداة + الفرق بينها + تمارين</p></div>' +
     '<div class="card hov" onclick="go(\'bank\')" style="background:linear-gradient(135deg,#00b894,#55efc4);color:#fff"><div style="font-size:36px">🏦</div><h3>بنك اللغة</h3><p class="small" style="opacity:.9">أفعال شاذة، phrasal verbs، كلمات بتتلخبط، أخطاء شائعة</p></div>' +
+    '<div class="card hov" onclick="go(\'slang\')" style="background:linear-gradient(135deg,#fd79a8,#fdcb6e);color:#fff"><div style="font-size:36px">😎</div><h3>السلانج والتعبيرات اليومية</h3><p class="small" style="opacity:.9">260 تعبير: piece of cake، LOL، broke…</p></div>' +
     '<div class="card hov" onclick="go(\'library\')" style="background:linear-gradient(135deg,#e17055,#fdcb6e);color:#fff"><div style="font-size:36px">📚</div><h3>مكتبة القصص</h3><p class="small" style="opacity:.9">78 قصة وموضوع قراءة بكل المستويات</p></div></div>' +
     '<div class="card hov" style="margin-top:16px;border:2px dashed var(--green)" onclick="' + act(startReview) + '"><div class="row"><span style="font-size:36px">🔁</span><div><h3>مراجعة الكلمات اللي حفظتها</h3><p class="muted small">20 كلمة عشوائية من كل اللي علّمت عليه ✓ — عشان ما تنساش</p></div></div></div>' +
     '<div class="sec-title">🪜 كلمات المستويات</div><div class="grid g4 stagger">' +
@@ -1167,15 +1168,16 @@ function startReview() {
     practiceQuiz('🔁 مراجعة كلماتي', wordQuizItems(shuffle(words).slice(0, 20), pool, 'mix'), 'review', 'R' + new Date().toISOString().slice(0, 10), ['vocab']);
   }).catch(function (e) { toast(e.message, 'no'); });
 }
-function startFlash(n, T, arg) {
-  S.fl = { n: n, words: shuffle(T.words), i: 0, T: T, arg: arg };
+function startFlash(n, T, arg, back) {
+  back = back || ['vtopic', arg];
+  S.fl = { n: n, words: shuffle(T.words), i: 0, T: T, arg: arg, back: back };
   S.view = 'flash';
-  $('view').innerHTML = '<div class="fade-up"><button class="back" onclick="' + act(function () { go('vtopic', arg); }) + '">→ ' + esc(T.ar) + '</button><h1 class="h-title">🃏 ' + esc(T.ar) + '</h1><p class="muted">اضغط على البطاقة لقلبها — ثم اختر: حفظتها ✓ أو راجعها لاحقاً</p><div id="flBox" style="margin-top:18px"></div></div>';
+  $('view').innerHTML = '<div class="fade-up"><button class="back" onclick="' + act(function () { go.apply(null, back); }) + '">→ ' + esc(T.ar) + '</button><h1 class="h-title">🃏 ' + esc(T.ar) + '</h1><p class="muted">اضغط على البطاقة لقلبها — ثم اختر: حفظتها ✓ أو راجعها لاحقاً</p><div id="flBox" style="margin-top:18px"></div></div>';
   drawFlash();
 }
 function drawFlash() {
   var F = S.fl, w = F.words[F.i];
-  if (!w) { $('flBox').innerHTML = '<div class="result"><div style="font-size:60px">🎉</div><h2 class="h-title">خلصت كل البطاقات!</h2><p class="muted">حفظت ' + memCount(F.n, F.T.words) + ' من ' + F.T.words.length + '</p><div class="row" style="justify-content:center;margin-top:14px"><button class="btn lg" onclick="' + act(function () { go('vtopic', F.arg); }) + '">رجوع للموضوع</button><button class="btn ghost lg" onclick="' + act(function () { startFlash(F.n, F.T, F.arg); }) + '">🔁 مرة أخرى</button></div></div>'; confetti(); return; }
+  if (!w) { $('flBox').innerHTML = '<div class="result"><div style="font-size:60px">🎉</div><h2 class="h-title">خلصت كل البطاقات!</h2><p class="muted">حفظت ' + memCount(F.n, F.T.words) + ' من ' + F.T.words.length + '</p><div class="row" style="justify-content:center;margin-top:14px"><button class="btn lg" onclick="' + act(function () { go.apply(null, F.back); }) + '">رجوع للموضوع</button><button class="btn ghost lg" onclick="' + act(function () { startFlash(F.n, F.T, F.arg, F.back); }) + '">🔁 مرة أخرى</button></div></div>'; confetti(); return; }
   var memd = !!memSet(F.n)[w[0]];
   $('flBox').innerHTML = '<div class="flip" onclick="this.classList.toggle(\'on\')"><div class="flip-in"><div class="face front"><div class="w en" style="text-align:center">' + esc(w[0]) + '</div><span style="opacity:.8">اضغط للترجمة' + (memd ? ' · ✓ محفوظة' : '') + '</span></div>' +
     '<div class="face back"><div style="font-size:28px;font-weight:900;text-align:center">' + esc(w[1]) + '</div><div class="en" style="text-align:center;font-size:17px">' + esc(w[2]) + '</div></div></div></div>' +
@@ -1330,6 +1332,41 @@ AFTER.cmp = function (id) {
       '<div class="card" style="margin-top:16px;border:2px dashed var(--p)"><b>💡 القاعدة الذهبية:</b> ' + mix(c.tip) + '</div>' +
       '<div class="row" style="justify-content:center;margin-top:18px"><button class="btn lg green" onclick="' + act(function () { practiceQuiz('⚖️ ' + c.title, shuffle(c.quiz).map(function (x) { return { q: x.q, o: x.o, a: x.a, why: x.why }; }), 'connectors', c.id, ['cmp', id]); }) + '">🎯 ابدأ التمرين (' + c.quiz.length + ')</button></div>';
   }).catch(function (e) { failBox('cmBox', e); });
+};
+
+/* ---------- Slang & everyday expressions ---------- */
+var SLTAG = { i: ['عامي', ''], s: ['سلانج', 'y'], net: ['نت/شات', 'p'], uk: ['🇬🇧 بريطاني', 'g'], us: ['🇺🇸 أمريكي', 'r'] };
+function slTag(t) { var x = SLTAG[t] || ['', '']; return '<span class="chip ' + x[1] + '" style="font-size:11px;padding:2px 8px">' + x[0] + '</span>'; }
+VIEWS.slang = function () {
+  return '<h1 class="h-title">😎 السلانج والتعبيرات اليومية</h1><p class="muted">الإنجليزي اللي بتسمعيه في الأفلام والسوشيال ميديا ومع الأصحاب — بالمعنى المصري، ومثال بالصوت، وتمارين.</p>' +
+    '<div class="gnote" style="margin-top:12px">⚠️ السلانج للكلام مع الأصحاب والرسايل. في الإيميلات الرسمية وامتحانات الكتابة (زي IELTS Writing) استخدمي الإنجليزي الرسمي.</div>' +
+    '<input class="inp" id="slQ" style="margin:12px 0" placeholder="🔎 ابحثي: piece of cake، broke، LOL، يفتن…"><div id="slRes"></div>' + loadingBox('slBox');
+};
+AFTER.slang = function () {
+  loadData('slang').then(function (D) {
+    var all = []; D.cats.forEach(function (c) { c.items.forEach(function (x) { all.push(x); }); });
+    $('slBox').outerHTML = '<div class="card hov" style="margin-bottom:16px;background:linear-gradient(135deg,#fdcb6e,#e17055);color:#fff" onclick="' + act(function () { practiceQuiz('😎 تحدي السلانج', wordQuizItems(shuffle(all).slice(0, 20).map(function (x) { return [x[0], x[1], x[2]]; }), all.map(function (x) { return [x[0], x[1], x[2]]; }), 'mix'), 'bank', 'slang-mix', ['slang']); }) + '"><div class="row"><span style="font-size:40px">🎯</span><div><h3>تحدي السلانج (20 سؤال)</h3><p class="small" style="opacity:.9">من كل الأقسام — معنى وعكسي واستماع</p></div></div></div>' +
+      '<div class="grid g3 stagger" id="slBox">' + D.cats.map(function (c) { var p = prog('BANK-slang-' + c.id); return '<div class="card hov" onclick="go(\'slangCat\',\'' + c.id + '\')"><div class="row between"><span style="font-size:34px">' + c.icon + '</span>' + (p ? '<span class="chip g">' + p.score + '%</span>' : '') + '</div><h3 style="margin-top:6px">' + esc(c.ar) + '</h3><div class="en muted small" style="text-align:right">' + esc(c.name) + ' · ' + c.items.length + '</div></div>'; }).join('') + '</div>';
+    animateUI();
+    $('slQ').oninput = function () { var q = this.value.trim().toLowerCase(); if (q.length < 2) { $('slRes').innerHTML = ''; return; } var h = all.filter(function (x) { return (x[0] + ' ' + x[1]).toLowerCase().indexOf(q) > -1; }).slice(0, 30); $('slRes').innerHTML = '<div class="card" style="margin-bottom:14px">' + (h.length ? slRows(h) : '<div class="empty small">لا نتائج</div>') + '</div>'; };
+  }).catch(function (e) { failBox('slBox', e); });
+};
+function slRows(items) {
+  return items.map(function (x) {
+    return '<div class="wrow"><button class="say" onclick="' + act(function () { speak(x[0].replace(/\s*\/.*$/, '')); }) + '">🔊</button><div style="flex:1;min-width:0"><div class="row between" style="gap:8px;flex-wrap:wrap"><b class="en" style="font-size:17px">' + esc(x[0]) + ' ' + slTag(x[3]) + '</b><span style="font-weight:700">' + esc(x[1]) + '</span></div><div class="en muted small" style="text-align:left;cursor:pointer" onclick="' + act(function () { speak(x[2], { rate: .9 }); }) + '">💬 ' + esc(x[2]) + '</div></div></div>';
+  }).join('');
+}
+VIEWS.slangCat = function (id) { return backBtn('slang', null, 'السلانج') + loadingBox('scBox'); };
+AFTER.slangCat = function (id) {
+  loadData('slang').then(function (D) {
+    var c = D.cats.filter(function (x) { return x.id === id; })[0]; if (!c) throw new Error('غير موجود');
+    var pool = []; D.cats.forEach(function (k) { k.items.forEach(function (x) { pool.push([x[0], x[1], x[2]]); }); });
+    var words = c.items.map(function (x) { return [x[0], x[1], x[2]]; });
+    var qb = function (mode, label, cls) { return '<button class="btn ' + (cls || '') + '" onclick="' + act(function () { practiceQuiz(c.icon + ' ' + c.ar, wordQuizItems(shuffle(words).slice(0, 15), pool, mode), 'bank', 'slang-' + c.id, ['slangCat', id]); }) + '">' + label + '</button>'; };
+    $('scBox').outerHTML = '<div class="page-head" style="background:linear-gradient(135deg,#e17055,#fdcb6e)"><div style="position:relative;z-index:1"><div style="font-size:40px">' + c.icon + '</div><h1 style="font-size:28px">' + esc(c.ar) + '</h1><div class="en" style="opacity:.9;text-align:right">' + esc(c.name) + ' · ' + c.items.length + '</div><p style="opacity:.95;margin-top:6px">' + mix(c.note) + '</p></div></div>' +
+      '<div class="row" style="margin:16px 0;flex-wrap:wrap;gap:8px">' + qb('en', '🇬🇧→🇪🇬 اختبار المعنى', 'green') + qb('ar', '🇪🇬→🇬🇧 اختبار عكسي') + qb('listen', '🎧 استماع') + '<button class="btn ghost" onclick="' + act(function () { startFlash('slang', { ar: c.ar, words: words }, null, ['slangCat', id]); }) + '">🃏 بطاقات</button></div>' +
+      '<div class="card">' + slRows(c.items) + '</div>';
+  }).catch(function (e) { failBox('scBox', e); });
 };
 
 /* ---------- Language bank ---------- */
