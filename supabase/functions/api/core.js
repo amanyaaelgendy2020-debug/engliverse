@@ -235,7 +235,7 @@ export function createApi(sb, opts) {
   API.signUp = async (ctx, name, email, password) => {
     const s = await getSettings(); email = norm(email); name = clean(name, 60);
     const team = await one('team', { email });
-    if (!bool(s.allowRegistration) && !team && email !== norm(s.ownerEmail)) throw new Error('التسجيل متوقف حالياً من الإدارة.');
+    if (!bool(s.allowRegistration) && !team && String(s.ownerEmail || '').split(',').map(norm).indexOf(email) < 0) throw new Error('التسجيل متوقف حالياً من الإدارة.');
     if (name.length < 2) throw new Error('اكتب اسمك (حرفان على الأقل).');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('البريد الإلكتروني غير صحيح.');
     if (String(password || '').length < 6) throw new Error('كلمة المرور يجب ألا تقل عن 6 أحرف.');
@@ -498,7 +498,7 @@ export function createApi(sb, opts) {
     let iN = 0, iS = 0; Object.values(ieltsSkill).forEach((s) => { iN += s.n; iS += s.sum; });
     const safeSettings = Object.assign({}, settings);
     return {
-      me: pub(me), ownerEmail: norm(settings.ownerEmail), generatedAt: now, days, dbUrl: opts.dbUrl || '', appUrl, settings: safeSettings, aiKeySet: !!(await aiKey()),
+      me: pub(me), ownerEmail: String(settings.ownerEmail || '').split(',').map(norm).filter(Boolean).join(', '), generatedAt: now, days, dbUrl: opts.dbUrl || '', appUrl, settings: safeSettings, aiKeySet: !!(await aiKey()),
       kpi: { totalUsers: students.length, newToday: students.filter((u) => dayKey(new Date(num(u.created_at))) === today).length, new7: newIn(7 * 864e5), newRange: newIn(days * 864e5),
         online: online.filter((o) => !o.isAdmin).length, dau: Object.keys(dau).length, wau: Object.keys(wau).length, mau: Object.keys(mau).length, sessions: sessCount,
         avgSessionMin: sessCount ? Math.round(totalDur / sessCount / 6) / 10 : 0, totalHours: Math.round(totalDur / 360) / 10, lessonsPassed, avgScore: quizN ? Math.round(quizSum / quizN) : 0,
@@ -536,7 +536,7 @@ export function createApi(sb, opts) {
     if (role === 'student') await del('team', { email });
     else await ups('team', { email, role, granted_by: me.email, created_at: Date.now() }, 'email');
   }
-  async function ownerEmail() { return norm((await getSettings()).ownerEmail); }
+  async function ownerEmails() { return String((await getSettings()).ownerEmail || '').split(',').map(norm).filter(Boolean); }
 
   API.adminUpdateUser = async (ctx, token, userId, patch) => {
     const me = (await auth(ctx, token, true)).u, u = await one('profiles', { id: userId }); if (!u) throw new Error('المستخدم غير موجود');
@@ -547,7 +547,7 @@ export function createApi(sb, opts) {
     if (patch.level !== undefined) p.level = Math.min(12, Math.max(0, num(patch.level)));
     if (patch.name) p.name = clean(patch.name, 60);
     if (u.id === me.id && (p.status === 'blocked' || (p.role && p.role !== 'admin'))) throw new Error('لا يمكنك إيقاف أو إزالة صلاحية حسابك الحالي.');
-    if (p.role && norm(u.email) === await ownerEmail() && p.role !== 'admin') throw new Error('لا يمكن تغيير دور المالك.');
+    if (p.role && (await ownerEmails()).indexOf(norm(u.email)) > -1 && p.role !== 'admin') throw new Error('لا يمكن تغيير دور المالك.');
     if (patch.password) { if (String(patch.password).length < 6) throw new Error('كلمة المرور قصيرة'); const r = await sb.auth.admin.updateUserById(u.id, { password: String(patch.password) }); if (r.error) throw new Error(r.error.message); }
     if (Object.keys(p).length) await upd('profiles', { id: u.id }, p);
     if (p.role) await syncTeam(me, u.email, p.role);
@@ -578,7 +578,7 @@ export function createApi(sb, opts) {
   API.adminDeleteUser = async (ctx, token, userId) => {
     const me = (await auth(ctx, token, true)).u; if (userId === me.id) throw new Error('لا يمكنك حذف حسابك الحالي.');
     const u = await one('profiles', { id: userId }); if (!u) throw new Error('غير موجود');
-    if (norm(u.email) === await ownerEmail()) throw new Error('لا يمكن حذف حساب المالك.');
+    if ((await ownerEmails()).indexOf(norm(u.email)) > -1) throw new Error('لا يمكن حذف حساب المالك.');
     const r = await sb.auth.admin.deleteUser(userId); if (r.error) throw new Error(r.error.message);
     await del('team', { email: norm(u.email) });
     await logAct(me, 'admin_action', 'حذف ' + u.email, '');
@@ -637,11 +637,11 @@ export function createApi(sb, opts) {
 
   API.adminTeam = async (ctx, token) => {
     await auth(ctx, token, 'staff');
-    const [users, team, owner] = await Promise.all([all('profiles', {}, { order: 'created_at' }), list('team'), ownerEmail()]);
+    const [users, team, owner] = await Promise.all([all('profiles', {}, { order: 'created_at' }), list('team'), ownerEmails()]);
     const byEmail = {}; users.forEach((u) => { byEmail[norm(u.email)] = u; });
     const out = {};
-    users.filter(isStaff).forEach((u) => { out[norm(u.email)] = { email: u.email, name: u.name, role: u.role, registered: true, lastLogin: num(u.last_login), grantedBy: '', owner: norm(u.email) === owner }; });
-    team.forEach((t) => { const e = norm(t.email), u = byEmail[e]; out[e] = Object.assign(out[e] || { email: e, name: u ? u.name : '', registered: !!u, lastLogin: u ? num(u.last_login) : 0, owner: e === owner }, { role: t.role, grantedBy: t.granted_by, grantedAt: num(t.created_at) }); });
+    users.filter(isStaff).forEach((u) => { out[norm(u.email)] = { email: u.email, name: u.name, role: u.role, registered: true, lastLogin: num(u.last_login), grantedBy: '', owner: owner.indexOf(norm(u.email)) > -1 }; });
+    team.forEach((t) => { const e = norm(t.email), u = byEmail[e]; out[e] = Object.assign(out[e] || { email: e, name: u ? u.name : '', registered: !!u, lastLogin: u ? num(u.last_login) : 0, owner: owner.indexOf(e) > -1 }, { role: t.role, grantedBy: t.granted_by, grantedAt: num(t.created_at) }); });
     return Object.values(out);
   };
 
@@ -656,7 +656,7 @@ export function createApi(sb, opts) {
 
   API.adminRevokeAccess = async (ctx, token, email) => {
     const me = (await auth(ctx, token, true)).u; email = norm(email);
-    if (email === await ownerEmail()) throw new Error('لا يمكن إزالة صلاحية المالك.');
+    if ((await ownerEmails()).indexOf(email) > -1) throw new Error('لا يمكن إزالة صلاحية المالك.');
     if (email === norm(me.email)) throw new Error('لا يمكنك إزالة صلاحيتك بنفسك.');
     await del('team', { email });
     const u = await one('profiles', { email }); if (u) await upd('profiles', { id: u.id }, { role: 'student' });
