@@ -66,7 +66,8 @@ ids = [t['id'] for t in topics]
 for d in set(x for x in ids if ids.count(x) > 1): errs.append('dup id ' + d)
 for t in topics:
     if len(t['quiz']) < 8: errs.append(f"{t['id']}: only {len(t['quiz'])} questions")
-data = {'cats': [{'id': k, 'icon': v[0], 'ar': v[1]} for k, v in CATS.items()], 'topics': topics}
+EN = {'basics': 'Basics & Parts of Speech', 'tenses': 'Tenses', 'modals': 'Modal Verbs', 'nouns': 'Nouns & Determiners', 'adj': 'Adjectives & Adverbs', 'verbs': 'Verb Patterns', 'clauses': 'Clauses & Linking', 'cond': 'Conditionals & Wishes', 'voice': 'Passive & Reported Speech', 'questions': 'Questions & Negatives', 'advanced': 'Advanced Structures', 'writing': 'Writing & Punctuation'}
+data = {'cats': [{'id': k, 'icon': v[0], 'ar': v[1], 'en': EN[k]} for k, v in CATS.items()], 'topics': topics}
 json.dump(data, open(OUT, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 print('topics', len(topics), 'questions', sum(len(t['quiz']) for t in topics), 'mistakes', sum(len(t['mistakes']) for t in topics), 'examples', sum(1 for t in topics for s in t['sections'] for b in s['b'] if b['k'] == 'ex'))
 from collections import Counter; print(Counter(t['cat'] for t in topics))

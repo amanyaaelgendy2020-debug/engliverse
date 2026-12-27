@@ -165,7 +165,7 @@ export function createApi(sb, opts) {
   async function callAI(system, turns, o) {
     o = o || {};
     const s = await getSettings(), key = await aiKey();
-    if (!key) throw new Error('لم يتم ضبط مفتاح الذكاء الاصطناعي من لوحة الأدمن بعد.');
+    if (!key) throw new Error('The AI key hasn’t been set in the admin panel yet.');
     const provider = s.aiProvider || 'gemini', model = s.aiModel || (provider === 'openai' ? 'gpt-4o-mini' : 'gemini-2.5-flash');
     if (provider === 'openai') {
       const payload = { model, messages: [{ role: 'system', content: system }].concat(turns.map((t) => ({ role: t.role === 'user' ? 'user' : 'assistant', content: t.text }))), temperature: o.temperature || 0.7, max_tokens: o.maxTokens || 700 };
@@ -181,7 +181,7 @@ export function createApi(sb, opts) {
       body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: turns.map((t) => ({ role: t.role === 'user' ? 'user' : 'model', parts: [{ text: t.text }] })), generationConfig: gen }) });
     const b = await r.json(); if (!r.ok) throw new Error('AI error: ' + ((b.error && b.error.message) || r.status));
     const c = b.candidates && b.candidates[0];
-    if (!c || !c.content || !c.content.parts) throw new Error('لم يصل رد من الذكاء الاصطناعي. حاول مرة أخرى.');
+    if (!c || !c.content || !c.content.parts) throw new Error('No reply from the AI. Please try again.');
     return c.content.parts.map((p) => p.text || '').join('');
   }
   const AI_MODES = {
@@ -208,15 +208,15 @@ export function createApi(sb, opts) {
     const longW = words.filter((w) => w.length >= 8).length / (wc || 1);
     let band = 4; const fb = [];
     if (wc >= minWords * 0.7) band += 0.5;
-    if (wc >= minWords) band += 0.5; else fb.push('عدد الكلمات أقل من المطلوب (' + minWords + '). هذا يخفض درجة Task Achievement.');
-    if (paras >= 3) band += 0.5; else fb.push('قسّم الكتابة إلى فقرات واضحة (مقدمة – فقرات – خاتمة).');
+    if (wc >= minWords) band += 0.5; else fb.push('Word count is below the requirement (' + minWords + '). This lowers your Task Achievement score.');
+    if (paras >= 3) band += 0.5; else fb.push('Organise your writing into clear paragraphs (introduction – body – conclusion).');
     if (paras >= 4) band += 0.5;
-    if (links >= 3) band += 0.5; else fb.push('استخدم أدوات ربط أكثر مثل: However, Moreover, As a result.');
+    if (links >= 3) band += 0.5; else fb.push('Use more linking words such as However, Moreover, As a result.');
     if (links >= 6) band += 0.5;
-    if (ttr > 0.45) band += 0.5; else fb.push('نوّع مفرداتك وتجنب تكرار نفس الكلمات.');
-    if (longW > 0.12) band += 0.5; else fb.push('أضف مفردات أكاديمية أكثر (significant, consequently, contribute…).');
-    if (avg >= 12 && avg <= 28) band += 0.5; else fb.push(avg < 12 ? 'جملك قصيرة؛ استخدم جملاً مركبة (which, although, if…).' : 'بعض جملك طويلة جداً؛ قسّمها لتكون أوضح.');
-    if (!fb.length) fb.push('ممتاز! البنية والمفردات جيدة. راجع القواعد والإملاء بدقة.');
+    if (ttr > 0.45) band += 0.5; else fb.push('Vary your vocabulary and avoid repeating the same words.');
+    if (longW > 0.12) band += 0.5; else fb.push('Add more academic vocabulary (significant, consequently, contribute…).');
+    if (avg >= 12 && avg <= 28) band += 0.5; else fb.push(avg < 12 ? 'Your sentences are short; use complex sentences (which, although, if…).' : 'Some sentences are very long; split them to make them clearer.');
+    if (!fb.length) fb.push('Excellent! Good structure and vocabulary. Check grammar and spelling carefully.');
     return { band: Math.min(7.5, band), words: wc, feedback: fb, paragraphs: paras, linkers: links };
   }
 
@@ -235,12 +235,12 @@ export function createApi(sb, opts) {
   API.signUp = async (ctx, name, email, password) => {
     const s = await getSettings(); email = norm(email); name = clean(name, 60);
     const team = await one('team', { email });
-    if (!bool(s.allowRegistration) && !team && String(s.ownerEmail || '').split(',').map(norm).indexOf(email) < 0) throw new Error('التسجيل متوقف حالياً من الإدارة.');
-    if (name.length < 2) throw new Error('اكتب اسمك (حرفان على الأقل).');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('البريد الإلكتروني غير صحيح.');
-    if (String(password || '').length < 6) throw new Error('كلمة المرور يجب ألا تقل عن 6 أحرف.');
+    if (!bool(s.allowRegistration) && !team && String(s.ownerEmail || '').split(',').map(norm).indexOf(email) < 0) throw new Error('Registration is currently closed.');
+    if (name.length < 2) throw new Error('Enter your name (at least 2 characters).');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('Invalid email address.');
+    if (String(password || '').length < 6) throw new Error('Password must be at least 6 characters.');
     const r = await sb.auth.admin.createUser({ email, password: String(password), email_confirm: true, user_metadata: { name } });
-    if (r.error) throw new Error(/already/i.test(r.error.message) ? 'هذا البريد مسجل بالفعل. سجّل الدخول.' : r.error.message);
+    if (r.error) throw new Error(/already/i.test(r.error.message) ? 'This email is already registered. Please sign in.' : r.error.message);
     return true;
   };
 
@@ -288,7 +288,7 @@ export function createApi(sb, opts) {
   API.getLeaderboard = async (ctx, token) => { await auth(ctx, token); return leaderboard(); };
 
   API.submitLesson = async (ctx, token, lessonId, answers) => {
-    const a = await auth(ctx, token), f = findLesson(lessonId); if (!f) throw new Error('الدرس غير موجود');
+    const a = await auth(ctx, token), f = findLesson(lessonId); if (!f) throw new Error('Lesson not found');
     answers = answers || []; let score = 0;
     const correct = f.lesson.quiz.map((qq, i) => { if (Number(answers[i]) === qq.a) score++; return qq.a; });
     const total = correct.length, percent = Math.round(score / total * 100);
@@ -308,7 +308,7 @@ export function createApi(sb, opts) {
 
   API.submitLevelTest = async (ctx, token, level, items) => {
     const a = await auth(ctx, token), u = a.u; level = num(level);
-    if (!CURRICULUM[level]) throw new Error('مستوى غير موجود');
+    if (!CURRICULUM[level]) throw new Error('Level not found');
     let score = 0;
     const correct = (items || []).map((it) => { const f = findLesson(it.lessonId); if (!f) return -1; const qq = f.lesson.quiz[num(it.qi)]; if (!qq) return -1; if (Number(it.ans) === qq.a) score++; return qq.a; });
     const total = correct.length || 1, percent = Math.round(score / total * 100), passed = percent >= 70;
@@ -323,7 +323,7 @@ export function createApi(sb, opts) {
   };
 
   API.submitReading = async (ctx, token, level, answers) => {
-    const a = await auth(ctx, token), u = a.u, r = LEVEL_READING[num(level)]; if (!r) throw new Error('غير موجود');
+    const a = await auth(ctx, token), u = a.u, r = LEVEL_READING[num(level)]; if (!r) throw new Error('Not found');
     let score = 0; const correct = r.questions.map((qq, i) => { if (Number((answers || [])[i]) === qq[2]) score++; return qq[2]; });
     const total = correct.length, percent = Math.round(score / total * 100), passed = percent >= 75;
     const pr = await upsertProgress(u, 'READ-' + level, num(level), percent, passed);
@@ -351,7 +351,7 @@ export function createApi(sb, opts) {
 
   API.submitIeltsTest = async (ctx, token, testId, answers) => {
     const a = await auth(ctx, token), u = a.u;
-    const t = IELTS.listening.concat(IELTS.reading).find((x) => x.id === testId); if (!t) throw new Error('الاختبار غير موجود');
+    const t = IELTS.listening.concat(IELTS.reading).find((x) => x.id === testId); if (!t) throw new Error('Test not found');
     const g = gradeQs(t.questions, answers), band = rawToBand_(Math.round(g.score / g.total * 40));
     const skill = testId.indexOf('LS') === 0 ? 'listening' : 'reading';
     await ins('ielts', { ts: Date.now(), user_id: u.id, name: u.name, skill, task_id: testId, band, words: 0, text: '' });
@@ -362,7 +362,7 @@ export function createApi(sb, opts) {
 
   API.submitActivity = async (ctx, token, actId, answers) => {
     const a = await auth(ctx, token), u = a.u, act = await one('activities', { id: actId });
-    if (!act) throw new Error('النشاط غير موجود');
+    if (!act) throw new Error('Activity not found');
     const g = gradeQs(parseQs(act.questions), answers), percent = g.total ? Math.round(g.score / g.total * 100) : 100;
     const pr = await upsertProgress(u, 'ACT-' + actId, act.level, percent, percent >= 60);
     const xp = pr.firstPass ? 30 : 3;
@@ -374,7 +374,7 @@ export function createApi(sb, opts) {
   API.completePractice = async (ctx, token, kind, ref, percent) => {
     const a = await auth(ctx, token), u = a.u;
     const allowed = { practice: 25, vocab: 30, speaking: 20, ielts_vocab: 20, ielts_strategy: 15, ielts_drill: 25, vtopic: 15, story: 25, connectors: 20, bank: 15, grammar: 20, review: 10 };
-    if (!allowed[kind]) throw new Error('نوع غير معروف');
+    if (!allowed[kind]) throw new Error('Unknown type');
     ref = clean(ref, 40); const lvl = (ref.match(/^L?(\d+)/) || [])[1];
     const pr = await upsertProgress(u, kind.toUpperCase() + '-' + ref, lvl === undefined ? null : num(lvl), num(percent, 100), true);
     const xp = pr.firstPass ? allowed[kind] : 3;
@@ -390,9 +390,9 @@ export function createApi(sb, opts) {
   };
   API.setUserData = async (ctx, token, k, v) => {
     const a = await auth(ctx, token);
-    if (!UD_KEYS[k]) throw new Error('مفتاح غير مسموح');
-    if (v === null || typeof v !== 'object' || Array.isArray(v)) throw new Error('بيانات غير صالحة');
-    if (JSON.stringify(v).length > UD_KEYS[k]) throw new Error('البيانات كبيرة جداً');
+    if (!UD_KEYS[k]) throw new Error('Key not allowed');
+    if (v === null || typeof v !== 'object' || Array.isArray(v)) throw new Error('Invalid data');
+    if (JSON.stringify(v).length > UD_KEYS[k]) throw new Error('Data too large');
     await ups('user_data', { user_id: a.u.id, k, v, updated_at: Date.now() }, 'user_id,k');
     return true;
   };
@@ -404,9 +404,9 @@ export function createApi(sb, opts) {
 
   API.submitWriting = async (ctx, token, taskId, text) => {
     const a = await auth(ctx, token), u = a.u, task = IELTS.writing.find((w) => w.id === taskId);
-    if (!task) throw new Error('المهمة غير موجودة');
+    if (!task) throw new Error('Task not found');
     text = clean(text, 15000);
-    if (text.split(/\s+/).length < 20) throw new Error('اكتب 20 كلمة على الأقل قبل الإرسال.');
+    if (text.split(/\s+/).length < 20) throw new Error('Write at least 20 words before submitting.');
     const est = estimateWriting(text, task.minWords); let ai = null;
     if (bool((await getSettings()).aiEnabled) && await aiKey()) { try { ai = await aiEvaluateWriting(task, text); } catch (e) { ai = null; } }
     const band = ai && ai.band ? ai.band : est.band;
@@ -417,12 +417,12 @@ export function createApi(sb, opts) {
 
   API.chatAI = async (ctx, token, mode, history, message) => {
     const a = await auth(ctx, token), u = a.u, s = await getSettings();
-    if (!bool(s.aiEnabled)) throw new Error('المساعد الذكي متوقف حالياً من الإدارة.');
-    message = clean(message, 2000); if (!message) throw new Error('اكتب رسالة أولاً.');
+    if (!bool(s.aiEnabled)) throw new Error('The AI tutor is currently disabled.');
+    message = clean(message, 2000); if (!message) throw new Error('Type a message first.');
     const start = new Date(); const dayStart = Date.now() - ((hourOf(start) * 60 + start.getMinutes()) * 60e3);
     const { count } = await sb.from('activity').select('id', { count: 'exact', head: true }).eq('user_id', u.id).eq('type', 'ai_chat').gte('ts', dayStart);
     const used = count || 0, limit = num(s.aiDailyLimit, 40);
-    if (used >= limit) throw new Error('وصلت للحد اليومي للمحادثة (' + limit + ' رسالة). عُد غداً 🌙');
+    if (used >= limit) throw new Error('You’ve reached today’s chat limit (' + limit + ' messages). Come back tomorrow 🌙');
     const lv = CURRICULUM[num(u.level)] || CURRICULUM[0];
     const sys = (AI_MODES[mode] || AI_MODES.chat).replace(/\{LEVEL\}/g, lv.cefr + ' (' + lv.name + ')');
     const turns = (history || []).slice(-14).map((t) => ({ role: t.role === 'user' ? 'user' : 'model', text: clean(t.text, 2000) })).filter((t) => t.text);
@@ -548,7 +548,7 @@ export function createApi(sb, opts) {
     if (patch.name) p.name = clean(patch.name, 60);
     if (u.id === me.id && (p.status === 'blocked' || (p.role && p.role !== 'admin'))) throw new Error('لا يمكنك إيقاف أو إزالة صلاحية حسابك الحالي.');
     if (p.role && (await ownerEmails()).indexOf(norm(u.email)) > -1 && p.role !== 'admin') throw new Error('لا يمكن تغيير دور المالك.');
-    if (patch.password) { if (String(patch.password).length < 6) throw new Error('كلمة المرور قصيرة'); const r = await sb.auth.admin.updateUserById(u.id, { password: String(patch.password) }); if (r.error) throw new Error(r.error.message); }
+    if (patch.password) { if (String(patch.password).length < 6) throw new Error('Password too short'); const r = await sb.auth.admin.updateUserById(u.id, { password: String(patch.password) }); if (r.error) throw new Error(r.error.message); }
     if (Object.keys(p).length) await upd('profiles', { id: u.id }, p);
     if (p.role) await syncTeam(me, u.email, p.role);
     if (p.status === 'blocked') await upd('visits', { user_id: u.id, status: 'active' }, { status: 'kicked', logout_at: Date.now() });
@@ -559,7 +559,7 @@ export function createApi(sb, opts) {
   API.adminCreateUser = async (ctx, token, name, email, password, role) => {
     const me = (await auth(ctx, token, true)).u; email = norm(email);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('بريد غير صحيح');
-    if (String(password || '').length < 6) throw new Error('كلمة المرور 6 أحرف على الأقل');
+    if (String(password || '').length < 6) throw new Error('Password must be at least 6 characters');
     if (role === 'admin' || role === 'staff') await syncTeam(me, email, role);
     const r = await sb.auth.admin.createUser({ email, password: String(password), email_confirm: true, user_metadata: { name: clean(name, 60) } });
     if (r.error) throw new Error(/already/i.test(r.error.message) ? 'البريد مسجل بالفعل' : r.error.message);
@@ -568,7 +568,7 @@ export function createApi(sb, opts) {
   };
 
   API.adminResetProgress = async (ctx, token, userId) => {
-    const me = (await auth(ctx, token, true)).u, u = await one('profiles', { id: userId }); if (!u) throw new Error('غير موجود');
+    const me = (await auth(ctx, token, true)).u, u = await one('profiles', { id: userId }); if (!u) throw new Error('Not found');
     await del('progress', { user_id: userId }); await del('user_data', { user_id: userId });
     await upd('profiles', { id: userId }, { xp: 0, level: 0, streak: 0, placement_level: null });
     await logAct(me, 'admin_action', 'إعادة تعيين تقدم ' + u.email, '');
@@ -577,7 +577,7 @@ export function createApi(sb, opts) {
 
   API.adminDeleteUser = async (ctx, token, userId) => {
     const me = (await auth(ctx, token, true)).u; if (userId === me.id) throw new Error('لا يمكنك حذف حسابك الحالي.');
-    const u = await one('profiles', { id: userId }); if (!u) throw new Error('غير موجود');
+    const u = await one('profiles', { id: userId }); if (!u) throw new Error('Not found');
     if ((await ownerEmails()).indexOf(norm(u.email)) > -1) throw new Error('لا يمكن حذف حساب المالك.');
     const r = await sb.auth.admin.deleteUser(userId); if (r.error) throw new Error(r.error.message);
     await del('team', { email: norm(u.email) });
