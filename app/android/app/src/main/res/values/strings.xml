@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EngliVerse</string>
+    <string name="title_activity_main">EngliVerse</string>
+    <string name="package_name">com.engliverse.app</string>
+    <string name="custom_url_scheme">com.engliverse.app</string>
+</resources>
