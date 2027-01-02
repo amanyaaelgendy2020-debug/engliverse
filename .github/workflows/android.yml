@@ -43,13 +43,18 @@ jobs:
         working-directory: app/android
         env: { VERSION_CODE: '${{ github.run_number }}' }
         run: chmod +x gradlew && (./gradlew assembleRelease --no-daemon --stacktrace 2>&1 | tee -a /tmp/build.log; exit ${PIPESTATUS[0]})
-      - name: Publish APK as a GitHub release
+      - name: Remove public releases and hand over the APK encrypted
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          V=1.0.${{ github.run_number }}
-          cp app/android/app/build/outputs/apk/release/app-release.apk EngliVerse.apk
-          gh release create "v$V" EngliVerse.apk --title "EngliVerse $V" --notes "Android app build $V" --latest
-          for t in $(gh release list --limit 50 --json tagName -q '.[].tagName' | tail -n +4); do gh release delete "$t" -y --cleanup-tag || true; done
+          for t in $(gh release list --limit 100 --json tagName -q '.[].tagName'); do gh release delete "$t" -y --cleanup-tag || true; done
+          APK=app/android/app/build/outputs/apk/release/app-release.apk
+          mkdir -p /tmp/out && cd /tmp/out
+          openssl rand -out k.bin 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in "$GITHUB_WORKSPACE/$APK" -out apk.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey "$GITHUB_WORKSPACE/app/apk_pub.pem" -pkeyopt rsa_padding_mode:oaep -in k.bin -out k.enc
+          rm k.bin; echo "${{ github.run_number }}" > version.txt
+          git init -q && git checkout -q -b apk-drop && git add . && git -c user.name=apk-bot -c user.email=apk-bot@users.noreply.github.com commit -qm "build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apk-drop
       - name: Save build log on failure
         if: failure()
         run: |
@@ -57,5 +62,3 @@ jobs:
           tail -c 60000 /tmp/build.log > build.log 2>/dev/null || echo "no log" > build.log
           git add build.log && git -c user.name=apk-bot -c user.email=apk-bot@users.noreply.github.com commit -qm "log ${{ github.run_number }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-log
-      - uses: actions/upload-artifact@v4
-        with: { name: EngliVerse-apk, path: app/android/app/build/outputs/apk/release/app-release.apk }

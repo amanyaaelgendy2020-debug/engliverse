@@ -2,13 +2,14 @@
 <html lang="en" dir="ltr" data-theme="light">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: blob:; connect-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>EngliVerse — Learn English</title>
 <meta name="theme-color" content="#6c5ce7">
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="stylesheet" href="fonts/fonts.css">
 <script src="vendor/chart.umd.js"></script>
-<script src="vendor/supabase.js"></script>
+<script src="local-backend.js"></script>
 <script src="config.js"></script>
 <style>
 :root{--p:#6c5ce7;--p2:#a29bfe;--pink:#fd79a8;--teal:#00cec9;--yellow:#fdcb6e;--green:#00b894;--red:#e17055;--orange:#f39c12;
@@ -16,9 +17,9 @@
 [data-theme=dark]{--bg:#0e0c1d;--bg2:#17142c;--card:#1a1730;--text:#f1efff;--muted:#a19dc2;--border:#2b2750;--shadow:0 12px 32px -14px rgba(0,0,0,.7)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{min-height:100%}
-body{font-family:Plus Jakarta Sans,IBM Plex Sans Arabic,system-ui,sans-serif;background:var(--bg);color:var(--text);transition:background .35s,color .35s;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font-family:IBM Plex Sans,IBM Plex Sans Arabic,system-ui,sans-serif;background:var(--bg);color:var(--text);transition:background .35s,color .35s;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 button,input,textarea,select{font-family:inherit;font-size:inherit;color:inherit}
-.en{font-family:Plus Jakarta Sans,IBM Plex Sans Arabic,sans-serif;direction:ltr;unicode-bidi:isolate;text-align:left}
+.en{font-family:IBM Plex Sans,IBM Plex Sans Arabic,sans-serif;direction:ltr;unicode-bidi:isolate;text-align:left}
 .hidden{display:none!important}
 a{color:var(--p)}
 /* ---------- background ---------- */
@@ -76,28 +77,28 @@ label.lb{display:block;font-weight:700;margin:12px 0 6px;font-size:14px}
 @keyframes spin{to{transform:rotate(360deg)}}
 /* ---------- loader ---------- */
 #loader{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:var(--bg);z-index:100;transition:opacity .4s}
-.logo-mark{width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,var(--p),var(--pink));display:grid;place-items:center;color:#fff;font:900 30px Plus Jakarta Sans,sans-serif;box-shadow:0 14px 30px -10px var(--p);animation:pulse 1.6s infinite}
+.logo-mark{width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,var(--p),var(--pink));display:grid;place-items:center;color:#fff;font:900 30px IBM Plex Sans,sans-serif;box-shadow:0 14px 30px -10px var(--p);animation:pulse 1.6s infinite}
 .spinner{width:34px;height:34px;border:4px solid var(--border);border-top-color:var(--p);border-radius:50%;animation:spin .8s linear infinite}
 /* ---------- landing ---------- */
 .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 5vw;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 75%,transparent)}
-.brand{display:flex;align-items:center;gap:10px;font:800 22px Plus Jakarta Sans,sans-serif}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px IBM Plex Sans,sans-serif}
 .brand .logo-mark{width:42px;height:42px;font-size:20px;border-radius:14px;animation:none}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:50px 5vw 40px;max-width:1300px;margin:auto}
 .hero h1{font-size:clamp(34px,5vw,60px);font-weight:900;line-height:1.2;margin-bottom:18px}
 .hero p{font-size:19px;color:var(--muted);margin-bottom:28px;max-width:560px}
 .hero-art{position:relative;height:440px}
 .float-card{position:absolute;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:16px 18px;box-shadow:var(--shadow);animation:float 5s ease-in-out infinite;font-weight:700}
-.big-orb{position:absolute;inset:40px;border-radius:40% 60% 55% 45%/50% 45% 55% 50%;background:linear-gradient(135deg,var(--p),var(--pink) 60%,var(--orange));animation:blob 14s infinite;display:grid;place-items:center;color:#fff;font:900 90px Plus Jakarta Sans,sans-serif;box-shadow:0 40px 80px -30px var(--p)}
+.big-orb{position:absolute;inset:40px;border-radius:40% 60% 55% 45%/50% 45% 55% 50%;background:linear-gradient(135deg,var(--p),var(--pink) 60%,var(--orange));animation:blob 14s infinite;display:grid;place-items:center;color:#fff;font:900 90px IBM Plex Sans,sans-serif;box-shadow:0 40px 80px -30px var(--p)}
 .stats-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:1100px;margin:10px auto 0;padding:0 5vw}
 .stat-big{text-align:center;padding:22px}
-.stat-big b{display:block;font:900 34px Plus Jakarta Sans,sans-serif}
+.stat-big b{display:block;font:900 34px IBM Plex Sans,sans-serif}
 .lsec{max-width:1200px;margin:70px auto;padding:0 5vw}
 .lsec h2{font-size:clamp(26px,3.5vw,38px);font-weight:900;text-align:center;margin-bottom:10px}
 .lsec>p{text-align:center;color:var(--muted);margin-bottom:34px;font-size:17px}
 .feat .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
 .road{display:flex;gap:14px;overflow-x:auto;padding:10px 4px 20px;scroll-snap-type:x mandatory}
 .road .lv{min-width:190px;scroll-snap-align:start;color:#fff;border-radius:22px;padding:20px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
-.road .lv b{font:900 40px Plus Jakarta Sans,sans-serif;opacity:.9}
+.road .lv b{font:900 40px IBM Plex Sans,sans-serif;opacity:.9}
 footer{text-align:center;padding:40px;color:var(--muted)}
 /* ---------- modal ---------- */
 .modal-bg{position:fixed;inset:0;background:rgba(15,12,35,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:60;padding:16px;animation:fadeUp .25s}
@@ -130,7 +131,7 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 .hero-card .btn{background:#fff;color:var(--p);box-shadow:none}
 .stat{display:flex;align-items:center;gap:14px;padding:18px}
 .stat .si{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font-size:24px;flex-shrink:0}
-.stat b{font:800 24px Plus Jakarta Sans,sans-serif;display:block}
+.stat b{font:800 24px IBM Plex Sans,sans-serif;display:block}
 .ach{text-align:center;padding:16px 10px;border-radius:18px;background:var(--card);border:1px solid var(--border);transition:transform .2s}
 .ach .ai{font-size:34px;display:block;margin-bottom:6px;filter:grayscale(1);opacity:.35}
 .ach.on .ai{filter:none;opacity:1;animation:pop .6s}
@@ -140,14 +141,14 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 .lvl{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;cursor:pointer;position:relative}
 .lvl:hover{transform:translateY(-6px) rotate(-.3deg)}
 .lvl .lt{padding:20px;color:#fff;position:relative;min-height:120px}
-.lvl .lt .num{font:900 54px Plus Jakarta Sans,sans-serif;opacity:.25;position:absolute;left:16px;top:4px}
+.lvl .lt .num{font:900 54px IBM Plex Sans,sans-serif;opacity:.25;position:absolute;left:16px;top:4px}
 .lvl .lt .ic{font-size:38px}
 .lvl .lb2{padding:16px 20px}
 .lvl.locked{filter:grayscale(.85);opacity:.7}
 .lvl.locked::after{content:'🔒';position:absolute;top:14px;left:14px;font-size:22px;background:rgba(0,0,0,.25);border-radius:12px;padding:6px 8px}
 .lesson-row{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--border);cursor:pointer;transition:all .2s;margin-bottom:10px}
 .lesson-row:hover{border-color:var(--p2);transform:translateX(-4px)}
-.lesson-row .num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:800 16px Plus Jakarta Sans,sans-serif;background:var(--bg2);flex-shrink:0}
+.lesson-row .num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:800 16px IBM Plex Sans,sans-serif;background:var(--bg2);flex-shrink:0}
 .lesson-row.done .num{background:linear-gradient(135deg,#00b894,#00cec9);color:#fff}
 .lesson-row.next{border:2px solid var(--p);box-shadow:0 0 0 5px rgba(108,92,231,.1)}
 .page-head{border-radius:26px;padding:26px;color:#fff;margin-bottom:20px;position:relative;overflow:hidden}
@@ -170,8 +171,8 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 .qwrap{max-width:760px;margin:0 auto}
 .qhead{display:flex;align-items:center;gap:12px;margin-bottom:20px}
 .qhead .bar{flex:1;height:14px}
-.qtext{font:700 23px Plus Jakarta Sans,sans-serif;margin-bottom:20px;line-height:1.5;direction:ltr;text-align:left}
-.opt{display:flex;align-items:center;gap:12px;width:100%;padding:15px 18px;border:2px solid var(--border);border-bottom-width:4px;border-radius:16px;background:var(--card);margin:10px 0;font:600 17px Plus Jakarta Sans,sans-serif;cursor:pointer;transition:all .18s;direction:ltr;text-align:left}
+.qtext{font:700 23px IBM Plex Sans,sans-serif;margin-bottom:20px;line-height:1.5;direction:ltr;text-align:left}
+.opt{display:flex;align-items:center;gap:12px;width:100%;padding:15px 18px;border:2px solid var(--border);border-bottom-width:4px;border-radius:16px;background:var(--card);margin:10px 0;font:600 17px IBM Plex Sans,sans-serif;cursor:pointer;transition:all .18s;direction:ltr;text-align:left}
 .opt .k{width:30px;height:30px;border-radius:9px;border:2px solid var(--border);display:grid;place-items:center;font-size:13px;flex-shrink:0;color:var(--muted)}
 .opt:hover:not(:disabled){border-color:var(--p2);transform:translateY(-2px)}
 .opt.sel{border-color:var(--p);background:rgba(108,92,231,.08)}
@@ -185,17 +186,17 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 .fbk.no{background:rgba(225,112,85,.12);border:2px solid var(--red)}
 .fbk .fi{font-size:34px;animation:pop .5s}
 .qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px}
-.gapin{font:600 18px Plus Jakarta Sans,sans-serif;direction:ltr;text-align:left}
+.gapin{font:600 18px IBM Plex Sans,sans-serif;direction:ltr;text-align:left}
 /* word order */
 .wbank,.wline{display:flex;flex-wrap:wrap;gap:8px;min-height:60px;padding:12px;border-radius:16px;direction:ltr}
 .wline{border:2px dashed var(--border);margin-bottom:14px;background:var(--bg2)}
-.word{padding:10px 14px;border-radius:12px;border:2px solid var(--border);border-bottom-width:4px;background:var(--card);font:600 16px Plus Jakarta Sans,sans-serif;cursor:pointer;transition:all .15s;animation:pop .3s}
+.word{padding:10px 14px;border-radius:12px;border:2px solid var(--border);border-bottom-width:4px;background:var(--card);font:600 16px IBM Plex Sans,sans-serif;cursor:pointer;transition:all .15s;animation:pop .3s}
 .word:hover{border-color:var(--p);transform:translateY(-2px)}
 .word.used{opacity:.25;pointer-events:none}
 /* result */
 .result{text-align:center;max-width:700px;margin:auto}
 .ring-wrap{position:relative;display:inline-block}
-.ring-wrap .rv{position:absolute;inset:0;display:grid;place-items:center;font:900 34px Plus Jakarta Sans,sans-serif}
+.ring-wrap .rv{position:absolute;inset:0;display:grid;place-items:center;font:900 34px IBM Plex Sans,sans-serif}
 .rev{padding:14px;border-radius:16px;border:1px solid var(--border);margin:8px 0;text-align:left;direction:ltr;background:var(--card)}
 .rev.ok{border-right:5px solid var(--green)}
 .rev.no{border-right:5px solid var(--red)}
@@ -206,9 +207,9 @@ footer{text-align:center;padding:40px;color:var(--muted)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;box-shadow:var(--shadow)}
 .face.front{background:linear-gradient(135deg,#6c5ce7,#a55eea);color:#fff}
 .face.back{background:var(--card);border:2px solid var(--p2);transform:rotateY(180deg)}
-.face .w{font:800 40px Plus Jakarta Sans,sans-serif}
+.face .w{font:800 40px IBM Plex Sans,sans-serif}
 /* reading */
-.passage{line-height:2;font-size:17px;font-family:Plus Jakarta Sans,sans-serif;direction:ltr;text-align:left}
+.passage{line-height:2;font-size:17px;font-family:IBM Plex Sans,sans-serif;direction:ltr;text-align:left}
 .passage p{margin-bottom:14px}
 .gex{display:flex;flex-direction:column;gap:2px;background:var(--bg2);border-radius:12px;padding:9px 14px;margin:6px 0;cursor:pointer;border-left:4px solid var(--p)}
 .gex .en{text-align:left;font-weight:600}
@@ -229,13 +230,13 @@ td,th,li,.rule,.tip,.gnote,.card p,.card h3,.lsec p,.gex span{text-align:start}
 .ph-btn{margin-top:18px;background:#fff!important;color:#1e1b3a!important;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
 .ph-foot{margin-top:14px;font-size:13px;opacity:.85}
 .lvchips{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 4px}
-.lvchip{border:1.5px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 14px;font:700 13px Plus Jakarta Sans,sans-serif;white-space:nowrap;cursor:pointer}
+.lvchip{border:1.5px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 14px;font:700 13px IBM Plex Sans,sans-serif;white-space:nowrap;cursor:pointer}
 .lvchip.on{background:var(--p);border-color:var(--p);color:#fff}
 .pstep{display:flex;align-items:center;gap:14px;padding:14px 10px;border-radius:16px;cursor:pointer;transition:background .15s;border-bottom:1px solid var(--border)}
 .pstep:last-child{border-bottom:0}
 .pstep:hover{background:var(--bg2)}
 .pstep.next{background:rgba(108,92,231,.09);outline:2px solid var(--p2)}
-.pdot{width:38px;height:38px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;font:800 15px Plus Jakarta Sans,sans-serif;background:var(--bg2);color:var(--muted);border:2px solid var(--border)}
+.pdot{width:38px;height:38px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;font:800 15px IBM Plex Sans,sans-serif;background:var(--bg2);color:var(--muted);border:2px solid var(--border)}
 .pstep.done .pdot{background:var(--green);border-color:var(--green);color:#fff}
 .pstep.next .pdot{background:var(--p);border-color:var(--p);color:#fff}
 .pstep.done .ptitle{color:var(--muted)}
@@ -244,7 +245,7 @@ td,th,li,.rule,.tip,.gnote,.card p,.card h3,.lsec p,.gex span{text-align:start}
 .pgo{font-size:22px;color:var(--muted)}
 .punit{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:10px 12px;margin-top:16px;box-shadow:var(--shadow)}
 .punit-h{display:flex;align-items:center;gap:12px;padding:8px 6px 12px;border-bottom:1px solid var(--border)}
-.punit-n{width:34px;height:34px;border-radius:10px;background:var(--p);color:#fff;display:grid;place-items:center;font:800 15px Plus Jakarta Sans,sans-serif}
+.punit-n{width:34px;height:34px;border-radius:10px;background:var(--p);color:#fff;display:grid;place-items:center;font:800 15px IBM Plex Sans,sans-serif}
 .qtools .qt{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:18px 10px}
 .qtools .qt span{font-size:28px}
 @media(max-width:700px){.ph-ring{display:none}.qtools{grid-template-columns:repeat(2,1fr)!important}.ph-title{font-size:22px}.plan-hero{padding:22px}}
@@ -257,13 +258,13 @@ td,th,li,.rule,.tip,.gnote,.card p,.card h3,.lsec p,.gex span{text-align:start}
 .tw:hover{background:rgba(108,92,231,.14)}
 .tw.on{background:var(--p);color:#fff}
 #syText{position:relative}
-.tw-pop{position:absolute;z-index:30;width:220px;background:var(--card);border:2px solid var(--p);border-radius:14px;padding:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.35);direction:rtl;text-align:right;font-family:Plus Jakarta Sans,IBM Plex Sans Arabic}
+.tw-pop{position:absolute;z-index:30;width:220px;background:var(--card);border:2px solid var(--p);border-radius:14px;padding:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.35);direction:rtl;text-align:right;font-family:IBM Plex Sans,IBM Plex Sans Arabic}
 .tw-pop.hidden{display:none}
 .passage p.reading{background:rgba(253,203,110,.22);border-radius:10px}
 
 .split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}
 .split .sticky{position:sticky;top:90px;max-height:calc(100vh - 110px);overflow:auto}
-.timer{font:800 20px Plus Jakarta Sans,sans-serif;padding:8px 16px;border-radius:12px;background:var(--bg2)}
+.timer{font:800 20px IBM Plex Sans,sans-serif;padding:8px 16px;border-radius:12px;background:var(--bg2)}
 .timer.warn{background:rgba(225,112,85,.18);color:var(--red);animation:pulse 1s infinite}
 /* chat */
 .chat{display:flex;flex-direction:column;height:calc(100vh - 210px);min-height:420px}
@@ -286,7 +287,7 @@ td,th,li,.rule,.tip,.gnote,.card p,.card h3,.lsec p,.gex span{text-align:start}
 /* leaderboard */
 .podium{display:flex;align-items:flex-end;justify-content:center;gap:14px;margin:20px 0 30px}
 .pod{text-align:center;width:130px}
-.pod .col{border-radius:18px 18px 6px 6px;color:#fff;font:900 30px Plus Jakarta Sans,sans-serif;display:grid;place-items:center;margin-top:10px;animation:fadeUp .7s both}
+.pod .col{border-radius:18px 18px 6px 6px;color:#fff;font:900 30px IBM Plex Sans,sans-serif;display:grid;place-items:center;margin-top:10px;animation:fadeUp .7s both}
 .lb-row{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:16px;background:var(--card);border:1px solid var(--border);margin-bottom:8px}
 .lb-row.me{border:2px solid var(--p);background:rgba(108,92,231,.07)}
 table.tbl{width:100%;border-collapse:collapse;font-size:14px}
@@ -301,7 +302,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px}
 .toast{background:var(--card);border:1px solid var(--border);box-shadow:0 18px 40px -16px rgba(0,0,0,.4);border-radius:16px;padding:12px 20px;font-weight:800;animation:pop .35s;display:flex;gap:10px;align-items:center}
 .toast.ok{border-color:var(--green)}.toast.no{border-color:var(--red)}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:95}
-.xp-float{position:fixed;z-index:96;font:900 34px Plus Jakarta Sans,sans-serif;color:var(--orange);pointer-events:none;animation:xpUp 1.6s ease-out forwards;text-shadow:0 4px 18px rgba(243,156,18,.5)}
+.xp-float{position:fixed;z-index:96;font:900 34px IBM Plex Sans,sans-serif;color:var(--orange);pointer-events:none;animation:xpUp 1.6s ease-out forwards;text-shadow:0 4px 18px rgba(243,156,18,.5)}
 @keyframes xpUp{0%{opacity:0;transform:translate(-50%,0) scale(.5)}20%{opacity:1;transform:translate(-50%,-20px) scale(1.2)}100%{opacity:0;transform:translate(-50%,-140px) scale(1)}}
 .empty{text-align:center;padding:40px 20px;color:var(--muted)}
 .empty .ei{font-size:52px;display:block;margin-bottom:10px}
@@ -948,11 +949,11 @@ function optsHtml(o, P, rtl) {
   return o.map(function (x, i) {
     var cls = '';
     if (P.checked && t) { if (i === t.a) cls = 'ok'; else if (i === P.sel) cls = 'no'; } else if (P.sel === i) cls = 'sel';
-    return '<button class="opt ' + cls + '" style="' + (rtl ? 'direction:rtl;text-align:right;font-family:Plus Jakarta Sans,IBM Plex Sans Arabic' : '') + '" ' + (P.checked ? 'disabled' : '') + ' onclick="' + act(function () { P.sel = i; if (P.tasks) renderPractice(); else renderQuiz(); }) + '"><span class="k">' + 'ABCDE'.charAt(i) + '</span><span style="flex:1">' + esc(x) + '</span></button>';
+    return '<button class="opt ' + cls + '" style="' + (rtl ? 'direction:rtl;text-align:right;font-family:IBM Plex Sans,IBM Plex Sans Arabic' : '') + '" ' + (P.checked ? 'disabled' : '') + ' onclick="' + act(function () { P.sel = i; if (P.tasks) renderPractice(); else renderQuiz(); }) + '"><span class="k">' + 'ABCDE'.charAt(i) + '</span><span style="flex:1">' + esc(x) + '</span></button>';
   }).join('');
 }
-var PRAISE = ['Well done! 🎉', 'Great! 🌟', 'Excellent! 💪', 'Correct answer! ✅', 'Bravo! 👏', 'Keep it up! 🚀'];
-var ENCOURAGE = ['That’s OK — now you’ve learned something new 💡', 'So close! Focus next time 🎯', 'Mistakes are part of learning 🌱'];
+var PRAISE = ['Correct', 'Correct', 'Correct'];
+var ENCOURAGE = ['Incorrect', 'Incorrect', 'Incorrect'];
 function feedbackHtml(ok, correct, extra, tip) {
   return '<div class="fbk ' + (ok ? 'ok' : 'no') + '"><span class="fi">' + (ok ? '🎉' : '💡') + '</span><div style="flex:1"><b style="font-size:18px;color:' + (ok ? 'var(--green)' : 'var(--red)') + '">' + (ok ? PRAISE[Math.floor(Math.random() * PRAISE.length)] : ENCOURAGE[Math.floor(Math.random() * ENCOURAGE.length)]) + '</b>' +
     (!ok && correct !== undefined ? '<div style="margin-top:6px">Correct answer: <b class="en" dir="auto">' + esc(correct) + '</b></div>' : '') +
@@ -1015,7 +1016,7 @@ function nextQ() {
 function showResult(r, Q, opts) {
   opts = opts || {};
   var pct = r.percent, ok = r.passed;
-  $('view').innerHTML = '<div class="result fade-up"><div style="font-size:64px;animation:pop .6s">' + (pct === 100 ? '🏆' : ok ? '🎉' : '💪') + '</div><h2 class="h-title">' + (pct === 100 ? 'Perfect score! Amazing' : ok ? 'Passed! Great work' : 'Good try — have another go') + '</h2>' +
+  $('view').innerHTML = '<div class="result fade-up"><div style="font-size:64px;animation:pop .6s">' + (pct === 100 ? '🏆' : ok ? '🎉' : '💪') + '</div><h2 class="h-title">' + (pct === 100 ? 'Passed — full marks' : ok ? 'Passed' : 'Not passed — please try again') + '</h2>' +
     '<div style="margin:16px 0">' + ring(pct, 170, 15, ok ? '#00b894' : '#e17055', ok ? '#00cec9' : '#fdcb6e') + '</div>' +
     '<div class="row" style="justify-content:center;margin-bottom:10px"><span class="chip">✅ ' + r.score + '/' + r.total + '</span><span class="chip y">⭐ +' + (r.xpGained || 0) + ' XP</span>' + (r.levelUp ? '<span class="chip g">🏅 Level complete!</span>' : '') + (r.band !== undefined ? '<span class="chip p">🎓 Band ' + r.band + '</span>' : '') + '</div>' +
     (r.levelUp ? '<div class="card" style="margin:16px 0;border:2px solid var(--green)"><h3>🎊 Congratulations! You’ve unlocked the next level</h3></div>' : '') +
@@ -1216,7 +1217,7 @@ VIEWS.vocab = function () {
 VIEWS.vocabLevel = function (n) {
   n = Number(n); var L = lvl(n);
   if (!unlocked(n)) return backBtn('vocab') + '<div class="empty"><span class="ei">🔒</span>This level is locked.</div>';
-  return backBtn('vocab', null, 'Word Library') + '<div class="page-head" style="background:' + grad(L.color) + '"><div style="position:relative;z-index:1"><div style="font-size:40px">' + L.icon + '</div><h1 style="font-size:28px">Level words ' + n + ' — ' + esc(L.name) + '</h1><p style="opacity:.92" id="vlSum">…</p></div></div>' +
+  return backBtn('vocab', null, 'Word Library') + '<div class="page-head" style="background:' + grad(L.color) + '"><div style="position:relative;z-index:1"><div style="font-size:40px">' + L.icon + '</div><h1 style="font-size:28px">Level ' + n + ' vocabulary — ' + esc(L.name) + '</h1><p style="opacity:.92" id="vlSum">…</p></div></div>' +
     '<input class="inp" id="vlSearch" style="margin:16px 0" placeholder="🔎 Search for a word in this level (English or Arabic)…">' +
     '<div id="vlRes"></div>' + loadingBox('vlBox');
 };
@@ -1298,7 +1299,7 @@ function drawFlash() {
 }
 VIEWS.vocabCore = function (n) {
   var L = lvl(n); S.fc = { words: L.vocab, i: 0, n: n };
-  return backBtn('vocabLevel', n, 'Level words ' + n) + '<h1 class="h-title">' + L.icon + ' Core words — Level ' + n + '</h1><p class="muted">Tap the card to flip it 🔄</p><div id="fcBox" style="margin-top:20px"></div>';
+  return backBtn('vocabLevel', n, 'Level ' + n + ' vocabulary') + '<h1 class="h-title">' + L.icon + ' Core words — Level ' + n + '</h1><p class="muted">Tap the card to flip it 🔄</p><div id="fcBox" style="margin-top:20px"></div>';
 };
 AFTER.vocabCore = function () { renderFC(); };
 
@@ -1644,7 +1645,7 @@ VIEWS.ielts = function () {
   var wCard = function (w) { var mine = hist.filter(function (x) { return x.taskId === w.id; }); return '<div class="card hov" onclick="go(\'ieltsWrite\',\'' + w.id + '\')"><span class="chip ' + (w.task === 1 ? 'y' : 'p') + '">' + (TYPE_IC[w.type] || '✍️') + ' ' + (w.gt ? 'GT Letter' : 'Task ' + w.task) + ' · ' + w.minutes + ' min</span>' + (w.model ? ' <span class="chip g">⭐ Model</span>' : '') + '<h3 class="en" style="margin:10px 0 4px;text-align:left">' + esc(w.title) + '</h3>' + (mine.length ? '<span class="chip g">✓ ' + mine.length + ' attempt</span>' : '') + '</div>'; };
   var mock = null; try { mock = JSON.parse(store.get('ev_mock_' + U().id) || 'null'); } catch (e) {}
   return '<div class="page-head" style="background:linear-gradient(135deg,#0f2027,#2c5364 50%,#6c5ce7)"><div class="row between" style="position:relative;z-index:1"><div><span class="chip" style="background:rgba(255,255,255,.18);color:#fff;border:0">🎓 Academic & General Training</span><h1 style="font-size:32px;margin:10px 0">Academic IELTS</h1><p style="opacity:.9;max-width:560px">' + I.listening.length + ' listening tests · ' + I.reading.length + ' reading passages · ' + I.writing.length + ' writing tasks · ' + I.speaking.part2.length + ' card Speaking · ' + I.strategies.length + ' strategies · Full mock test</p></div>' +
-    '<div class="row" style="gap:10px">' + [['🎧', bands[0]], ['📖', bands[1]], ['✍️', bands[2]]].map(function (b) { return '<div style="background:rgba(255,255,255,.15);border-radius:18px;padding:12px 16px;text-align:center"><div style="font-size:22px">' + b[0] + '</div><b style="font:800 22px Plus Jakarta Sans,sans-serif">' + (b[1] !== null ? b[1] : '—') + '</b></div>'; }).join('') + '</div></div></div>' +
+    '<div class="row" style="gap:10px">' + [['🎧', bands[0]], ['📖', bands[1]], ['✍️', bands[2]]].map(function (b) { return '<div style="background:rgba(255,255,255,.15);border-radius:18px;padding:12px 16px;text-align:center"><div style="font-size:22px">' + b[0] + '</div><b style="font:800 22px IBM Plex Sans,sans-serif">' + (b[1] !== null ? b[1] : '—') + '</b></div>'; }).join('') + '</div></div></div>' +
     '<div class="grid g4 stagger">' +
     tile('🏁', 'Full mock test', mock ? 'You have a test in progress — finish it' : 'four skills + Band final', "go('ieltsMock')", '#d63031', mock ? '<span class="chip r">in progress</span>' : '') +
     tile('🧠', 'Strategies', 'How to solve each question type + drills', "go('ieltsStrat')", '#6c5ce7') +
@@ -1707,7 +1708,7 @@ function startDrill(id) {
 VIEWS.ieltsBands = function () {
   var D = S.d.ieltsContent.descriptors;
   return backBtn('ielts', null, 'IELTS') + '<h1 class="h-title">📏 What Each Band Means</h1><p class="muted">A simplified summary of the official Writing and Speaking assessment criteria.</p><div class="stagger" style="margin-top:16px">' +
-    D.map(function (d) { var c = { 9: '#00b894', 8: '#00cec9', 7: '#6c5ce7', 6: '#f39c12', 5: '#e17055' }[d[0]]; return '<div class="card" style="margin-bottom:12px;border-left:6px solid ' + c + '"><div class="row"><b style="font:900 34px Plus Jakarta Sans,sans-serif;color:' + c + ';width:56px">' + d[0] + '</b><div style="flex:1"><h3>' + esc(d[1]) + '</h3><p class="muted small">' + esc(d[2]) + '</p></div></div><div class="grid g2" style="margin-top:10px"><div class="rule">✍️ <b>Writing:</b> ' + esc(d[3]) + '</div><div class="rule">🎤 <b>Speaking:</b> ' + esc(d[4]) + '</div></div></div>'; }).join('') + '</div>' +
+    D.map(function (d) { var c = { 9: '#00b894', 8: '#00cec9', 7: '#6c5ce7', 6: '#f39c12', 5: '#e17055' }[d[0]]; return '<div class="card" style="margin-bottom:12px;border-left:6px solid ' + c + '"><div class="row"><b style="font:900 34px IBM Plex Sans,sans-serif;color:' + c + ';width:56px">' + d[0] + '</b><div style="flex:1"><h3>' + esc(d[1]) + '</h3><p class="muted small">' + esc(d[2]) + '</p></div></div><div class="grid g2" style="margin-top:10px"><div class="rule">✍️ <b>Writing:</b> ' + esc(d[3]) + '</div><div class="rule">🎤 <b>Speaking:</b> ' + esc(d[4]) + '</div></div></div>'; }).join('') + '</div>' +
     '<div class="sec-title">📏 The four writing criteria</div><div class="grid g4">' + [['TA / TR', 'Task Achievement / Response', 'Did you answer every part of the question and develop your ideas?'], ['CC', 'Coherence & Cohesion', 'Organisation, paragraphing and linking'], ['LR', 'Lexical Resource', 'Range and accuracy of vocabulary and collocations'], ['GRA', 'Grammatical Range & Accuracy', 'Range and accuracy of structures']].map(function (c) { return '<div class="card"><b class="en" style="font-size:22px">' + c[0] + '</b><div class="en muted small" style="text-align:left">' + c[1] + '</div><p class="small" style="margin-top:6px">' + c[2] + '</p></div>'; }).join('') + '</div>';
 };
 /* ---------- Mock test ---------- */
@@ -1720,7 +1721,7 @@ VIEWS.ieltsMock = function () {
   var res = function (id) { var r = (S.d.ielts || []).filter(function (x) { return x.taskId === id && x.ts >= m.start; })[0]; return r ? (r.reviewBand || r.band) : null; };
   var lb = res(m.listening), rb = res(m.reading), wb = res(m.writing), sb = m.sBand;
   var card = S.d.ieltsContent.speaking.part2.filter(function (c) { return c.id === m.speaking; })[0];
-  var step = function (i, icon, t, band, btn) { return '<div class="card" style="display:flex;gap:14px;align-items:center;' + (band !== null ? 'border:2px solid var(--green)' : '') + '"><div style="font:900 26px Plus Jakarta Sans,sans-serif;width:40px;color:var(--p)">' + i + '</div><div style="font-size:30px">' + icon + '</div><div style="flex:1"><h3>' + t + '</h3></div>' + (band !== null ? '<span class="chip g" style="font-size:16px">Band ' + band + '</span>' : btn) + '</div>'; };
+  var step = function (i, icon, t, band, btn) { return '<div class="card" style="display:flex;gap:14px;align-items:center;' + (band !== null ? 'border:2px solid var(--green)' : '') + '"><div style="font:900 26px IBM Plex Sans,sans-serif;width:40px;color:var(--p)">' + i + '</div><div style="font-size:30px">' + icon + '</div><div style="flex:1"><h3>' + t + '</h3></div>' + (band !== null ? '<span class="chip g" style="font-size:16px">Band ' + band + '</span>' : btn) + '</div>'; };
   var all = [lb, rb, wb, sb].every(function (x) { return x !== null && x !== undefined; });
   var ov = null; if (all) { var avg = (lb + rb + wb + sb) / 4, f = avg - Math.floor(avg); ov = Math.floor(avg) + (f >= .75 ? 1 : f >= .25 ? .5 : 0); }
   return backBtn('ielts', null, 'IELTS') + '<h1 class="h-title">🏁 the mock test</h1><p class="muted">Started ' + fmtDate(m.start) + ' — Complete the steps in order.</p><div class="grid" style="gap:12px;margin-top:16px">' +
@@ -1835,7 +1836,7 @@ function writingHistCard(x) {
     '<details style="margin-top:10px"><summary style="cursor:pointer" class="muted">Show text</summary><div class="passage small" style="margin-top:8px">' + esc(x.text).replace(/\n/g, '<br>') + '</div></details></div>';
 }
 function aiWritingHtml(ai) {
-  return '<div style="margin-top:12px"><div class="grid g4" style="gap:8px">' + [['TA', ai.ta], ['CC', ai.cc], ['LR', ai.lr], ['GRA', ai.gra]].map(function (c) { return '<div class="card" style="padding:10px;text-align:center"><b class="en">' + c[0] + '</b><div style="font:800 22px Plus Jakarta Sans,sans-serif">' + (c[1] !== undefined ? c[1] : '—') + '</div></div>'; }).join('') + '</div>' +
+  return '<div style="margin-top:12px"><div class="grid g4" style="gap:8px">' + [['TA', ai.ta], ['CC', ai.cc], ['LR', ai.lr], ['GRA', ai.gra]].map(function (c) { return '<div class="card" style="padding:10px;text-align:center"><b class="en">' + c[0] + '</b><div style="font:800 22px IBM Plex Sans,sans-serif">' + (c[1] !== undefined ? c[1] : '—') + '</div></div>'; }).join('') + '</div>' +
     (ai.strengths ? '<div style="margin-top:10px"><b>✅ Strengths</b><ul style="padding-inline-start:20px">' + ai.strengths.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' : '') +
     (ai.improvements ? '<div style="margin-top:8px"><b>🎯 To improve</b><ul style="padding-inline-start:20px">' + ai.improvements.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' : '') +
     (ai.corrections && ai.corrections.length ? '<div style="margin-top:8px"><b>✏️ Corrections</b>' + ai.corrections.map(function (c) { return '<div class="en small" style="margin:4px 0">❌ <s>' + esc(c.wrong) + '</s> → ✅ <b>' + esc(c.right) + '</b></div>'; }).join('') + '</div>' : '') +
@@ -1989,7 +1990,7 @@ VIEWS.leaderboard = function () {
   var order = [1, 0, 2], hs = [130, 170, 100], cs = ['#b2bec3', '#fdcb6e', '#e17055'];
   return '<h1 class="h-title">🏆 Leaderboard</h1><p class="muted">Earn XP from lessons, practice and conversation to reach the top!</p>' +
     (top.length ? '<div class="podium">' + order.map(function (k) { var x = top[k]; if (!x) return ''; return '<div class="pod"><div class="avatar" style="margin:auto;width:56px;height:56px;font-size:22px">' + esc(x.name.charAt(0)) + '</div><b>' + esc(x.name) + '</b><div class="chip y" style="margin-top:4px">⭐ ' + fmtN(x.xp) + '</div><div class="col" style="height:' + hs[k] + 'px;background:linear-gradient(180deg,' + cs[k] + ',' + cs[k] + '99)">' + ['🥇', '🥈', '🥉'][k] + '</div></div>'; }).join('') + '</div>' : '') +
-    '<div class="stagger">' + lb.map(function (x, i) { return '<div class="lb-row ' + (x.id === me ? 'me' : '') + '"><b style="width:30px;font:800 18px Plus Jakarta Sans,sans-serif">' + (i + 1) + '</b><div class="avatar" style="width:38px;height:38px">' + esc(x.name.charAt(0)) + '</div><div style="flex:1"><b>' + esc(x.name) + (x.id === me ? ' (you)' : '') + '</b><div class="muted small">Level ' + x.level + ' · 🔥 ' + x.streak + '</div></div><span class="chip y">⭐ ' + fmtN(x.xp) + '</span></div>'; }).join('') + '</div>';
+    '<div class="stagger">' + lb.map(function (x, i) { return '<div class="lb-row ' + (x.id === me ? 'me' : '') + '"><b style="width:30px;font:800 18px IBM Plex Sans,sans-serif">' + (i + 1) + '</b><div class="avatar" style="width:38px;height:38px">' + esc(x.name.charAt(0)) + '</div><div style="flex:1"><b>' + esc(x.name) + (x.id === me ? ' (you)' : '') + '</b><div class="muted small">Level ' + x.level + ' · 🔥 ' + x.streak + '</div></div><span class="chip y">⭐ ' + fmtN(x.xp) + '</span></div>'; }).join('') + '</div>';
 };
 AFTER.leaderboard = function () { api('getLeaderboard', S.token).then(function (lb) { if (S.view === 'leaderboard' && JSON.stringify(lb) !== JSON.stringify(S.d.leaderboard)) { S.d.leaderboard = lb; rerender(); } }).catch(function () {}); };
 

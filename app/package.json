@@ -2,22 +2,24 @@
   "name": "engliverse-app",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "build": "node build.mjs", "sync": "node build.mjs && npx cap sync android" },
+  "scripts": {
+    "build": "node build.mjs",
+    "sync": "node build.mjs && npx cap sync android"
+  },
   "dependencies": {
     "@capacitor/android": "9.2.1",
     "@capacitor/app": "9.0.3",
-    "@capacitor/browser": "9.0.3",
     "@capacitor/core": "9.2.1",
     "@capacitor/keyboard": "9.0.0",
-    "@capacitor/network": "9.0.3",
     "@capacitor/splash-screen": "9.0.3",
     "@capacitor/status-bar": "9.0.4",
     "@capacitor-community/speech-recognition": "9.0.0",
     "@capacitor-community/text-to-speech": "9.0.1",
     "@fontsource/ibm-plex-sans-arabic": "6.0.1",
-    "@fontsource/plus-jakarta-sans": "6.0.2",
-    "@supabase/supabase-js": "2.120.1",
-    "chart.js": "4.4.1"
+    "chart.js": "4.4.1",
+    "@fontsource/ibm-plex-sans": "6.0.3"
   },
-  "devDependencies": { "@capacitor/cli": "9.2.1" }
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
 }
