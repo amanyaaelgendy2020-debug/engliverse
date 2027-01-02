@@ -4,18 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>EngliVerse — Learn English</title>
-<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#6c5ce7">
 <link rel="icon" type="image/png" href="icons/favicon.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="EngliVerse">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1"></script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<script src="vendor/chart.umd.js"></script>
+<script src="vendor/supabase.js"></script>
 <script src="config.js"></script>
 <style>
 :root{--p:#6c5ce7;--p2:#a29bfe;--pink:#fd79a8;--teal:#00cec9;--yellow:#fdcb6e;--green:#00b894;--red:#e17055;--orange:#f39c12;
@@ -328,6 +321,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14px}
   .msg{max-width:92%}
 }
 </style>
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
 <div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -366,7 +360,7 @@ function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { va
 function clearTimers() { S.timers.forEach(clearInterval); S.timers = []; try { speechSynthesis.cancel(); } catch (e) {} }
 
 /* ---------------- API (Supabase) ---------------- */
-var SB = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY);
+var SB = window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_ANON_KEY, { auth: { flowType: 'pkce', detectSessionInUrl: false, persistSession: true, autoRefreshToken: true } });
 var TOKEN_KEY = window.__TOKEN_KEY || 'ev_token';
 function api(fn) {
   var args = Array.prototype.slice.call(arguments, 1);
@@ -895,7 +889,7 @@ VIEWS.lesson = function (id) {
     x.examples.map(function (e) { return '<div class="ex">' + sayBtn(e[0]) + '<div style="flex:1"><div class="en">' + esc(e[0]) + '</div><div class="muted small">' + esc(e[1]) + '</div></div>' + sayBtn(e[0], 0.6).replace('🔊', '🐢') + '</div>'; }).join('') + '</div>' +
     '<div class="tip">⚠️ Note: ' + mix(x.tip) + '</div>' +
     (acts.length ? '<div><div class="sec-title">🎧 Extra activities from the teacher</div><div class="grid g3">' + acts.map(actCard).join('') + '</div></div>' : '') +
-    '<div class="card" style="text-align:center;background:linear-gradient(135deg,rgba(108,92,231,.1),rgba(253,121,168,.1))"><h3>Ready to apply it? 💪</h3><p class="muted" style="margin:6px 0 16px">Interactive exercises with listening and word ordering, then the lesson quiz.</p><div class="row" style="justify-content:center"><button class="btn lg" onclick="go(\'practice\',\'' + id + '\')">🏋️ Start practice</button><button class="btn ghost lg" onclick="startLessonQuiz(\'' + id + '\')">📝 the lesson quiz</button></div></div>' +
+    '<div class="card" style="text-align:center;background:linear-gradient(135deg,rgba(108,92,231,.1),rgba(253,121,168,.1))"><h3>Ready to apply it? 💪</h3><p class="muted" style="margin:6px 0 16px">Interactive exercises with listening and word ordering, then the lesson quiz.</p><div class="row" style="justify-content:center"><button class="btn lg" onclick="go(\'practice\',\'' + id + '\')">🏋️ Start practice</button><button class="btn ghost lg" onclick="startLessonQuiz(\'' + id + '\')">📝 Lesson quiz</button></div></div>' +
     '<div class="row between">' + (prev ? '<button class="btn ghost" onclick="go(\'lesson\',\'' + prev.id + '\')">→ ' + esc(prev.title) + '</button>' : '<span></span>') + (next ? '<button class="btn ghost" onclick="go(\'lesson\',\'' + next.id + '\')">' + esc(next.title) + ' →</button>' : '') + '</div></div>';
 };
 
@@ -972,7 +966,7 @@ function sfx(ok) {
 }
 function finishPractice() {
   var P = S.pr, pct = Math.round(P.ok / P.tasks.length * 100);
-  $('prBox').innerHTML = '<div class="result fade-up"><div style="font-size:60px">🏋️</div><h2 class="h-title">Practice complete!</h2>' + ring(pct, 150, 14) + '<p class="muted" style="margin:14px 0">' + P.ok + ' of ' + P.tasks.length + ' correct answers</p><div class="row" style="justify-content:center"><button class="btn lg" onclick="startLessonQuiz(\'' + P.id + '\')">📝 the lesson quiz →</button><button class="btn ghost lg" onclick="go(\'practice\',\'' + P.id + '\')">🔁 New exercises</button></div></div>';
+  $('prBox').innerHTML = '<div class="result fade-up"><div style="font-size:60px">🏋️</div><h2 class="h-title">Practice complete!</h2>' + ring(pct, 150, 14) + '<p class="muted" style="margin:14px 0">' + P.ok + ' of ' + P.tasks.length + ' correct answers</p><div class="row" style="justify-content:center"><button class="btn lg" onclick="startLessonQuiz(\'' + P.id + '\')">📝 Lesson quiz →</button><button class="btn ghost lg" onclick="go(\'practice\',\'' + P.id + '\')">🔁 New exercises</button></div></div>';
   animateUI(); if (pct >= 70) confetti();
   api('completePractice', S.token, 'practice', P.id, pct).then(function (r) { upsertLocalProgress('PRACTICE-' + P.id, null, pct, true); applyUser(r.user); xpFloat(r.xpGained); }).catch(function (e) { toast(e.message, 'no'); });
 }
@@ -984,7 +978,7 @@ function runQuiz(cfg) {
   clearTimers(); R = [];
   S.q = { cfg: cfg, items: cfg.items, i: 0, ans: [], sel: null, checked: false, ok: 0 };
   S.view = 'quiz'; markNav();
-  $('view').innerHTML = '<div class="qwrap fade-up"><button class="back" onclick="' + act(function () { if (confirm('Do you want to leave the quiz?')) go.apply(null, cfg.back); }) + '">✕ sign-out</button><div id="qBox"></div></div>';
+  $('view').innerHTML = '<div class="qwrap fade-up"><button class="back" onclick="' + act(function () { if (confirm('Do you want to leave the quiz?')) go.apply(null, cfg.back); }) + '">✕</button><div id="qBox"></div></div>';
   renderQuiz(); window.scrollTo(0, 0);
 }
 function renderQuiz() {
@@ -1025,7 +1019,7 @@ function showResult(r, Q, opts) {
     '<div style="margin:16px 0">' + ring(pct, 170, 15, ok ? '#00b894' : '#e17055', ok ? '#00cec9' : '#fdcb6e') + '</div>' +
     '<div class="row" style="justify-content:center;margin-bottom:10px"><span class="chip">✅ ' + r.score + '/' + r.total + '</span><span class="chip y">⭐ +' + (r.xpGained || 0) + ' XP</span>' + (r.levelUp ? '<span class="chip g">🏅 Level complete!</span>' : '') + (r.band !== undefined ? '<span class="chip p">🎓 Band ' + r.band + '</span>' : '') + '</div>' +
     (r.levelUp ? '<div class="card" style="margin:16px 0;border:2px solid var(--green)"><h3>🎊 Congratulations! You’ve unlocked the next level</h3></div>' : '') +
-    '<div class="row" style="justify-content:center;margin:18px 0"><button class="btn lg green" onclick="goNext()">Next step in my plan →</button>' + (opts.buttons || '') + '</div>' +
+    '<div class="row" style="justify-content:center;margin:18px 0"><button class="btn lg green" onclick="goNext()">Continue →</button>' + (opts.buttons || '') + '</div>' +
     '<h3 style="text-align:left;margin:24px 0 10px">📋 Answer review</h3>' +
     Q.items.map(function (t, i) {
       var c = r.correct ? r.correct[i] : t.a, a = Q.ans[i], good;
@@ -1049,7 +1043,7 @@ function startLessonQuiz(id) {
       applyUser(r.user);
       var next = f.level.lessons[f.index + 1];
       showResult(r, Q, { buttons: (r.passed && next ? '<button class="btn lg" onclick="go(\'lesson\',\'' + next.id + '\')">Next lesson →</button>' : '') + (r.levelUp && f.level.n < 12 ? '<button class="btn lg green" onclick="go(\'level\',' + (f.level.n + 1) + ')">Next level 🚀</button>' : '') +
-        '<button class="btn ghost lg" onclick="startLessonQuiz(\'' + id + '\')">🔁 reset</button><button class="btn ghost lg" onclick="go(\'lesson\',\'' + id + '\')">📖 Review the explanation</button>' });
+        '<button class="btn ghost lg" onclick="startLessonQuiz(\'' + id + '\')">🔁 Try again</button><button class="btn ghost lg" onclick="go(\'lesson\',\'' + id + '\')">📖 Review the explanation</button>' });
     } });
 }
 function startLevelTest(n) {
@@ -1077,7 +1071,7 @@ function gItems(T, n) {
 VIEWS.grammar = function () {
   S.gTab = S.gTab || 'enc';
   return '<h1 class="h-title">📘 Grammar</h1><p class="muted">A complete grammar reference: explanations, tables, examples with audio, common mistakes and 750+ exercises — plus the level lessons.</p>' +
-    '<div class="tabs" style="margin-top:14px"><button class="' + (S.gTab === 'enc' ? 'on' : '') + '" onclick="S.gTab=\'enc\';rerender()">📚 Grammar reference</button><button class="' + (S.gTab === 'lv' ? 'on' : '') + '" onclick="S.gTab=\'lv\';rerender()">🪜 level lessons</button></div>' +
+    '<div class="tabs" style="margin-top:14px"><button class="' + (S.gTab === 'enc' ? 'on' : '') + '" onclick="S.gTab=\'enc\';rerender()">📚 Grammar reference</button><button class="' + (S.gTab === 'lv' ? 'on' : '') + '" onclick="S.gTab=\'lv\';rerender()">🪜 Level lessons</button></div>' +
     (S.gTab === 'lv' ? '<input class="inp" style="margin:6px 0 18px" placeholder="🔎 Search: present perfect, passive voice, conditional…" oninput="filterGrammar(this.value)"><div id="gList">' + grammarList('') + '</div>'
       : '<input class="inp" id="geQ" style="margin:6px 0 14px" placeholder="🔎 Search the reference: tenses, conditionals, articles, pronouns…">' + loadingBox('geBox'));
 };
@@ -1147,7 +1141,6 @@ function filterGrammar(v) { R = []; $('gList').innerHTML = grammarList(v); }
 
 /* ---------- Installable app (PWA) ---------- */
 var PWA = { prompt: null };
-if ('serviceWorker' in navigator && location.protocol === 'https:') window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); PWA.prompt = e; document.querySelectorAll('.install-btn').forEach(function (b) { b.classList.remove('hidden'); }); });
 window.addEventListener('appinstalled', function () { PWA.prompt = null; toast('🎉 App installed! You’ll find it on your home screen.', 'ok'); });
 function isStandalone() { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; }
@@ -1300,7 +1293,7 @@ function drawFlash() {
   var memd = !!memSet(F.n)[w[0]];
   $('flBox').innerHTML = '<div class="flip" onclick="this.classList.toggle(\'on\')"><div class="flip-in"><div class="face front"><div class="w en" style="text-align:center">' + esc(w[0]) + '</div><span style="opacity:.8">Tap to translate' + (memd ? ' · ✓ learned' : '') + '</span></div>' +
     '<div class="face back"><div style="font-size:28px;font-weight:900;text-align:center">' + esc(w[1]) + '</div><div class="en" style="text-align:center;font-size:17px">' + esc(w[2]) + '</div></div></div></div>' +
-    '<div class="row" style="justify-content:center;margin-top:18px;flex-wrap:wrap"><button class="say" onclick="' + act(function () { speak(w[0]); }) + '">🔊</button><button class="btn ghost" onclick="' + act(function () { F.i++; drawFlash(); }) + '">⏭️ review later</button><button class="btn green" onclick="' + act(function () { if (!memSet(F.n)[w[0]]) memToggle(F.n, w[0]); sfx(true); F.i++; drawFlash(); }) + '">✓ learned</button><b class="en">' + (F.i + 1) + ' / ' + F.words.length + '</b></div>';
+    '<div class="row" style="justify-content:center;margin-top:18px;flex-wrap:wrap"><button class="say" onclick="' + act(function () { speak(w[0]); }) + '">🔊</button><button class="btn ghost" onclick="' + act(function () { F.i++; drawFlash(); }) + '">⏭️ Review later</button><button class="btn green" onclick="' + act(function () { if (!memSet(F.n)[w[0]]) memToggle(F.n, w[0]); sfx(true); F.i++; drawFlash(); }) + '">✓ Got it</button><b class="en">' + (F.i + 1) + ' / ' + F.words.length + '</b></div>';
   speak(w[0]);
 }
 VIEWS.vocabCore = function (n) {
@@ -1400,7 +1393,7 @@ AFTER.story = function (arg) {
       var pct = Math.round(ok / s.questions.length * 100), b = $('syBtn'); b.disabled = true; sfx(pct >= 60);
       api('completePractice', S.token, 'story', ref, pct).then(function (res) {
         upsertLocalProgress('STORY-' + ref, n, pct, true); applyUser(res.user); xpFloat(res.xpGained); if (pct >= 60) confetti();
-        $('syRes').innerHTML = feedbackHtml(pct >= 60, undefined, 'Your score: ' + ok + '/' + s.questions.length + ' (' + pct + '%)') + '<div class="row" style="margin-top:10px"><button class="btn ghost" onclick="go(\'story\',\'' + n + '|' + k + '\')">🔁 reset</button>' + '<button class="btn green" onclick="goNext()">Next step in my plan →</button>' + (next ? '<button class="btn ghost" onclick="go(\'story\',\'' + n + '|' + (k + 1) + '\')">Next story</button>' : '') + '</div>';
+        $('syRes').innerHTML = feedbackHtml(pct >= 60, undefined, 'Your score: ' + ok + '/' + s.questions.length + ' (' + pct + '%)') + '<div class="row" style="margin-top:10px"><button class="btn ghost" onclick="go(\'story\',\'' + n + '|' + k + '\')">🔁 reset</button>' + '<button class="btn green" onclick="goNext()">Continue →</button>' + (next ? '<button class="btn ghost" onclick="go(\'story\',\'' + n + '|' + (k + 1) + '\')">Next story</button>' : '') + '</div>';
         b.remove();
       }).catch(function (e) { b.disabled = false; S.sy.done = false; toast(e.message, 'no'); });
     };
@@ -1935,7 +1928,7 @@ function calcBand() {
 /* =====================================================================
    AI CHAT TUTOR
    ===================================================================== */
-var MODES = [['chat', '💬', 'Free chat'], ['examiner', '🎓', 'examiner IELTS Speaking'], ['grammar', '📘', 'Ask about grammar'], ['writing', '✍️', 'Correct my writing']];
+var MODES = [['chat', '💬', 'Free chat'], ['examiner', '🎓', 'IELTS Speaking examiner'], ['grammar', '📘', 'Ask about grammar'], ['writing', '✍️', 'Correct my writing']];
 var STARTERS = { chat: ['Hi! Can we talk about my day?', 'Let\'s talk about football ⚽', 'Help me practise ordering food in a restaurant', 'Tell me a short story and ask me questions'], examiner: ['Let\'s start the speaking test.'], grammar: ['What’s the difference between present perfect and past simple?', 'Explain the third conditional', 'When do I use a, an and the?'], writing: ['Yesterday I go to the club with my freinds and we was very happy.'] };
 function openChat(mode) { S.chatMode = mode || 'chat'; go('chat'); }
 VIEWS.chat = function () {
@@ -2011,7 +2004,9 @@ VIEWS.profile = function () {
     '<div class="card"><h3>⚙️ Settings</h3><div class="row between" style="margin:14px 0"><span>Dark mode</span><button class="btn sm ghost" onclick="toggleTheme();rerender()">' + (dark ? '☀️ Light' : '🌙 Dark') + '</button></div><div class="row between" style="margin:14px 0"><span>Placement test</span><button class="btn sm ghost" onclick="go(\'placementIntro\')">🧭 Retake the test</button></div><div class="row between" style="margin:14px 0"><span>Mobile app</span><button class="btn sm" onclick="installApp()">📲 Install the app</button></div><button class="btn red block" style="margin-top:20px" onclick="doLogout()">🚪 Sign out</button></div></div>';
 };
 
-window.addEventListener('load', init);
+window.addEventListener('load', function () { init(); });
 </script>
+<script>window.APP_BUILD = '__BUILD__';</script>
+<script src="app.js"></script>
 </body>
 </html>

@@ -382,7 +382,7 @@ export function createApi(sb, opts) {
     return { xpGained: xp, user: pub(u) };
   };
 
-  const UD_KEYS = { mem: 300000, prefs: 5000 };
+  const UD_KEYS = { mem: 300000, prefs: 20000, srs: 500000 };
   API.getUserData = async (ctx, token) => {
     const a = await auth(ctx, token);
     const rows = await q(sb.from('user_data').select('k,v,updated_at').eq('user_id', a.u.id));
