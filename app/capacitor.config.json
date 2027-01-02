@@ -2,10 +2,24 @@
   "appId": "com.engliverse.app",
   "appName": "EngliVerse",
   "webDir": "www",
-  "android": { "allowMixedContent": false },
-  "server": { "androidScheme": "https" },
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 900, "backgroundColor": "#6c5ce7", "showSpinner": false },
-    "Keyboard": { "resize": "body" }
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "backgroundColor": "#6c5ce7",
+      "showSpinner": false
+    },
+    "Keyboard": {
+      "resize": "body"
+    },
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover"
+    }
   }
 }
