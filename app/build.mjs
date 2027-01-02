@@ -1,14 +1,14 @@
-// Builds app/www from app/src + shared content (docs/data, supabase content.js) + bundled vendor libs/fonts.
+// Builds app/www from app/src + shared content (app/shared/data, supabase content.js) + bundled vendor libs/fonts.
 import fs from 'node:fs'; import path from 'node:path'; import url from 'node:url';
 const here = path.dirname(url.fileURLToPath(import.meta.url)), root = path.join(here, '..'), www = path.join(here, 'www');
 const cp = (a, b) => { fs.mkdirSync(path.dirname(b), { recursive: true }); fs.copyFileSync(a, b); };
 const cpDir = (a, b) => { fs.mkdirSync(b, { recursive: true }); for (const f of fs.readdirSync(a)) { const s = path.join(a, f), d = path.join(b, f); fs.statSync(s).isDirectory() ? cpDir(s, d) : cp(s, d); } };
 fs.rmSync(www, { recursive: true, force: true }); fs.mkdirSync(www, { recursive: true });
 cpDir(path.join(here, 'src'), www);
-cp(path.join(root, 'docs/admin.html'), path.join(www, 'admin.html'));
-cp(path.join(root, 'docs/config.js'), path.join(www, 'config.js'));
-cpDir(path.join(root, 'docs/data'), path.join(www, 'data'));
-cpDir(path.join(root, 'docs/icons'), path.join(www, 'icons'));
+cp(path.join(root, 'app/shared/admin.html'), path.join(www, 'admin.html'));
+cp(path.join(root, 'app/shared/config.js'), path.join(www, 'config.js'));
+cpDir(path.join(root, 'app/shared/data'), path.join(www, 'data'));
+cpDir(path.join(root, 'app/shared/icons'), path.join(www, 'icons'));
 const nm = path.join(here, 'node_modules');
 cp(path.join(nm, '@supabase/supabase-js/dist/umd/supabase.js'), path.join(www, 'vendor/supabase.js'));
 cp(path.join(nm, 'chart.js/dist/chart.umd.js'), path.join(www, 'vendor/chart.umd.js'));

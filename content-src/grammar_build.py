@@ -1,4 +1,4 @@
-# Builds docs/data/grammar.json from content-src/grammar/*.txt
+# Builds app/shared/data/grammar.json from content-src/grammar/*.txt
 # Format:
 #   # id | English title | عنوان | icon | CEFR | category
 #   > one-line Arabic summary
@@ -11,7 +11,7 @@
 #   ?= question with ___ | ans1 / ans2 :: explanation
 import json, os, glob, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(ROOT, '..', 'docs', 'data', 'grammar.json')
+OUT = os.path.join(ROOT, '..', 'app', 'shared', 'data', 'grammar.json')
 CATS = {
  'basics': ['🧱', 'الأساسيات وأجزاء الكلام'], 'tenses': ['⏳', 'الأزمنة'], 'modals': ['🔑', 'الأفعال الناقصة (Modals)'],
  'nouns': ['📦', 'الأسماء والمحددات'], 'adj': ['🎨', 'الصفات والظروف'], 'verbs': ['⚙️', 'أنماط الأفعال'],

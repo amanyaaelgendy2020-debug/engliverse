@@ -8,5 +8,5 @@ for i, line in enumerate(open(os.path.join(R, 'slang.txt'), encoding='utf8'), 1)
     p = [x.strip() for x in line.split('|')]
     assert len(p) == 4 and p[3] in ('i', 's', 'net', 'uk', 'us'), (i, line)
     cur['items'].append(p)
-json.dump({'cats': cats}, open(os.path.join(R, '..', 'docs', 'data', 'slang.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+json.dump({'cats': cats}, open(os.path.join(R, '..', 'app', 'shared', 'data', 'slang.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 print(len(cats), 'cats', sum(len(c['items']) for c in cats), 'items')

@@ -2,7 +2,7 @@ name: Build Android APK
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'docs/data/**', 'docs/admin.html', 'docs/config.js', 'supabase/functions/api/content.js', '.github/workflows/android.yml']
+    paths: ['app/**', 'supabase/functions/api/content.js', '.github/workflows/android.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -43,14 +43,13 @@ jobs:
         working-directory: app/android
         env: { VERSION_CODE: '${{ github.run_number }}' }
         run: chmod +x gradlew && (./gradlew assembleRelease --no-daemon --stacktrace 2>&1 | tee -a /tmp/build.log; exit ${PIPESTATUS[0]})
-      - name: Publish APK
+      - name: Publish APK as a GitHub release
+        env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          cp app/android/app/build/outputs/apk/release/app-release.apk docs/EngliVerse.apk
-          echo "{\"version\":${{ github.run_number }},\"sha\":\"${GITHUB_SHA}\",\"built\":\"$(date -u +%FT%TZ)\"}" > docs/apk.json
-          git config user.name "apk-bot"; git config user.email "apk-bot@users.noreply.github.com"
-          git add docs/EngliVerse.apk docs/apk.json
-          git commit -m "APK build ${{ github.run_number }} [skip ci]" || exit 0
-          git pull --rebase origin main && git push origin HEAD:main
+          V=1.0.${{ github.run_number }}
+          cp app/android/app/build/outputs/apk/release/app-release.apk EngliVerse.apk
+          gh release create "v$V" EngliVerse.apk --title "EngliVerse $V" --notes "Android app build $V" --latest
+          for t in $(gh release list --limit 50 --json tagName -q '.[].tagName' | tail -n +4); do gh release delete "$t" -y --cleanup-tag || true; done
       - name: Save build log on failure
         if: failure()
         run: |

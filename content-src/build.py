@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds docs/data/*.json from the plain-text sources in content-src/."""
+"""Builds app/shared/data/*.json from the plain-text sources in content-src/."""
 import json, os, re, sys, glob
-ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, '..', 'docs', 'data')
+ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, '..', 'app', 'shared', 'data')
 os.makedirs(OUT, exist_ok=True)
 report = []; seen = {}
 
