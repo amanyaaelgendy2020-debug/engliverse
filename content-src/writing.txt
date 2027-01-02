@@ -1,0 +1,875 @@
+# Sentence-writing tasks for every lesson (checked on the device, no AI).
+# "# <lessonId>" starts a lesson; "?" a task; "+ regex | message" a required feature
+# (case-insensitive JavaScript regex); "- regex | message" a forbidden feature; "= model answer".
+# Every model answer must pass its own checks (the builder verifies this).
+
+# L0-1
+? Write your full name and the name of your city. Use capital letters correctly.
++ ^[A-Z] | Start the sentence with a capital letter.
++ \b[A-Z][a-z]+\b.*\b[A-Z][a-z]+ | Names of people and places begin with a capital letter.
+= My name is Omar Hassan and I live in Cairo.
+= My name is Laila and I am from Alexandria.
+? Write a sentence about yourself that uses the pronoun "I" in the middle of the sentence.
++ \s(I)\s | Write "I" as a capital letter.
+- (?-i)\si\s | The pronoun "I" is always a capital letter.
+= My brother and I are students.
+= Every morning I drink coffee.
+
+# L0-2
+? Write two short sentences: one about a man and one about a woman you know, using "He" and "She".
++ \bhe\b | Use "He".
++ \bshe\b | Use "She".
+= He is my father. She is my teacher.
+= She is a doctor. He is an engineer.
+? Write a sentence about you and your friends using "We".
++ \bwe\b | Use "We".
+= We are good friends.
+= We live in the same street.
+
+# L0-3
+? Write three sentences with "am", "is" and "are".
++ \bam\b | Use "am" (with I).
++ \bis\b | Use "is" (with he, she or it).
++ \bare\b | Use "are" (with you, we or they).
+= I am tired. My sister is at home. They are happy.
+= I am a nurse. The hospital is big. The doctors are kind.
+? Write a negative sentence with the verb to be.
++ \b(am not|isn't|is not|aren't|are not|'m not)\b | Make the sentence negative (am not / isn't / aren't).
+= I am not hungry.
+= My car isn't new.
+
+# L0-4
+? Describe two things in your bag, one with "a" and one with "an".
++ \ba\s+[bcdfghjklmnpqrstvwxyz] | Use "a" before a consonant sound.
++ \ban\s+[aeiou] | Use "an" before a vowel sound.
+= I have a phone and an umbrella in my bag.
+= There is a pen and an orange in my bag.
+? Write a sentence with "an hour" or "a university".
++ \b(an hour|a university|an honest|a uniform|a European)\b | Use "an hour", "a university" or a similar example.
+= I study for an hour every evening.
+= My son goes to a university in Cairo.
+
+# L0-5
+? Write a sentence with two plural nouns, one ending in -es and one ending in -ies.
++ \b\w+(sh|ch|x|s|o)es\b | Include a plural ending in -es (boxes, buses, watches…).
++ \b\w+ies\b | Include a plural ending in -ies (cities, babies…).
+= I visited three cities and took two buses.
+= The babies are sleeping near the boxes.
+? Write a sentence using an irregular plural (men, women, children, people, feet, teeth).
++ \b(men|women|children|people|feet|teeth|mice|geese)\b | Use an irregular plural.
+= Many people work in this building.
+= The children brush their teeth every night.
+
+# L0-6
+? Write the date of your birthday in words, with the month and an ordinal number.
++ \b(january|february|march|april|may|june|july|august|september|october|november|december)\b | Include a month.
++ \b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|\w+teenth|twentieth|thirtieth|twenty-\w+|thirty-first|\d+(st|nd|rd|th))\b | Use an ordinal number (first, 2nd, twenty-third…).
+= My birthday is on the fifteenth of March.
+= I was born on 3rd August.
+? Write a sentence about what you do on a day of the week.
++ \bon (monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?\b | Use "on" + a day of the week.
+= I play football on Fridays.
+= On Monday I visit my parents.
+
+# L1-1
+? Write two sentences about the daily routine of someone in your family (he/she).
++ \b(he|she|my \w+)\s+(\w+s)\b | Add -s/-es to the verb after he/she.
+= My father works in a bank. He drives to work every day.
+= She teaches English. She finishes work at four.
+? Write a sentence about your own routine with "I" and a time expression.
++ \bi\s+\w+ | Start with "I" + verb.
++ \b(every|usually|always|often|at \d|in the morning|in the evening|on \w+days?)\b | Add a time expression (every day, in the morning…).
+= I drink tea every morning.
+= I usually read before bed.
+
+# L1-2
+? Write a negative sentence about a friend with "doesn't".
++ \bdoesn'?t\b|\bdoes not\b | Use "doesn't" with he/she/it.
+- \bdoesn'?t\s+\w+s\b(?<!\bdoesn'?t\s+(miss|pass|kiss|discuss|guess|focus))|does not\s+\w+s\b(?<!does not\s+(miss|pass|kiss|discuss|guess|focus)) | After doesn't, use the base verb without -s.
+= My friend doesn't like coffee.
+= Ahmed does not eat meat.
+? Write a question with "Do" or "Does" about someone's habits.
++ ^(do|does)\b | Start the question with Do or Does.
++ \?\s*$ | End with a question mark.
+= Does your brother play football?
+= Do you watch the news every day?
+
+# L1-3
+? Write a sentence with "this" or "these" about something near you.
++ \b(this|these)\b | Use this (singular) or these (plural).
+= This chair is very comfortable.
+= These books are mine.
+? Write a sentence with "that" or "those" about something far from you.
++ \b(that|those)\b | Use that (singular) or those (plural).
+= Those mountains are beautiful.
+= That building is a hospital.
+
+# L1-4
+? Write a sentence using a possessive adjective (my, your, his, her, our, their).
++ \b(my|your|his|her|our|their|its)\b | Use a possessive adjective.
+= Their house is next to our school.
+= My wife loves her job.
+? Write a sentence with the possessive 's.
++ \b\w+'s\s+\w+ | Use a noun + 's (Ali's car).
+= My brother's car is red.
+= Sara's office is on the third floor.
+
+# L1-5
+? Describe your street using "There is" and "There are".
++ \bthere is\b|\bthere's\b | Use "There is" with a singular noun.
++ \bthere are\b | Use "There are" with a plural noun.
+= There is a mosque in my street and there are two shops.
+= There are many trees and there is a small park.
+? Write a negative sentence with "There isn't" or "There aren't".
++ \bthere (isn'?t|is not|aren'?t|are not)\b | Use there isn't / there aren't.
+= There isn't a cinema in my town.
+= There aren't any students in the classroom.
+
+# L1-6
+? Write a sentence about what someone in your family has, using "has".
++ \bhas\b | Use "has" with he/she/it.
+- \b(he|she|it)\s+have\b | Use "has", not "have", with he/she/it.
+= My sister has two children.
+= He has a new laptop.
+? Write a negative sentence with "don't have" or "doesn't have".
++ \b(don'?t|doesn'?t|do not|does not)\s+have\b | Use don't have / doesn't have.
+= I don't have much free time.
+= She doesn't have a car.
+
+# L2-1
+? Write what two people are doing at this moment.
++ \b(am|is|are|'m|'s|'re)\s+\w+ing\b | Use am/is/are + verb-ing.
+= My wife is cooking and my children are watching TV.
+= I am writing a sentence now.
+? Write a question in the present continuous.
++ ^(am|is|are)\b.*\w+ing | Start with Am/Is/Are and use verb-ing.
++ \?\s*$ | End with a question mark.
+= Are you listening to me?
+= Is it raining outside?
+
+# L2-2
+? Write one sentence about a habit (present simple) and one about now (present continuous).
++ \b(usually|always|often|every|normally|sometimes)\b | Include a habit word (usually, every day…).
++ \b(am|is|are|'m|'s|'re)\s+\w+ing\b | Include a present continuous verb.
++ \b(now|today|this week|at the moment|at present|currently)\b | Include a time word for now (now, this week…).
+= I usually drive to work, but this week I am taking the train.
+= She normally works in Cairo, but now she is working in Dubai.
+? Write a sentence with a stative verb (like, know, want, need, believe) in the simple form.
++ \b(like|likes|love|loves|know|knows|want|wants|need|needs|believe|believes|understand|understands)\b | Use a stative verb.
+- \b(am|is|are)\s+(liking|knowing|wanting|needing|believing|understanding)\b | Stative verbs are not normally used in the -ing form.
+= I know the answer.
+= She wants a cup of tea.
+
+# L2-3
+? Write an offer or request with "some" and a question with "any".
++ \bsome\b | Use "some".
++ \bany\b | Use "any".
+= Would you like some water? Do you have any questions?
+= Can I have some bread? Are there any eggs?
+? Write a sentence with an uncountable noun (water, money, information, advice, furniture).
++ \b(water|money|information|advice|furniture|bread|rice|news|luggage|homework|time|milk|sugar)\b | Use an uncountable noun.
+- \b(informations|advices|furnitures|moneys|luggages|homeworks)\b | Uncountable nouns have no plural form.
+= He gave me some useful advice.
+= I need more information about the course.
+
+# L2-4
+? Write a sentence with "at" + a time and "on" + a day.
++ \bat\s+(\d|\w+ o'clock|noon|night|midnight|the weekend)|\bat \d | Use "at" with a clock time.
++ \bon\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday|\d|my birthday|the \d) | Use "on" with a day or date.
+= The meeting starts at 9 o'clock on Monday.
+= On Friday I wake up at 7.
+? Write a sentence with "in" + a month, year or season.
++ \bin\s+(january|february|march|april|may|june|july|august|september|october|november|december|\d{4}|summer|winter|spring|autumn|the morning|the evening|the afternoon)\b | Use "in" with a month, year, season or part of the day.
+= We travel to the coast in summer.
+= I finished university in 2015.
+
+# L2-5
+? Describe where three things are in your room.
++ \b(in|on|under|behind|next to|between|in front of|near|above|opposite)\b.*\b(in|on|under|behind|next to|between|in front of|near|above|opposite)\b | Use at least two prepositions of place.
+= The laptop is on the desk and my shoes are under the bed.
+= The lamp is next to the sofa, in front of the window.
+? Write a sentence with "between".
++ \bbetween\b.*\band\b | Use between … and ….
+= The bank is between the pharmacy and the school.
+= My chair is between the desk and the window.
+
+# L2-6
+? Write about one thing you can do and one thing you can't do.
++ \bcan\s+\w+ | Use can + base verb.
++ \b(can'?t|cannot)\b | Use can't / cannot.
+- \bcan\s+to\b | Don't use "to" after can.
+= I can swim, but I can't ski.
+= She can speak French, but she cannot drive.
+? Write two instructions (imperatives), one positive and one negative.
++ ^[A-Z]?[a-z]+\s | Start with the base verb.
++ \bdon'?t\s+\w+ | Include a negative imperative with "Don't".
+= Close the door. Don't forget your keys.
+= Turn left at the bank. Don't park here.
+
+# L3-1
+? Write where you were yesterday at 8 p.m. and where your parents were.
++ \bwas\b | Use "was".
++ \bwere\b | Use "were".
++ \b(yesterday|last|ago|at \d)\b | Add a past time expression.
+= Yesterday at 8 p.m. I was at home and my parents were at a wedding.
+= I was at work yesterday, but my children were at school.
+? Write a question with "Was" or "Were".
++ ^(was|were)\b | Start with Was or Were.
++ \?\s*$ | End with a question mark.
+= Were you tired last night?
+= Was the exam difficult?
+
+# L3-2
+? Write two sentences about last weekend using regular past verbs (-ed).
++ \b\w+ed\b.*\b\w+ed\b | Use at least two regular past verbs.
++ \b(last|yesterday|ago)\b | Add a past time expression.
+= Last weekend I cleaned the house and visited my uncle.
+= Yesterday we watched a film and played cards.
+? Write a sentence with "studied" or another verb ending in consonant + y → -ied.
++ \b\w+ied\b | Use a past verb ending in -ied.
+= I studied engineering at university.
+= He carried the bags upstairs.
+
+# L3-3
+? Write three sentences about a trip, using irregular past verbs.
++ \b(went|saw|ate|bought|took|made|had|met|drove|flew|came|left|got|found|gave|slept|spent|swam|wrote|told|felt|brought|thought|ran|sat)\b.*\b(went|saw|ate|bought|took|made|had|met|drove|flew|came|left|got|found|gave|slept|spent|swam|wrote|told|felt|brought|thought|ran|sat)\b | Use at least two irregular past verbs.
+- \b(goed|buyed|eated|taked|maked|thinked|bringed|seed)\b | Check the irregular past form.
+= We went to Luxor last year. We saw the temples and ate delicious food.
+= I flew to Rome and took many photos. I bought a small painting.
+? Write a sentence with "ago".
++ \bago\b | Use "ago".
++ \b(went|saw|bought|took|made|had|met|moved|started|finished|left|got|\w+ed)\b | Use a past simple verb.
+= I moved to this city ten years ago.
+= She started her new job two months ago.
+
+# L3-4
+? Write a negative sentence about yesterday with "didn't".
++ \bdidn'?t\s+\w+|\bdid not\s+\w+ | Use didn't + base verb.
+- \bdid(n'?t| not)\s+(went|saw|ate|bought|took|made|had|\w+ed)\b | After didn't, use the base verb (go, not went).
+= I didn't go to work yesterday.
+= We did not watch the match.
+? Write a WH-question in the past simple (Where/What/When… did…?).
++ ^(where|what|when|why|how|who|which)\b.*\bdid\b | Use a question word + did.
++ \?\s*$ | End with a question mark.
+= Where did you spend your holiday?
+= What did she buy at the market?
+
+# L3-5
+? Write a sentence with two object pronouns (me, him, her, us, them).
++ \b(me|him|her|us|them)\b.*\b(me|him|her|us|them|it|you)\b | Use object pronouns after the verb or preposition.
+= I called him and told her the news.
+= She helped us and we thanked her.
+? Write a sentence where a pronoun comes after a preposition (with me, for them…).
++ \b(with|for|to|about|from|near|behind)\s+(me|him|her|us|them)\b | Use a preposition + object pronoun.
+= This present is for them.
+= Please come with me.
+
+# L3-6
+? Write three sentences about your habits with different adverbs of frequency.
++ \b(always|usually|often|sometimes|rarely|seldom|never|hardly ever)\b.*\b(always|usually|often|sometimes|rarely|seldom|never|hardly ever)\b | Use at least two adverbs of frequency.
+= I always drink coffee in the morning. I sometimes walk to work. I never smoke.
+= I usually sleep early, but I often wake up at night.
+? Write a sentence with an adverb of frequency after the verb "to be".
++ \b(am|is|are|was|were)\s+(always|usually|often|sometimes|rarely|never|seldom)\b | Put the adverb after am/is/are.
+= My boss is always on time.
+= The trains are often late.
+
+# L4-1
+? Write two predictions about the future using "will".
++ \bwill\s+\w+|'ll\s+\w+ | Use will + base verb.
+- \bwill\s+to\b | Don't use "to" after will.
+= I think it will rain tomorrow. Prices will rise next year.
+= Technology will change our lives. People will live longer.
+? Write a promise or an instant decision with "I'll".
++ \bi'?ll\b|\bi will\b | Use I'll / I will.
+= Don't worry, I'll help you.
+= The phone is ringing. I'll answer it.
+
+# L4-2
+? Write about a plan you have for next year with "going to".
++ \b(am|is|are|'m|'s|'re)\s+going to\s+\w+ | Use am/is/are + going to + base verb.
+= I am going to learn Spanish next year.
+= We're going to move to a bigger flat.
+? Write a prediction based on evidence you can see, with "going to".
++ \bgoing to\b | Use going to.
++ \b(look|careful|clouds|fast|tired|late|already)\b|! | Mention the evidence.
+= Look at those clouds! It's going to rain.
+= Be careful! You're going to fall.
+
+# L4-3
+? Write about an arrangement you have this week using the present continuous.
++ \b(am|is|are|'m|'s|'re)\s+\w+ing\b | Use am/is/are + verb-ing.
++ \b(tomorrow|tonight|this|next|on \w+day|at \d)\b | Add a future time.
+= I'm meeting my manager tomorrow at ten.
+= We are flying to Jeddah on Thursday.
+? Write a sentence about a timetable with the present simple.
++ \b(leaves|starts|departs|arrives|opens|closes|begins|finishes|ends)\b | Use a present simple verb for a timetable.
++ \bat\s+\d|\bat\s+\w+ | Add a time.
+= The train leaves at 8:30.
+= The museum opens at nine on Saturdays.
+
+# L4-4
+? Compare two cities using a short and a long adjective.
++ \b\w+er than\b | Use adjective + -er than.
++ \bmore\s+\w+\s+than\b | Use more + long adjective + than.
+= Cairo is bigger than Alexandria, but Alexandria is more relaxing than Cairo.
+= London is more expensive than Madrid, and it is colder than Madrid.
+? Write a comparison with "better" or "worse".
++ \b(better|worse)\s+than\b | Use better than / worse than.
+- \bmore (good|bad|better|worse)\b | Good → better, bad → worse.
+= My new phone is better than my old one.
+= The traffic today is worse than yesterday.
+
+# L4-5
+? Write about the best or worst thing in your city.
++ \bthe (best|worst|most|least|\w+est)\b | Use the + superlative.
+= The best restaurant in my city is near the river.
+= The most beautiful place in Egypt is Siwa.
+? Write a sentence with "one of the" + superlative + plural noun.
++ \bone of the (most \w+|\w+est|best|worst)\s+\w+s\b | Use one of the + superlative + plural noun.
+= It was one of the best days of my life.
+= He is one of the most famous writers in the country.
+
+# L4-6
+? Write about your free time using "much" or "many" and "a lot of".
++ \b(much|many)\b | Use much (uncountable) or many (countable).
++ \ba lot of|lots of\b | Use a lot of / lots of.
+= I don't have much free time, but I read a lot of books.
+= There aren't many parks here, but there are lots of cafés.
+? Write a sentence with "a few" or "a little".
++ \ba (few|little)\b | Use a few (countable) or a little (uncountable).
+= I have a few friends in Canada.
+= Could I have a little sugar, please?
+
+# L5-1
+? Write about an experience you have had, with "have/has + past participle".
++ \b(have|has|'ve|'s)\s+(never\s+|already\s+|ever\s+)?(been|seen|visited|eaten|tried|met|done|travelled|traveled|read|written|lived|worked|flown|climbed|won)\b | Use have/has + past participle.
+= I have visited Turkey twice.
+= She has never eaten sushi.
+? Write a question with "ever".
++ ^(have|has)\b.*\bever\b | Start with Have/Has and include "ever".
++ \?\s*$ | End with a question mark.
+= Have you ever been to Japan?
+= Has your father ever flown in a helicopter?
+
+# L5-2
+? Write one sentence in the past simple with a finished time and one in the present perfect without a time.
++ \b(yesterday|last|ago|in \d{4}|when i was)\b | Use a finished time with the past simple.
++ \b(have|has|'ve)\s+\w+ | Use the present perfect.
+= I lost my keys yesterday, but I have found them now.
+= We moved here in 2019. I have made many friends.
+? Write a sentence that shows a present result of a past action (present perfect).
++ \b(have|has|'ve|'s)\s+(just\s+|already\s+)?\w+(ed|en|t)\b | Use have/has + past participle.
+= I have broken my glasses, so I can't read.
+= She has lost her phone, so she can't call you.
+
+# L5-3
+? Write how long you have lived in your home, with "for".
++ \b(have|has|'ve)\s+(lived|been|worked|known|had|studied)\b | Use the present perfect.
++ \bfor\s+\w+ | Use "for" + a period of time.
+= I have lived in this flat for six years.
+= We have known each other for a long time.
+? Write a sentence with "since".
++ \b(have|has|'ve|haven'?t|hasn'?t)\s+\w+ | Use the present perfect.
++ \bsince\b | Use "since" + a starting point.
+= She has worked here since 2018.
+= I haven't seen him since Monday.
+
+# L5-4
+? Write a sentence with "just" and one with "already".
++ \b(have|has|'ve|'s)\s+just\s+\w+ | Use have/has + just + past participle.
++ \balready\b | Use already.
+= I have just finished my report. My manager has already read it.
+= He's just arrived. We have already eaten.
+? Write a negative sentence or a question with "yet".
++ \byet\b | Use "yet".
++ \b(haven'?t|hasn'?t|have not|has not|have|has)\b | Use the present perfect.
+= I haven't received the results yet.
+= Have you booked the tickets yet?
+
+# L5-5
+? Write what you were doing at a specific time yesterday.
++ \b(was|were)\s+\w+ing\b | Use was/were + verb-ing.
++ \bat\s+\d|\bat this time\b|\bat (noon|midnight|night)\b | Mention a specific time.
+= At 9 p.m. yesterday I was watching a documentary.
+= At midnight we were driving home.
+? Write a sentence with "when" that combines the past continuous and the past simple.
++ \b(was|were)\s+\w+ing\b | Use the past continuous for the longer action.
++ \bwhen\b | Use "when".
+= I was cooking when the phone rang.
+= When I arrived, they were having dinner.
+
+# L5-6
+? Write a sentence with a possessive pronoun (mine, yours, his, hers, ours, theirs).
++ \b(mine|yours|his|hers|ours|theirs)\b | Use a possessive pronoun.
+= This pen isn't mine; it's yours.
+= Their garden is bigger than ours.
+? Write a question with "Whose".
++ ^whose\b | Start with Whose.
++ \?\s*$ | End with a question mark.
+= Whose car is parked outside?
+= Whose idea was this?
+
+# L6-1
+? Write two rules at your workplace with "have to" and "mustn't".
++ \b(have to|has to|must)\b | Use have to / must for obligation.
++ \b(mustn'?t|must not)\b | Use mustn't for something forbidden.
+= We have to wear a badge, and we mustn't use our phones in meetings.
+= Employees must arrive by nine. You mustn't smoke inside.
+? Write something you don't have to do at the weekend.
++ \b(don'?t|doesn'?t|do not|does not) have to\b | Use don't have to (not necessary).
+= I don't have to get up early on Fridays.
+= She doesn't have to work on Saturdays.
+
+# L6-2
+? Give advice to a friend who is always tired, with "should".
++ \bshould\s+\w+|\bought to\s+\w+ | Use should / ought to + base verb.
+- \bshould\s+to\b | Don't use "to" after should.
+= You should go to bed earlier.
+= You ought to drink more water and exercise.
+? Write about a possibility with "might" or "may".
++ \b(might|may|could)\s+\w+ | Use might / may / could + base verb.
+= It might rain later, so take an umbrella.
+= I may change my job next year.
+
+# L6-3
+? Write a general truth with the zero conditional.
++ \bif\b | Use "if".
++ \bif\s+\w+\s+\w+s?\b[^,]*,\s*\w+\s+\w+ | Use the present simple in both parts.
+- \bwill\b | The zero conditional does not use "will".
+= If you heat water to 100 degrees, it boils.
+= If you don't water plants, they die.
+? Write a first-conditional sentence about a real future possibility.
++ \bif\b | Use "if".
++ \bwill\b|'ll\b|\bwon'?t\b | Use will in the result.
+- \bif\s+[^,]*\bwill\b | Don't use "will" in the if-clause.
+= If it rains tomorrow, we will stay at home.
+= If I finish early, I'll call you.
+
+# L6-4
+? Write a sentence with "enjoy" or "avoid" followed by the correct verb form.
++ \b(enjoy|enjoys|enjoyed|avoid|avoids|avoided|finish|finished|mind|suggest|suggested|consider|keep)\s+\w+ing\b | Use these verbs + verb-ing.
+= I enjoy reading history books.
+= She avoids driving at night.
+? Write a sentence with "decide", "hope" or "plan" followed by the correct verb form.
++ \b(decide|decided|decides|hope|hopes|hoped|plan|plans|planned|want|wants|wanted|agree|agreed|refuse|refused|promise|promised)\s+(not\s+)?to\s+\w+ | Use these verbs + to + base verb.
+= We decided to sell the old car.
+= I hope to pass the IELTS exam.
+
+# L6-5
+? Write a definition of a job using "who".
++ \b(a|an)\s+\w+\s+is\s+(a|an)?\s*\w*\s*(person|someone|somebody|\w+)\s+who\b|\bwho\b | Use "who" for people.
+= A pilot is a person who flies planes.
+= A surgeon is a doctor who performs operations.
+? Write a sentence with "which" or "where".
++ \b(which|where|that)\b | Use which (things) or where (places).
+= This is the restaurant where we met.
+= I bought a phone which has a great camera.
+
+# L6-6
+? Write a sentence with "too" + adjective.
++ \btoo\s+\w+ | Use too + adjective.
+= The coffee is too hot to drink.
+= This bag is too heavy for me.
+? Write a sentence with "enough".
++ \b\w+\s+enough\b|\benough\s+\w+ | Use adjective + enough or enough + noun.
+- \benough\s+(old|big|tall|good|fast|strong|rich)\b | Put enough after the adjective (old enough).
+= He isn't old enough to drive.
+= We don't have enough money for a new car.
+
+# L7-1
+? Write what you would do if you won a large amount of money.
++ \bif\b | Use "if".
++ \bif\s+\w+\s+(won|had|were|got|found|\w+ed)\b | Use the past simple in the if-clause.
++ \bwould\b|'d\s+\w+ | Use would + base verb in the result.
+= If I won a million pounds, I would buy a house by the sea.
+= I would travel around the world if I had enough money.
+? Give advice using "If I were you".
++ \bif i were you\b | Use "If I were you".
++ \bwould\b|'d\s+\w+ | Use would + base verb.
+= If I were you, I would apply for that job.
+= I'd talk to the manager if I were you.
+
+# L7-2
+? Describe how something is made or done in your country, using the present passive.
++ \b(is|are)\s+(\w+ed|made|grown|built|eaten|spoken|sold|done|written|taken|given|known|found|held)\b | Use is/are + past participle.
+= Cotton is grown in the Nile Delta.
+= Arabic and English are spoken in many hotels.
+? Write a sentence in the past passive, with "by" if needed.
++ \b(was|were)\s+(\w+ed|made|built|written|taken|given|found|held|stolen|painted|designed|invented|discovered)\b | Use was/were + past participle.
+= The pyramids were built about 4,500 years ago.
+= This novel was written by Naguib Mahfouz.
+
+# L7-3
+? Write about something you used to do as a child but don't do now.
++ \bused to\s+\w+ | Use used to + base verb.
+- \bused to\s+\w+ing\b | After "used to" (past habit), use the base verb.
+= I used to play football in the street every evening.
+= We used to visit my grandparents every Friday.
+? Write a sentence with "be used to" or "get used to".
++ \b(am|is|are|was|were|get|got|getting|'m|'s|'re|be)\s+used to\s+(\w+ing|the|my|it|this|a|an|\w+)\b | Use be/get used to + noun or verb-ing.
+= I am used to working long hours.
+= It took me a month to get used to the cold weather.
+
+# L7-4
+? Write how long you have been doing an activity, with the present perfect continuous.
++ \b(have|has|'ve|'s)\s+been\s+\w+ing\b | Use have/has been + verb-ing.
++ \b(for|since)\b | Add for or since.
+= I have been studying English for three years.
+= She has been working here since January.
+? Write a sentence explaining a present result with the present perfect continuous.
++ \b(have|has|'ve|'s)(\s+\w+)?\s+been\s+\w+ing\b | Use have/has been + verb-ing.
+= My eyes are tired because I have been reading all day.
+= You look hot. Have you been running?
+
+# L7-5
+? Report something a colleague said to you yesterday.
++ \b(said|told)\b | Use said or told.
++ \b(was|were|had|would|could|\w+ed)\b | Move the tense back (is → was, will → would).
+= My colleague said that he was very busy.
+= She told me that she would send the report the next day.
+? Report a sentence that originally used "will" or "can".
++ \b(said|told)\b | Use said or told.
++ \b(would|could)\b | Change will → would and can → could.
+= He said he could help us with the project.
+= They told me they would arrive late.
+
+# L7-6
+? Write a statement with a question tag to check information.
++ ,\s*(isn'?t|aren'?t|wasn'?t|weren'?t|don'?t|doesn'?t|didn'?t|haven'?t|hasn'?t|won'?t|can'?t|shouldn'?t|wouldn'?t|is|are|was|were|do|does|did|have|has|will|can|should|would)\s+(i|you|he|she|it|we|they|there)\s*\?\s*$ | End with a question tag (…, aren't you?).
+= You're from Alexandria, aren't you?
+= She doesn't eat meat, does she?
+? Write a negative statement with a positive question tag.
++ \b(isn'?t|aren'?t|wasn'?t|don'?t|doesn'?t|didn'?t|haven'?t|hasn'?t|won'?t|can'?t|never)\b.*,\s*(is|are|was|were|do|does|did|have|has|will|can)\s+\w+\s*\?\s*$ | A negative sentence takes a positive tag.
+= They haven't arrived yet, have they?
+= You can't swim, can you?
+
+# L8-1
+? Write about a past situation that could have been different (third conditional).
++ \bif\b.*\bhad\s+\w+ | Use if + had + past participle.
++ \b(would|could|might)(n'?t)?\s+have\s+\w+ | Use would/could/might have + past participle.
+= If I had studied harder, I would have passed the exam.
+= If we had left earlier, we wouldn't have missed the flight.
+? Write a regret about the past using "could have" or "should have".
++ \b(could|should|might)(n'?t)?\s+have\s+\w+ | Use could/should have + past participle.
+= I should have saved more money when I was younger.
+= We could have taken a taxi.
+
+# L8-2
+? Write a sentence with two past actions, where one happened earlier (past perfect).
++ \bhad\s+(already\s+|just\s+)?\w+(ed|en|t|ne|wn|ld|ft|ght)\b | Use had + past participle for the earlier action.
++ \b(when|before|after|by the time|because)\b | Connect the actions (when, before, by the time…).
+= When I arrived at the cinema, the film had already started.
+= By the time we got to the station, the train had left.
+? Write a sentence with the past perfect continuous.
++ \bhad been\s+\w+ing\b | Use had been + verb-ing.
+= She was tired because she had been working all night.
+= They had been waiting for two hours when the bus came.
+
+# L8-3
+? Write about a building or road that is being built or has been built in your city.
++ \b(is|are)\s+being\s+\w+|\b(has|have)\s+been\s+(\w+ed|built|made|done|opened|closed|finished|completed|repaired|painted)\b | Use is being + V3 or has been + V3.
+= A new bridge is being built over the river.
+= The old hospital has been renovated.
+? Write a sentence in the future passive.
++ \bwill be\s+(\w+ed|built|made|done|sent|held|given|taken|opened|announced|published)\b | Use will be + past participle.
+= The results will be announced next week.
+= The new metro line will be opened in 2027.
+
+# L8-4
+? Report a question someone asked you.
++ \basked\b | Use "asked".
++ \b(if|whether|where|what|when|why|how|who)\b | Use if/whether or a question word.
+- \basked (me )?(where|what|when|why|how)\s+(do|does|did|is|are|was|were|can|will)\s+\w+ | In reported questions, don't invert the verb.
+= The manager asked me whether I could work on Saturday.
+= She asked me where I lived.
+? Report a command or request with "told" or "asked" + object + to.
++ \b(told|asked|ordered|advised|reminded|warned)\s+\w+\s+(not\s+)?to\s+\w+ | Use told/asked + person + (not) to + base verb.
+= The doctor told me to rest for a week.
+= My boss asked us not to be late.
+
+# L8-5
+? Add extra information about a person with a non-defining relative clause (commas + who).
++ ,\s*who\b[^,]*, | Put ", who … ," around the extra information.
+- ,\s*that\b | Don't use "that" in a non-defining clause.
+= My brother, who lives in Dubai, is an architect.
+= Dr Samir, who taught me chemistry, has retired.
+? Write a sentence with ", which" referring to a thing or to a whole idea.
++ ,\s*which\b | Use ", which".
+= We visited the Citadel, which was built in the twelfth century.
+= He passed the exam, which surprised everyone.
+
+# L8-6
+? Write a wish about your present situation.
++ \bi wish\b|\bif only\b | Use I wish / If only.
++ \b(wish|only)\s+\w+\s+(had|were|was|could|knew|lived|\w+ed)\b | Use the past simple after wish for the present.
+= I wish I had more free time.
+= I wish I could speak German.
+? Write a regret about the past with "wish" + past perfect.
++ \b(wish|if only)\s+\w+\s+had(n'?t)?\s+\w+ | Use wish + had + past participle.
+= I wish I had studied medicine.
+= If only we hadn't sold the house.
+
+# L9-1
+? Write a mixed conditional: a past condition with a present result.
++ \bif\b.*\bhad(n'?t)?\s+\w+ | Use if + had + past participle (past condition).
++ \bwould\s+(be|have|live|work|know|\w+)\b(?!\s+been)\s+(now|today|\w+) | Use would + base verb for the present result.
+- \bwould have\b | For a present result, use would + base verb, not would have.
+= If I had accepted that job, I would be living in London now.
+= If she hadn't missed the flight, she would be here today.
+? Write a mixed conditional: a present fact with a past result.
++ \bif\b\s+\w+\s+(were|was|weren'?t|wasn'?t|didn'?t|knew|spoke|had|\w+ed)\b | Use if + past simple (present fact).
++ \bwould(n'?t)?\s+have\s+\w+ | Use would have + past participle (past result).
+= If I were more organised, I would have finished the project on time.
+= If he spoke English, he would have got the job.
+
+# L9-2
+? Make a logical deduction about the present with "must" or "can't".
++ \b(must|can'?t|cannot)\s+(be|have|know|live|work|\w+)\b | Use must / can't + base verb for deduction.
+= The lights are off. They must be asleep.
+= He can't be at home; his car isn't there.
+? Make a deduction about the past with "must have" or "might have".
++ \b(must|might|may|could|can'?t|couldn'?t)\s+have\s+\w+ | Use modal + have + past participle.
+= She must have forgotten our meeting.
+= They might have taken the wrong road.
+
+# L9-3
+? Write what you will be doing at this time next week.
++ \bwill be\s+\w+ing\b|'ll be\s+\w+ing\b | Use will be + verb-ing.
+= This time next week I will be lying on a beach.
+= At ten tomorrow I'll be giving a presentation.
+? Write what you will have achieved by a future date.
++ \bwill have\s+\w+|'ll have\s+\w+ | Use will have + past participle.
++ \bby\b | Use "by" + a time.
+= By 2030 I will have paid off my loan.
+= By the end of the year, we will have finished the building.
+
+# L9-4
+? Write about a service you had done for you recently.
++ \b(had|have|has|get|got|getting|having)\s+(my|the|our|his|her|their|a)\s+\w+\s+(\w+ed|cut|done|made|fixed|repaired|serviced|painted|cleaned|checked|delivered|built|taken)\b | Use have/get + object + past participle.
+= I had my car serviced last week.
+= We are getting our kitchen painted.
+? Write a sentence with "have someone do something".
++ \b(had|have|has)\s+(the|a|my|our|his|her|an)?\s*\w+\s+(check|repair|fix|clean|look|call|send|bring|install|paint|deliver|prepare|write|review|change)\b | Use have + person + base verb.
+= I had the mechanic check the brakes.
+= She had her assistant send the documents.
+
+# L9-5
+? Write a general statement with a plural or uncountable noun and no article.
++ ^(?!the\b)\w+ | Start with a noun used in a general sense (no "the").
++ \b(are|is)\b | Make a general statement.
+= Dogs are loyal animals.
+= Education is the key to development.
+? Write a sentence with "the" before a river, sea, or mountain range.
++ \bthe (nile|red sea|mediterranean|alps|atlantic|pacific|himalayas|thames|amazon|dead sea|\w+ (river|sea|ocean|mountains))\b | Use "the" with rivers, seas and mountain ranges.
+= The Nile flows into the Mediterranean.
+= We went skiing in the Alps.
+
+# L9-6
+? Write a sentence with "each" or "every" + a singular noun.
++ \b(each|every)\s+\w+\s+(is|has|was|needs|gets|receives|must|should|\w+s)\b | Use each/every + singular noun + singular verb.
+= Every student has a locker.
+= Each employee receives a bonus at the end of the year.
+? Write a sentence with "neither … nor" or "either … or".
++ \b(neither\b.*\bnor|either\b.*\bor)\b | Use neither … nor / either … or.
+= Neither my brother nor my sister can drive.
+= You can pay either by card or in cash.
+
+# L10-1
+? Write a sentence that begins with a negative adverbial and uses inversion.
++ ^(never|rarely|seldom|hardly|scarcely|not only|no sooner|under no circumstances|at no time|little|only then|not until)\b | Begin with a negative or limiting adverbial.
++ ^\w+(\s+\w+){0,3}\s+(have|has|had|did|do|does|was|were|is|are|will|can|could|should|would)\s+(i|you|he|she|it|we|they|the|my|our)\b | Invert the auxiliary and the subject.
+= Never have I seen such a beautiful sunset.
+= Not only did he arrive late, but he also forgot the documents.
+? Write a sentence with "No sooner … than" or "Hardly … when".
++ \b(no sooner\b.*\bthan|hardly\b.*\bwhen|scarcely\b.*\bwhen)\b | Use No sooner … than / Hardly … when.
++ \b(had|did)\s+(i|you|he|she|we|they|the)\b | Invert had + subject.
+= No sooner had I arrived than it started to rain.
+= Hardly had we sat down when the phone rang.
+
+# L10-2
+? Emphasise a person using an "It was … who/that" cleft sentence.
++ ^it (is|was)\b.*\b(who|that)\b | Use It is/was … who/that ….
+= It was my father who taught me to swim.
+= It is the price that worries me, not the quality.
+? Write a "What … is/was …" cleft sentence.
++ ^(what|all)\b.*\b(is|was)\b | Start with What/All … and use is/was.
+= What I need is a long holiday.
+= What surprised me was his honesty.
+
+# L10-3
+? Combine two actions in one sentence with a present participle clause (-ing).
++ ^\w+ing\b.*,|,\s*\w+ing\b | Use an -ing participle clause.
+= Walking along the Corniche, I met an old friend.
+= She left the room, closing the door quietly.
+? Write a sentence that begins with "Having + past participle".
++ ^having\s+(\w+ed|\w+en|done|made|read|taken|finished|seen|left|written|eaten|been)\b | Begin with Having + past participle.
++ , | Follow the clause with a comma.
+= Having finished the report, she went home.
+= Having lived abroad for years, he speaks three languages.
+
+# L10-4
+? Write a formal recommendation with "suggest / recommend / insist that" + subjunctive.
++ \b(suggest|suggested|recommend|recommended|insist|insisted|demand|demanded|propose|proposed|request|requested)\s+that\s+\w+\s+(be|\w+)\b | Use suggest/recommend that + subject + base verb.
+- \b(suggest|suggested|recommend|recommended|insist|insisted|demand|demanded)\s+that\s+(he|she|it|the \w+)\s+\w+s\b | Use the base verb (he see, not he sees).
+= The doctor recommended that he take a week off.
+= I suggest that she apply for the scholarship.
+? Write a sentence with "It is essential/vital/important that" + subjunctive.
++ \bit is (essential|vital|important|crucial|necessary|imperative)\s+that\s+\w+ | Use It is essential/vital that + subject + base verb.
+= It is essential that every employee attend the training.
+= It is vital that the report be submitted on time.
+
+# L10-5
+? Write a sentence with a separable phrasal verb and a pronoun object.
++ \b\w+\s+(it|them|him|her|me|us)\s+(on|off|up|down|out|back|in|away|over)\b | Put the pronoun between the verb and the particle (turn it off).
+= The music was too loud, so I turned it down.
+= I found some old letters and threw them away.
+? Write a sentence with an inseparable phrasal verb (look after, get over, come across, run into).
++ \b(look(s|ed|ing)? after|get(s|ting)? over|got over|come across|came across|run(s)? into|ran into|look(s|ed|ing)? into|deal(s|t)? with|put up with|look(ed)? forward to|get(s|ting)? on with)\b | Use an inseparable phrasal verb.
+= My mother looks after my children on Tuesdays.
+= It took him months to get over the illness.
+
+# L10-6
+? Write a sentence with "although" or "even though" + a full clause.
++ \b(although|even though|though)\s+\w+\s+\w+ | Use although / even though + subject + verb.
+= Although it was raining, we went for a walk.
+= Even though he was tired, he finished the report.
+? Write a sentence with "despite" or "in spite of" + a noun or -ing.
++ \b(despite|in spite of)\s+(the|his|her|my|our|their|a|an|\w+ing)\b | Use despite / in spite of + noun or verb-ing.
+- \bdespite of\b | Say "despite" or "in spite of", not "despite of".
+= Despite the heavy traffic, we arrived on time.
+= In spite of having little experience, she got the job.
+
+# L11-1
+? Write an impersonal passive sentence with "It is said/believed/thought that".
++ \bit is (said|believed|thought|reported|known|expected|claimed|estimated|understood)\s+that\b | Use It is said/believed … that.
+= It is believed that the pyramids were built by skilled workers.
+= It is said that the old palace is haunted.
+? Rewrite the idea with a personal passive + to-infinitive.
++ \b(is|are|was|were)\s+(said|believed|thought|reported|known|expected|claimed|considered)\s+to\s+(have\s+)?\w+ | Use subject + is said/believed + to (have) + verb.
+= The company is expected to announce record profits.
+= He is believed to have left the country.
+
+# L11-2
+? Add emphasis with "do/does/did" + base verb.
++ \b(do|does|did)\s+(like|love|want|need|hope|think|know|try|work|understand|believe|enjoy|appreciate|agree|remember|apologise|apologize|care|\w+)\b | Use do/does/did + base verb for emphasis.
++ ^(?!(do|does|did)\b) | This is a statement, not a question.
+= I do appreciate your help.
+= She did try to call you, but the line was busy.
+? Write a sentence with "Such … that" or "So … that" fronted for emphasis.
++ ^(such|so)\b.*\bthat\b | Begin with Such or So and use that.
+= Such was the noise that we could not sleep.
+= So difficult was the exam that many students failed.
+
+# L11-3
+? Reply to "Will it rain tomorrow?" without repeating the verb (use "so" or "not").
++ \b(i|we)\s+(think|hope|expect|suppose|believe|guess|'m afraid|am afraid)\s+(so|not)\b | Use think/hope + so / not.
+= I hope not, because we're having a picnic.
+= I expect so; the sky is very grey.
+? Use "one" or "ones" to avoid repeating a noun.
++ \b(one|ones)\b | Use one / ones as a substitute.
+= I don't like the blue shirt; I prefer the white one.
+= These shoes are nicer than the old ones.
+
+# L11-4
+? Write a cautious academic claim using a hedging verb or modal.
++ \b(may|might|could|seem(s)?|appear(s)?|tend(s)? to|suggest(s)?|indicate(s)?)\b | Use a hedging verb or modal.
+- \b(definitely|certainly|always|proves|prove)\b | Avoid over-certain language in academic claims.
+= The results suggest that regular exercise may improve memory.
+= Online learning appears to benefit adult students.
+? Write a sentence with a hedging adverb (arguably, possibly, generally, relatively).
++ \b(arguably|possibly|generally|relatively|largely|probably|apparently|presumably|to some extent)\b | Use a hedging adverb.
+= This is arguably the most important factor.
+= Public transport is relatively cheap in Egypt.
+
+# L11-5
+? Write about something you did that was unnecessary, with "needn't have".
++ \bneedn'?t have\s+\w+|\bneed not have\s+\w+ | Use needn't have + past participle.
+= I needn't have cooked so much food; only three guests came.
+= We needn't have hurried; the meeting was postponed.
+? Write a preference with "would rather".
++ \bwould rather\b|'d rather\b | Use would rather.
++ \b(rather)\s+(\w+|\w+\s+\w+)\b | Follow it with a base verb or subject + past.
+= I would rather stay at home tonight.
+= I'd rather you didn't smoke in the car.
+
+# L11-6
+? Write a sentence with a "make" collocation and a "do" collocation.
++ \b(make|makes|made|making)\s+(a |an |the |some |good |real |)(decision|mistake|progress|effort|money|difference|choice|plan|suggestion|complaint|phone call|noise|friends)\b | Use a correct make collocation.
++ \b(do|does|did|doing|done)\s+(my |your |his |her |our |their |some |the |a )?(homework|research|business|best|damage|job|work|exercise|shopping|favour|favor|harm|good)\b | Use a correct do collocation.
+= I made a mistake in the report, but I did my best to fix it.
+= She is making good progress and doing research on climate change.
+? Write a sentence with an adjective–noun collocation (heavy rain, strong coffee, high price…).
++ \b(heavy (rain|traffic|smoker)|strong (coffee|wind|tea|accent)|high (price|prices|temperature|standard)|deep (sleep|concern)|fast food|bitter (cold|disappointment)|severe (weather|damage|pain))\b | Use a natural collocation.
+= We were stuck in heavy traffic for an hour.
+= I need a strong coffee before the meeting.
+
+# L12-1
+? Write a conditional sentence starting with "Should" instead of "If".
++ ^should\s+(you|we|they|he|she|i|anyone|the)\b | Begin with Should + subject.
++ , | Separate the clauses with a comma.
+= Should you need any help, please contact me.
+= Should the flight be delayed, we will inform you.
+? Write a conditional starting with "Had" instead of "If".
++ ^had\s+(i|you|we|they|he|she|the)\s+\w+ | Begin with Had + subject + past participle.
++ \bwould(n'?t)?\s+have\s+\w+ | Use would have + past participle.
+= Had I known about the problem, I would have helped.
+= Had we left earlier, we would have caught the train.
+
+# L12-2
+? Rewrite "Prices rose sharply" using a noun phrase (nominalisation).
++ \b(rise|increase|growth|decline|fall|drop)\b | Use a noun (rise, increase, decline…).
++ \b(sharp|significant|steady|dramatic|slight|gradual|considerable)\b | Use an adjective before the noun.
+- \brose sharply\b | Change the verb phrase into a noun phrase.
+= There was a sharp rise in prices.
+= The year saw a significant increase in prices.
+? Write an academic sentence that contains at least two nominalisations.
++ \b\w+(tion|ment|ance|ence|ity|ure|sis)\b.*\b\w+(tion|ment|ance|ence|ity|ure|sis)\b | Use at least two nouns formed from verbs or adjectives.
+= The development of public transport led to a reduction in pollution.
+= The implementation of the policy caused a failure in communication.
+
+# L12-3
+? Write two sentences linked by a formal discourse marker of contrast.
++ \b(however|nevertheless|nonetheless|conversely|on the other hand|in contrast|whereas)\b | Use a formal contrast marker.
++ \.\s+[A-Z]|;\s*\w+|,\s*whereas\b | Use it between two clauses or sentences.
+= Many people prefer cities. However, rural areas offer a better quality of life.
+= Some argue that technology isolates us; nevertheless, it connects millions.
+? Write two sentences linked by a marker of result or addition.
++ \b(consequently|as a result|therefore|thus|hence|furthermore|moreover|in addition)\b | Use a formal result or addition marker.
+= Fuel prices increased. Consequently, transport costs rose.
+= The course is affordable. Moreover, it is available online.
+
+# L12-4
+? Rewrite "I want to get some info about the job" in formal English.
+- \b(want|get|info|gonna|wanna|stuff)\b | Avoid informal words (want, get, info).
++ \b(would like|wish|obtain|receive|request)\b | Use a formal verb (would like, obtain, request).
++ \binformation\b | Use the full word "information".
+= I would like to obtain further information regarding the position.
+= I am writing to request information about the vacancy.
+? Write the opening sentence of a formal complaint letter.
++ \bi am writing to\b | Begin with "I am writing to".
+- \b(i'm|don't|can't|won't|isn't|it's)\b | Avoid contractions in formal writing.
+= I am writing to complain about the service I received at your branch.
+= I am writing to express my dissatisfaction with my recent order.
+
+# L12-5
+? Write a sentence using an idiom correctly (e.g. a piece of cake, break the ice, hit the nail on the head).
++ \b(piece of cake|break(s|ing)? the ice|broke the ice|hit(s|ting)? the nail on the head|under the weather|once in a blue moon|cost(s)? an arm and a leg|on the same page|the last straw|in hot water|a blessing in disguise|call(ed)? it a day)\b | Use a fixed idiom.
+= The exam was a piece of cake.
+= He told a joke to break the ice.
+? Write a sentence with a fixed expression used in formal writing (e.g. "in terms of", "with regard to", "as a result of").
++ \b(in terms of|with regard to|with respect to|as a result of|in light of|on behalf of|in accordance with|by means of|in the event of)\b | Use a fixed formal expression.
+= In terms of cost, the second option is better.
+= With regard to your request, we will reply within five days.
+
+# L12-6
+? Correct this sentence and write it correctly: "He don't agree with me."
++ \bhe\s+(doesn'?t|does not)\s+agree\s+with\s+me\b | Use "doesn't" with he.
+= He doesn't agree with me.
+= He does not agree with me.
+? Correct this sentence: "Despite of the rain, I am agree to go."
++ \b(despite|in spite of)\s+the\s+rain\b | Use "despite" or "in spite of" without "of" after despite.
++ \bi agree\b | Say "I agree" (no "am").
+- \bdespite of\b|\bam agree\b | Remove the errors.
+= Despite the rain, I agree to go.
+= In spite of the rain, I agree to go.

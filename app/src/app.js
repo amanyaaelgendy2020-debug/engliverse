@@ -150,35 +150,30 @@ function startSmartReview() {
 startReview = startSmartReview;
 
 /* =====================================================================
-   APP SHELL
+   APP SHELL — one screen: the course path. No tabs, no side sections.
    ===================================================================== */
-var TABS = [['home', 'course', 'Course'], ['review', 'review', 'Review'], ['explore', 'library', 'Library'], ['ielts', 'ielts', 'IELTS'], ['profile', 'profile', 'Profile']];
-['grammar', 'vocab', 'library', 'connectors', 'bank', 'slang', 'skills'].forEach(function (k) { PARENT[k] = 'explore'; });
-PARENT.level = 'home'; PARENT.levels = 'home'; PARENT.path = 'home';
-var IMMERSIVE = { quiz: 1, practice: 1, flash: 1 };
-function tabOf(v) { var n = 0; while (PARENT[v] && n++ < 4) v = PARENT[v]; return v; }
-renderSide = function () {
-  $('bnav').innerHTML = TABS.map(function (t) { return '<button data-v="' + t[0] + '" onclick="tabGo(\'' + t[0] + '\')">' + svg(t[1], 23) + '<span>' + t[2] + '</span></button>'; }).join('');
-  markNav(); renderTop();
+var ICON2 = {
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+  skip: '<path d="M5 5l8 7-8 7z"/><path d="M17 5v14"/>'
 };
+Object.keys(ICON2).forEach(function (k) { ICON[k] = ICON2[k]; });
+var IMMERSIVE = { quiz: 1, practice: 1, flash: 1, placementIntro: 1 };
+Object.keys(PARENT).forEach(function (k) { PARENT[k] = 'home'; });
+renderSide = function () { var b = $('bnav'); if (b) { b.innerHTML = ''; b.style.display = 'none'; } markNav(); renderTop(); };
 function tabGo(v) { S.hist = []; go(v); }
-markNav = function () {
-  var v = tabOf(S.view);
-  document.querySelectorAll('#bnav [data-v]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === v); });
-  document.body.classList.toggle('immersive', !!IMMERSIVE[S.view]);
-};
+markNav = function () { document.body.classList.toggle('immersive', !!IMMERSIVE[S.view]); document.body.classList.add('notabs'); };
 renderTop = function () {
   if (!S.d || !$('top')) return;
-  var n = planLevel(), L = lvl(n), tx = todayXp(), g = goalGet(), due = srsDue().length;
+  var n = planLevel(), L = lvl(n), tx = todayXp(), g = goalGet();
   $('top').innerHTML = '<button class="tb-lv" onclick="levelSheet()">Level ' + n + ' <span>' + esc(L.cefr) + '</span>' + svg('chev', 16) + '</button>' +
-    '<button class="tb-goal" onclick="tabGo(\'profile\')"><span class="tg-bar"><i style="width:' + Math.min(100, Math.round(tx / g * 100)) + '%"></i></span>' + tx + ' / ' + g + '</button>';
-  var b = document.querySelector('#bnav [data-v=review]');
-  if (b) { var nb = b.querySelector('.nbadge'); if (due) { if (!nb) { b.insertAdjacentHTML('beforeend', '<span class="nbadge"></span>'); nb = b.querySelector('.nbadge'); } nb.textContent = due > 99 ? '99+' : due; } else if (nb) nb.remove(); }
+    '<div class="tb-right"><button class="tb-goal" onclick="settingsSheet()"><span class="tg-bar"><i style="width:' + Math.min(100, Math.round(tx / g * 100)) + '%"></i></span>' + tx + ' / ' + g + '</button>' +
+    '<button class="tb-gear" aria-label="Settings" onclick="settingsSheet()">' + svg('gear', 20) + '</button></div>';
 };
 renderAnnounce = function () { var a = $('announce'); if (a) a.innerHTML = ''; };
 var _go = go;
 S.hist = [];
 go = function (view, arg) {
+  if (S.d && U().placementLevel === null && view !== 'placementIntro' && view !== 'quiz' && !S.placing) view = 'placementIntro';
   if (!S._back && S.view && (S.view !== view || S.arg !== arg) && !IMMERSIVE[S.view]) { S.hist.push([S.view, S.arg]); if (S.hist.length > 40) S.hist.shift(); }
   S._back = false;
   _go(view, arg);
@@ -186,6 +181,7 @@ go = function (view, arg) {
 };
 function goBack() {
   if ($('modal').innerHTML) { closeModal(); return true; }
+  if (S.view === 'placementIntro') return false;
   if (IMMERSIVE[S.view]) { var b = document.querySelector('.qwrap>.back, #view .back'); if (b) { b.click(); return true; } }
   var h = S.hist.pop();
   if (h) { S._back = true; go(h[0], h[1]); return true; }
@@ -196,26 +192,82 @@ var _startFlash = startFlash;
 startFlash = function (n, T, arg, back) { _startFlash(n, T, arg, back); markNav(); };
 var _runQuiz = runQuiz;
 runQuiz = function (cfg) { _runQuiz(cfg); markNav(); };
-toggleTheme = function () { store.set('ev_theme', (store.get('ev_theme') || 'light') === 'light' ? 'dark' : 'light'); applyTheme(); nativeStatusBar(); rerender(); };
+toggleTheme = function () { store.set('ev_theme', (store.get('ev_theme') || 'light') === 'light' ? 'dark' : 'light'); applyTheme(); nativeStatusBar(); closeModal(); rerender(); };
 installApp = function () {}; isStandalone = function () { return true; };
 goAdmin = function () {}; pullUserData = function () {}; startHeartbeat = function () {};
 
+/* ---------- mandatory placement test ---------- */
+var _placementIntro = VIEWS.placementIntro;
+VIEWS.placementIntro = function () {
+  var h = _placementIntro();
+  if (U().placementLevel === null) h = h.replace(/<button[^>]*>[^<]*Later[^<]*<\/button>/, '').replace(/<button class="back"[^>]*>[\s\S]*?<\/button>/, '');
+  return h.replace('</h2>', '</h2><p class="muted small" style="margin-bottom:10px">Required before you begin. The result places you directly in the level that suits you.</p>');
+};
+var _startPlacement = startPlacement;
+startPlacement = function () { S.placing = true; _startPlacement(); };
+
 /* =====================================================================
-   COURSE — the level plan as a formal syllabus
+   THE PATH — lessons, grammar, vocabulary, writing, reading, IELTS
    ===================================================================== */
-var KIND = { lesson: 'Lesson', gtopic: 'Grammar', vtopic: 'Vocabulary', story: 'Reading', test: 'Assessment' };
+var KIND = { lesson: 'Lesson', gtopic: 'Grammar', vtopic: 'Vocabulary', story: 'Reading', write: 'Writing', read: 'Reading test', ielts: 'IELTS', test: 'Assessment' };
+var IELTS_PATH = { 7: ['LS1', 'RD1', 'W2', 'W1'], 8: ['LS3', 'RD2', 'W3', 'W6'], 9: ['LS5', 'RD3', 'W4', 'W7'], 10: ['LS6', 'RD4', 'W5', 'W8'], 11: ['LS7', 'RD5', 'W14', 'W9'], 12: ['LS8', 'RD6', 'W15', 'W10'] };
+function skipGet() { return jget('ev_skip_' + uid(), {}); }
+function stepKey(s) { return s.open.join(':'); }
+function openGet() { return Number(store.get('ev_open_' + uid()) || 0); }
+var _unlocked = unlocked;
+unlocked = function (n) { return _unlocked(n) || n <= openGet(); };
+function ieltsDone(id) { return (S.d.ielts || []).some(function (x) { return x.taskId === id; }); }
+var _buildPath = buildPath;
+buildPath = function (n, V, ST, G) {
+  var P = _buildPath(n, V, ST, G), W = DATA.writing || {}, sk = skipGet();
+  P.units.forEach(function (u) {
+    var i = u.steps.findIndex(function (s) { return s.t === 'lesson'; });
+    if (i > -1) {
+      var id = u.steps[i].open[1], p = prog('PRACTICE-' + id);
+      if (W[id]) { var pw = prog('WRITING-' + id); u.steps.splice(i + 1 + u.steps.slice(i + 1).filter(function (s) { return s.t === 'gtopic'; }).length, 0, { t: 'write', kind: 'Writing', title: 'Writing: ' + u.steps[i].title, min: 8, done: !!(pw && pw.score >= 50), score: pw && pw.score, open: ['write', id] }); }
+    }
+  });
+  var last = P.units[P.units.length - 1], ti = last.steps.findIndex(function (s) { return s.t === 'test'; }), add = [];
+  if (S.d.curriculum[n] && S.d.curriculum[n].reading) { var pr = prog('READ-' + n); add.push({ t: 'read', kind: 'Reading test', title: 'Level reading: ' + S.d.curriculum[n].reading.title, min: 12, done: !!(pr && pr.passed), score: pr && pr.score, open: ['reading', n] }); }
+  (IELTS_PATH[n] || []).forEach(function (id) {
+    var I = S.d.ieltsContent, t = I.listening.concat(I.reading).filter(function (x) { return x.id === id; })[0], w = I.writing.filter(function (x) { return x.id === id; })[0];
+    if (t) add.push({ t: 'ielts', kind: 'IELTS ' + (id.indexOf('LS') === 0 ? 'Listening' : 'Reading'), title: t.title, min: 20, done: ieltsDone(id), open: ['ieltsTest', id] });
+    if (w) add.push({ t: 'ielts', kind: 'IELTS Writing', title: w.title, min: w.task === 1 || /Task 1/.test(w.title) ? 20 : 40, done: ieltsDone(id), open: ['ieltsWrite', id] });
+  });
+  if (add.length) { if (n >= 7) P.units.splice(P.units.length - 1, 0, { title: 'IELTS practice', steps: add.filter(function (s) { return s.t === 'ielts'; }) }); last.steps.splice(ti < 0 ? last.steps.length : ti, 0, ...add.filter(function (s) { return s.t !== 'ielts'; })); }
+  last.title = 'Review and assessment';
+  P.all = []; P.units.forEach(function (u, ui) { u.steps.forEach(function (s) { s.unit = ui; s.skipped = !s.done && !!sk[stepKey(s)]; if (s.skipped) s.done = true; P.all.push(s); }); });
+  P.next = P.all.filter(function (s) { return !s.done; })[0] || null;
+  P.done = P.all.filter(function (s) { return s.done; }).length;
+  return P;
+};
+var _loadPath = loadPath;
+loadPath = function (n) { return loadData('writing').then(function () { return _loadPath(n); }); };
+function skipStep(s) {
+  var sk = skipGet(); sk[stepKey(s)] = 1; jset('ev_skip_' + uid(), sk);
+  if (s.t === 'test') { var n = Number(s.open[1]); if (n < 12) { store.set('ev_open_' + uid(), Math.max(openGet(), n + 1)); } }
+  toast('Skipped: ' + s.title); rerender();
+}
+function unskipStep(s) { var sk = skipGet(); delete sk[stepKey(s)]; jset('ev_skip_' + uid(), sk); rerender(); }
+function skipLevel(n) {
+  if (!confirm('Skip Level ' + n + ' and open Level ' + (n + 1) + '?')) return;
+  store.set('ev_open_' + uid(), Math.max(openGet(), n + 1)); store.set('ev_plan_' + uid(), n + 1); closeModal(); tabGo('home');
+}
 function levelSheet() {
   var n = planLevel();
-  modal('<h3 style="margin-bottom:6px">Select level</h3><p class="muted small" style="margin-bottom:12px">Levels open in order, or by passing a level assessment with 80% or more.</p>' + S.d.curriculum.map(function (l) {
+  modal('<h3 style="margin-bottom:6px">Select level</h3><p class="muted small" style="margin-bottom:12px">Levels open in order, by passing a level assessment with 80% or more, or by skipping.</p>' + S.d.curriculum.map(function (l) {
     var ok = unlocked(l.n), p = levelPct(l.n);
-    return '<div class="lrow' + (l.n === n ? ' on' : '') + (ok ? '' : ' off') + '" onclick="' + (ok ? 'store.set(\'ev_plan_\'+U().id,' + l.n + ');closeModal();tabGo(\'home\')' : 'toast(\'This level is locked.\')') + '"><span class="lr-n">' + l.n + '</span><span class="lr-t"><b>' + esc(l.name) + '</b><span>' + esc(l.cefr) + '</span></span><span class="lr-p">' + (ok ? p + '%' : svg('lock', 16)) + '</span></div>';
-  }).join('') + '<button class="btn ghost block" style="margin-top:12px" onclick="closeModal();go(\'placementIntro\')">Placement test</button>');
+    return '<div class="lrow' + (l.n === n ? ' on' : '') + (ok ? '' : ' off') + '" onclick="' + (ok ? 'store.set(\'ev_plan_\'+U().id,' + l.n + ');closeModal();tabGo(\'home\')' : 'toast(\'This level is locked. Complete or skip the level before it.\')') + '"><span class="lr-n">' + l.n + '</span><span class="lr-t"><b>' + esc(l.name) + '</b><span>' + esc(l.cefr) + '</span></span><span class="lr-p">' + (ok ? p + '%' : svg('lock', 16)) + '</span></div>';
+  }).join('') + (n < 12 ? '<button class="btn ghost block" style="margin-top:12px" onclick="skipLevel(' + n + ')">Skip Level ' + n + '</button>' : ''));
+}
+function stepSheet(s) {
+  modal('<div class="sk">' + esc(KIND[s.t] || s.kind) + ' · ' + s.min + ' min</div><h3 style="margin:4px 0 16px">' + esc(s.title) + '</h3>' +
+    '<button class="btn block" onclick="' + act(function () { closeModal(); openStep(s); }) + '">' + (s.done && !s.skipped ? 'Open again' : 'Start') + '</button>' +
+    (s.skipped ? '<button class="btn ghost block" style="margin-top:10px" onclick="' + act(function () { closeModal(); unskipStep(s); }) + '">Mark as not done</button>' : !s.done ? '<button class="btn ghost block" style="margin-top:10px" onclick="' + act(function () { closeModal(); skipStep(s); }) + '">Skip this activity</button>' : ''));
 }
 VIEWS.home = function () {
-  var u = U(), h = '';
-  if (u.placementLevel === null && !store.get('ev_skipPlace_' + u.id)) h += '<div class="notice" onclick="go(\'placementIntro\')"><div><b>Placement test recommended</b><span>26 questions to determine your starting level.</span></div>' + svg('chev', 18) + '</div>';
-  var due = srsDue().length;
-  if (due) h += '<div class="notice" onclick="startSmartReview()"><div><b>Review: ' + due + ' item' + (due > 1 ? 's' : '') + ' due</b><span>Revise previously studied material.</span></div>' + svg('chev', 18) + '</div>';
+  var h = '', due = srsDue().length;
+  if (due) h += '<div class="notice" onclick="startSmartReview()"><div><b>Review: ' + due + ' item' + (due > 1 ? 's' : '') + ' due</b><span>Words and questions you studied earlier.</span></div>' + svg('chev', 18) + '</div>';
   return h + loadingBox('planBox');
 };
 AFTER.home = function () {
@@ -224,75 +276,92 @@ AFTER.home = function () {
     var L = P.L, pct = Math.round(P.done / P.all.length * 100), nx = P.next;
     var h = '<section class="lvhead"><div class="lk">Level ' + n + ' · ' + esc(L.cefr) + '</div><h2>' + esc(L.name) + '</h2>' +
       '<div class="prog"><i style="width:' + pct + '%"></i></div><div class="lm"><span>' + P.done + ' of ' + P.all.length + ' activities completed</span><span>' + pct + '%</span></div>' +
-      (nx ? '<button class="btn block" style="margin-top:16px" onclick="' + act(function () { openStep(nx); }) + '">Continue: ' + esc(nx.title) + '</button>' : '<div class="lm" style="margin-top:12px">All activities in this level are complete.</div>') + '</section>';
+      (nx ? '<div class="nxt"><span class="sk">Next · ' + esc(KIND[nx.t] || nx.kind) + '</span><b>' + esc(nx.title) + '</b></div><div class="row2"><button class="btn" onclick="' + act(function () { openStep(nx); }) + '">Start</button><button class="btn ghost" onclick="' + act(function () { skipStep(nx); }) + '">' + svg('skip', 16) + ' Skip</button></div>'
+        : (n < 12 ? '<button class="btn block" style="margin-top:16px" onclick="store.set(\'ev_open_\'+uid(),Math.max(openGet(),' + (n + 1) + '));store.set(\'ev_plan_\'+U().id,' + (n + 1) + ');tabGo(\'home\')">Level complete — proceed to Level ' + (n + 1) + '</button>' : '<div class="lm" style="margin-top:12px">You have completed the final level.</div>')) + '</section>';
     var num = 0;
     P.units.forEach(function (un, ui) {
       var d = un.steps.filter(function (s) { return s.done; }).length;
-      h += '<section class="unit"><header><div><span class="uk">Unit ' + (ui + 1) + '</span><b>' + esc(un.title) + '</b></div><span class="uc">' + d + '/' + un.steps.length + '</span></header>';
+      h += '<section class="unit"><header><div><span class="uk">' + (un.title === 'IELTS practice' ? 'IELTS' : ui === P.units.length - 1 ? 'Final unit' : 'Unit ' + (ui + 1)) + '</span><b>' + esc(un.title) + '</b></div><span class="uc">' + d + '/' + un.steps.length + '</span></header>';
       un.steps.forEach(function (s) {
         num++; var cur = s === nx;
-        h += '<button class="srow' + (s.done ? ' done' : '') + (cur ? ' cur' : '') + '" onclick="' + act(function () { openStep(s); }) + '"><span class="sn">' + (s.done ? svg('check', 16) : num) + '</span><span class="st"><b>' + esc(s.title) + '</b><span>' + (KIND[s.t] || esc(s.kind)) + ' · ' + s.min + ' min' + (s.done && s.score !== undefined && s.score !== null ? ' · ' + s.score + '%' : '') + '</span></span>' + (cur ? '<span class="stag">Next</span>' : svg('chev', 18)) + '</button>';
+        h += '<button class="srow' + (s.done ? ' done' : '') + (s.skipped ? ' skipped' : '') + (cur ? ' cur' : '') + '" onclick="' + act(function () { stepSheet(s); }) + '"><span class="sn">' + (s.skipped ? '–' : s.done ? svg('check', 16) : num) + '</span><span class="st"><b>' + esc(s.title) + '</b><span>' + esc(KIND[s.t] || s.kind) + ' · ' + s.min + ' min' + (s.skipped ? ' · Skipped' : s.done && s.score !== undefined && s.score !== null ? ' · ' + s.score + '%' : '') + '</span></span>' + (cur ? '<span class="stag">Next</span>' : svg('chev', 18)) + '</button>';
       });
       h += '</section>';
     });
-    h += '<div class="lend">' + (n < 12 ? (unlocked(n + 1) ? '<button class="btn ghost block" onclick="store.set(\'ev_plan_\'+U().id,' + (n + 1) + ');tabGo(\'home\')">Proceed to Level ' + (n + 1) + '</button>' : '<span class="muted small">Level ' + (n + 1) + ' opens when this level is complete, or when its assessment is passed with 80% or more.</span>') : '<span class="muted small">This is the final level of the course.</span>') + '</div>';
     $('planBox').outerHTML = '<div id="planBox">' + h + '</div>';
   }).catch(function (e) { failBox('planBox', e); });
 };
 VIEWS.path = VIEWS.home; AFTER.path = AFTER.home;
+['explore', 'review', 'profile', 'library', 'connectors', 'bank', 'slang', 'skills', 'chat', 'leaderboard', 'ielts', 'vocab', 'grammar'].forEach(function (v) {
+  if (v === 'grammar' || v === 'vocab') return;
+  VIEWS[v] = function () { setTimeout(function () { go('home'); }, 0); return ''; }; delete AFTER[v];
+});
+openChat = function () {};
 
 /* =====================================================================
-   REVIEW
+   WRITING — write your own sentences; checked on the device
    ===================================================================== */
-VIEWS.review = function () {
-  var m = srsGet(), keys = Object.keys(m), due = srsDue(m).length;
-  var words = keys.filter(function (k) { return m[k].t === 'w'; }), qs = keys.length - words.length;
-  var c = function (a, b) { return keys.filter(function (k) { var x = m[k].b || 1; return x >= a && x <= b; }).length; };
-  var h = '<h1 class="ptitle">Review</h1><p class="psub">Items return at increasing intervals (1, 2, 4, 7, 15, 30 and 60 days) so they stay in long-term memory.</p>' +
-    '<section class="panel"><div class="kpi"><b>' + due + '</b><span>item' + (due === 1 ? '' : 's') + ' due today</span></div>' +
-    (keys.length ? '<button class="btn block" style="margin-top:14px" onclick="startSmartReview()">' + (due ? 'Start review' : 'Practise weakest items') + '</button>' : '<p class="muted small" style="margin-top:10px">Vocabulary from exercises, words marked as learned, and questions answered incorrectly in lessons are added here automatically.</p>') + '</section>';
-  if (keys.length) {
-    h += '<div class="stats3"><div><b>' + c(1, 3) + '</b><span>Learning</span></div><div><b>' + c(4, 5) + '</b><span>Consolidating</span></div><div><b>' + c(6, 7) + '</b><span>Retained</span></div></div>';
-    h += '<section class="panel"><div class="ph"><b>Vocabulary</b><span>' + words.length + '</span></div>' + (words.length ? words.sort(function (a, b) { return m[a].d - m[b].d; }).slice(0, 80).map(function (k) { var e = m[k], st = Math.min(7, e.b || 1); return '<div class="wrow">' + sayBtn(e.en) + '<b class="en">' + esc(e.en) + '</b><span class="ar">' + esc(e.ar) + '</span><span class="meter"><i style="width:' + Math.round(st / 7 * 100) + '%"></i></span></div>'; }).join('') : '<p class="muted small">No vocabulary yet.</p>') + '</section>';
-    h += '<section class="panel"><div class="ph"><b>Grammar questions</b><span>' + qs + '</span></div><p class="muted small">Questions answered incorrectly in lessons and assessments.</p></section>';
-  }
-  return h;
+function wRx(r) { return r.indexOf('(?-i)') === 0 ? new RegExp(r.slice(5), 'u') : new RegExp(r, 'iu'); }
+function checkWriting(t, text) {
+  var s = text.trim().replace(/\s+/g, ' '), words = s ? s.split(' ').length : 0, items = [];
+  if (words < 3) items.push([false, 'Write a complete sentence (at least three words).']);
+  t.need.forEach(function (x) { var ok = false; try { ok = wRx(x[0]).test(s); } catch (e) { ok = true; } items.push([ok, x[1]]); });
+  t.avoid.forEach(function (x) { var hit = false; try { hit = wRx(x[0]).test(s); } catch (e) {} if (hit) items.push([false, x[1]]); });
+  if (s && !/[.?!]$/.test(s)) items.push([false, 'End the sentence with a full stop or a question mark.']);
+  return { ok: items.every(function (i) { return i[0]; }), items: items };
+}
+VIEWS.write = function (id) {
+  var f = lessonById(id);
+  S.wr = { id: id, i: 0, res: [] };
+  return '<div class="fade-up">' + backBtn('home', 'Course') + '<div class="page-head"><div class="sk">Writing · Level ' + f.level.n + '</div><h1 class="h-title" style="margin-top:4px">' + esc(f.lesson.title) + '</h1><p class="small">Write your own sentences using the rule. Each answer is checked for the required structure; compare it with the model answers.</p></div><div id="wrBox">' + loadingBox('wrIn') + '</div></div>';
 };
+AFTER.write = function (id) { loadData('writing').then(function () { drawWrite(); }).catch(function (e) { failBox('wrBox', e); }); };
+function drawWrite() {
+  var W = S.wr, T = DATA.writing[W.id], t = T[W.i], f = lessonById(W.id);
+  $('wrBox').innerHTML = '<section class="panel"><div class="ph"><b>Task ' + (W.i + 1) + ' of ' + T.length + '</b><span>' + esc(f.lesson.title) + '</span></div><p class="wq">' + esc(t.q) + '</p>' +
+    '<details class="wrule"><summary>Show the rule</summary><ul>' + (f.lesson.rules || []).map(function (r) { return '<li>' + mix(r) + '</li>'; }).join('') + '</ul></details>' +
+    '<textarea id="wrIn" class="inp" dir="ltr" rows="3" autocapitalize="sentences" spellcheck="false" placeholder="Write your answer in English"></textarea>' +
+    '<div id="wrFb"></div><div class="row2" style="margin-top:12px"><button class="btn" id="wrChk" onclick="checkWrite()">Check</button><button class="btn ghost" onclick="nextWrite(true)">Skip task</button></div></section>';
+}
+function checkWrite() {
+  var W = S.wr, t = DATA.writing[W.id][W.i], v = $('wrIn').value;
+  if (!v.trim()) return toast('Write your answer first.');
+  var r = checkWriting(t, v); W.res[W.i] = r.ok;
+  $('wrFb').innerHTML = '<div class="wfb ' + (r.ok ? 'ok' : 'no') + '"><b>' + (r.ok ? 'Meets the requirements' : 'Revise your answer') + '</b><ul>' + r.items.map(function (i) { return '<li class="' + (i[0] ? 'y' : 'n') + '">' + (i[0] ? '✓ ' : '✗ ') + esc(i[1]) + '</li>'; }).join('') + '</ul></div>' +
+    '<div class="wmod"><span class="sk">Model answers</span>' + t.models.map(function (m) { return '<div class="wm">' + sayBtn(m) + '<span class="en">' + esc(m) + '</span></div>'; }).join('') + '</div>';
+  $('wrChk').outerHTML = '<button class="btn" onclick="nextWrite()">' + (W.i + 1 < DATA.writing[W.id].length ? 'Next task' : 'Finish') + '</button>';
+  if (r.ok) sfx(true);
+}
+function nextWrite(skipped) {
+  var W = S.wr, T = DATA.writing[W.id];
+  if (skipped) W.res[W.i] = false;
+  if (W.i + 1 < T.length) { W.i++; drawWrite(); window.scrollTo(0, 0); return; }
+  var ok = W.res.filter(Boolean).length, pct = Math.round(ok / T.length * 100);
+  api('completePractice', S.token, 'writing', W.id, pct).then(function (r) {
+    upsertLocalProgress('WRITING-' + W.id, null, pct, pct >= 50);
+    $('wrBox').innerHTML = '<section class="panel" style="text-align:center"><div class="kpi"><b>' + ok + ' / ' + T.length + '</b><span>tasks meet the requirements</span></div>' +
+      '<div class="row2" style="margin-top:16px"><button class="btn" onclick="goNext()">Continue</button><button class="btn ghost" onclick="go(\'write\',\'' + W.id + '\')">Try again</button></div></section>';
+  }).catch(function (e) { toast(e.message, 'no'); });
+}
 
-/* =====================================================================
-   LIBRARY
-   ===================================================================== */
-VIEWS.explore = function () {
-  var T = [['grammar', 'Grammar', '63 reference topics with exercises'], ['vocab', 'Vocabulary', '6,500 words organised by topic and level'], ['library', 'Graded readers', '78 stories with comprehension questions'], ['skills', 'Listening and reading', 'Texts with audio'],
-    ['connectors', 'Linking words', 'Connectors and how they differ'], ['bank', 'Language bank', 'Verb forms, collocations and common errors'], ['slang', 'Informal English', 'Everyday idioms and expressions'], ['levels', 'All levels', 'Lessons and assessments, Levels 0–12'], ['placementIntro', 'Placement test', 'Determine your starting level']];
-  return '<h1 class="ptitle">Library</h1><p class="psub">Reference material and additional practice.</p><section class="panel list">' +
-    T.map(function (t) { return '<button class="lirow" onclick="go(\'' + t[0] + '\')"><span><b>' + t[1] + '</b><span>' + t[2] + '</span></span>' + svg('chev', 18) + '</button>'; }).join('') + '</section>';
-};
-
-/* =====================================================================
-   PROFILE
-   ===================================================================== */
-VIEWS.profile = function () {
-  var u = U(), g = goalGet(), s = streakCount(), m = srsGet();
-  var lessons = (S.d.progress || []).filter(function (p) { return p.passed && /^L\d+-\d+$/.test(p.itemId); }).length;
-  return '<h1 class="ptitle">Profile</h1>' +
-    '<section class="panel"><div class="ph"><b>' + esc(u.name) + '</b><button class="btn sm ghost" onclick="renameMe()">Edit name</button></div>' +
-    '<div class="stats3" style="margin:12px 0 0"><div><b>' + (u.level || 0) + '</b><span>Level</span></div><div><b>' + lessons + '</b><span>Lessons passed</span></div><div><b>' + (u.xp || 0) + '</b><span>Points</span></div></div></section>' +
-    '<section class="panel"><div class="ph"><b>Study record</b><span>' + s + ' consecutive day' + (s === 1 ? '' : 's') + '</span></div>' + weekHtml() + '</section>' +
-    '<section class="panel"><div class="ph"><b>Daily target</b><span>' + todayXp() + ' / ' + g + ' points today</span></div>' +
-    GOALS.map(function (o) { return '<div class="lrow' + (o[0] === g ? ' on' : '') + '" onclick="store.set(\'ev_goal_\'+uid(),' + o[0] + ');rerender();renderTop()"><span class="lr-t"><b>' + o[1] + '</b><span>' + o[0] + ' points per day</span></span><span class="lr-p">' + (o[0] === g ? svg('check', 16) : '') + '</span></div>'; }).join('') + '</section>' +
-    '<section class="panel list"><button class="lirow" onclick="toggleTheme()"><span><b>Appearance</b><span>' + ((store.get('ev_theme') || 'light') === 'dark' ? 'Dark' : 'Light') + '</span></span>' + svg('chev', 18) + '</button>' +
-    '<button class="lirow" onclick="go(\'placementIntro\')"><span><b>Placement test</b><span>' + (u.placementLevel === null ? 'Not taken' : 'Result: Level ' + u.placementLevel) + '</span></span>' + svg('chev', 18) + '</button>' +
-    '<div class="lirow static"><span><b>Storage</b><span>All progress is stored on this device only. ' + Object.keys(m).length + ' review items.</span></span></div>' +
-    '<div class="lirow static"><span><b>Version</b><span>' + esc(APP_BUILD) + ' · works without internet</span></span></div></section>';
-};
+/* ---------- settings (name, daily target, appearance, review) ---------- */
+function settingsSheet() {
+  var u = U(), g = goalGet(), s = streakCount(), m = srsGet(), keys = Object.keys(m);
+  modal('<h3 style="margin-bottom:14px">Settings</h3>' +
+    '<div class="ph"><b>' + esc(u.name) + '</b><button class="btn sm ghost" onclick="renameMe()">Edit name</button></div>' +
+    '<div class="stats3" style="margin:10px 0 16px"><div><b>' + (u.level || 0) + '</b><span>Level</span></div><div><b>' + s + '</b><span>Days in a row</span></div><div><b>' + (u.xp || 0) + '</b><span>Points</span></div></div>' +
+    '<div class="ph"><b>Daily target</b><span>' + todayXp() + ' / ' + g + ' today</span></div>' +
+    GOALS.map(function (o) { return '<div class="lrow' + (o[0] === g ? ' on' : '') + '" onclick="store.set(\'ev_goal_\'+uid(),' + o[0] + ');renderTop();settingsSheet()"><span class="lr-t"><b>' + o[1] + '</b><span>' + o[0] + ' points per day</span></span><span class="lr-p">' + (o[0] === g ? svg('check', 16) : '') + '</span></div>'; }).join('') +
+    '<div class="row2" style="margin-top:14px"><button class="btn ghost" onclick="closeModal();startSmartReview()">Review (' + srsDue(m).length + ' due)</button><button class="btn ghost" onclick="toggleTheme()">' + ((store.get('ev_theme') || 'light') === 'dark' ? 'Light mode' : 'Dark mode') + '</button></div>' +
+    '<p class="muted small" style="margin-top:14px">All progress is stored on this device. ' + keys.length + ' items in review. Version ' + esc(APP_BUILD) + '.</p>');
+}
 function renameMe() {
   modal('<h3 style="margin-bottom:12px">Your name</h3><input id="nmIn" class="inp" value="' + esc(U().name) + '" maxlength="40"><button class="btn block" style="margin-top:14px" onclick="saveName()">Save</button>');
 }
 function saveName() {
   var v = ($('nmIn').value || '').trim(); if (v.length < 2) return toast('Please enter at least two characters.');
   try { var K = 'ev_localdb_v1', d = JSON.parse(localStorage.getItem(K)); d.t.profiles.forEach(function (p) { if (p.id === U().id) p.name = v; }); localStorage.setItem(K, JSON.stringify(d)); } catch (e) {}
-  U().name = v; closeModal(); rerender();
+  U().name = v; closeModal(); renderTop();
 }
 
 /* =====================================================================
@@ -313,7 +382,7 @@ function boot() {
     $('landing').classList.add('hidden'); $('app').classList.remove('hidden');
     hideLoader(); renderSide(); renderTop(); renderAnnounce();
     S.hist = [];
-    if (U().placementLevel === null && !store.get('ev_skipPlace_' + U().id) && !store.get('ev_welcomed')) { store.set('ev_welcomed', 1); go('placementIntro'); } else go('home');
+    go(U().placementLevel === null ? 'placementIntro' : 'home');
   }).catch(function (e) { console.error(e); S.token = null; store.del('ev_token'); welcome(); });
 }
 function welcome() {
@@ -372,3 +441,13 @@ function nativeSetup() {
 }
 VIEWS.chat = function () { setTimeout(function () { go('home'); }, 0); return ''; };
 openChat = function () {};
+var _showPlacementResult = showPlacementResult;
+showPlacementResult = function (r) {
+  S.placing = false; store.set('ev_plan_' + uid(), r.suggested);
+  _showPlacementResult(r);
+  var v = $('view');
+  v.innerHTML = v.innerHTML.replace(/We’ve unlocked levels 0 to \d+\./, 'Your course starts at Level ' + r.suggested + '.').replace(/Your suggested level/, 'Placement result');
+  var rows = v.querySelectorAll('.result > .row'); var last = rows[rows.length - 1];
+  if (last) last.innerHTML = '<button class="btn lg block" onclick="tabGo(\'home\')">Begin Level ' + r.suggested + '</button>';
+  markNav();
+};

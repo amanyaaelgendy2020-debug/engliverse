@@ -194,3 +194,26 @@ span.ic:empty,div.ic:empty,.ic[style*="background"]:empty{display:none!important
 .hero-card .btn{background:var(--p)!important;color:#fff!important;border:0!important}
 .hero-card .btn.ghost{background:transparent!important;color:var(--p)!important;border:1px solid var(--border)!important}
 .ring-arc{stroke:var(--p)!important}
+/* one-screen layout */
+body.notabs .main{padding-bottom:calc(24px + var(--safe-b))}
+body.notabs .bottom-nav{display:none!important}
+.tb-right{display:flex;align-items:center;gap:6px}
+.tb-gear{border:0;background:none;color:var(--muted);padding:6px;display:grid;place-items:center;cursor:pointer}
+.sk{font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.nxt{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.nxt b{display:block;font-size:16px;font-weight:600;margin-top:2px}
+.row2{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-top:12px}
+.row2 .btn{display:flex;align-items:center;justify-content:center;gap:6px}
+.srow.skipped .sn{background:var(--bg2);border-color:var(--border);color:var(--muted)}
+.srow.skipped .st b{color:var(--muted)}
+.wq{font-size:16px;line-height:1.55;margin:4px 0 12px}
+.wrule{margin:0 0 12px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--bg)}
+.wrule summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--p)}
+.wrule ul{margin:8px 0 2px;padding-inline-start:18px;font-size:14px;line-height:1.7}
+textarea.inp{resize:vertical;min-height:84px;line-height:1.5;font-size:16px}
+.wfb{margin-top:12px;border-radius:8px;padding:12px 14px;border:1px solid var(--border)}
+.wfb.ok{background:var(--okbg);color:var(--okt);border-color:transparent}
+.wfb.no{background:var(--nobg);color:var(--not);border-color:transparent}
+.wfb ul{list-style:none;padding:0;margin:8px 0 0;font-size:14px;line-height:1.7}
+.wmod{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:8px}
+.wm{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;margin-top:8px}.wm .en{text-align:start}
